@@ -3,5 +3,7 @@
 
   <PM_Sustenance.description>Refuel with vital fuel at taps.</PM_Sustenance.description>
   <PM_Sustenance.labelShort>fuel</PM_Sustenance.labelShort>
+  <PM_Sustenance.pawnLabel>refueling</PM_Sustenance.pawnLabel>
+  <PM_Sustenance.gerundLabel>refueling with vital fuel</PM_Sustenance.gerundLabel>
 
 </LanguageData>

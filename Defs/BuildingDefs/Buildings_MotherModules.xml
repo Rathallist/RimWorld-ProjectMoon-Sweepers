@@ -4,7 +4,7 @@
   <!-- =====================================================================
        MODULES DE LA MOTHER (facilities adjacentes, cumulables jusqu'à 3)
        Chaque module se place à côté de la Mother et améliore sa production.
-       Le comptage/cumul est géré par le CompMother côté C#.
+       Le comptage/cumul est géré par le CompCreationChamber côté C#.
   ===================================================================== -->
 
   <!-- Base commune aux modules -->
@@ -33,6 +33,7 @@
       <WorkToBuild>4000</WorkToBuild>
       <Flammability>0.5</Flammability>
       <Beauty>-6</Beauty>
+      <Mass>40</Mass>
     </statBases>
     <size>(1, 1)</size>
     <researchPrerequisites>
@@ -45,7 +46,7 @@
   <ThingDef ParentName="PM_MotherModuleBase">
     <defName>PM_Module_Gestation</defName>
     <label>module de gestation</label>
-    <description>Un module qui accélère les cycles de la Mother. Chaque module réduit le carburant nécessaire par cycle, produisant les Sweepers plus vite. Cumulable jusqu'à 3 sur une même Mother.</description>
+    <description>Un module qui accélère les cycles de la Mother. Chaque module réduit le carburant nécessaire par cycle, produisant les Sweepers plus vite (Chambre) ou accélérant la conversion (Capsule). Cumulable jusqu'à 2 sur un même bâtiment.</description>
     <graphicData>
       <texPath>Things/Building/PM_Module_Gestation</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -53,16 +54,21 @@
     </graphicData>
     <costList>
       <Steel>150</Steel>
-      <Plasteel>60</Plasteel>
+      <Plasteel>40</Plasteel>
+      <PM_IndigoSteel>25</PM_IndigoSteel>
       <ComponentSpacer>2</ComponentSpacer>
       <Gold>25</Gold>
       <PM_RedLiquidResource>40</PM_RedLiquidResource>
     </costList>
     <comps>
       <li Class="CompProperties_Facility">
-        <maxSimultaneous>3</maxSimultaneous>
+        <maxSimultaneous>2</maxSimultaneous>
         <maxDistance>3.9</maxDistance>
         <mustBePlacedAdjacent>false</mustBePlacedAdjacent>
+        <linkableBuildings>
+          <li>PM_CreationChamber</li>
+          <li>PM_ConversionPod</li>
+        </linkableBuildings>
       </li>
     </comps>
   </ThingDef>
@@ -71,7 +77,7 @@
   <ThingDef ParentName="PM_MotherModuleBase">
     <defName>PM_Module_Multiplication</defName>
     <label>module de multiplication</label>
-    <description>Un module qui permet à la Mother de produire plusieurs Sweepers par cycle. Chaque module ajoute un Sweeper supplémentaire produit à chaque cycle complet. Cumulable jusqu'à 3 sur une même Mother.</description>
+    <description>Un module qui permet à la Mother de produire plusieurs Sweepers par cycle. Chaque module ajoute un Sweeper supplémentaire produit à chaque cycle complet. Cumulable jusqu'à 2 sur une même Chambre de création — sans effet sur une Capsule de conversion, qui ne traite qu'un pawn à la fois.</description>
     <graphicData>
       <texPath>Things/Building/PM_Module_Multiplication</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -79,16 +85,21 @@
     </graphicData>
     <costList>
       <Steel>200</Steel>
-      <Plasteel>90</Plasteel>
+      <Plasteel>60</Plasteel>
+      <PM_IndigoSteel>35</PM_IndigoSteel>
+      <PM_IndigoPlasteel>15</PM_IndigoPlasteel>
       <ComponentSpacer>3</ComponentSpacer>
       <Gold>40</Gold>
       <PM_RedLiquidResource>60</PM_RedLiquidResource>
     </costList>
     <comps>
       <li Class="CompProperties_Facility">
-        <maxSimultaneous>3</maxSimultaneous>
+        <maxSimultaneous>2</maxSimultaneous>
         <maxDistance>3.9</maxDistance>
         <mustBePlacedAdjacent>false</mustBePlacedAdjacent>
+        <linkableBuildings>
+          <li>PM_CreationChamber</li>
+        </linkableBuildings>
       </li>
     </comps>
   </ThingDef>
@@ -97,7 +108,7 @@
   <ThingDef ParentName="PM_MotherModuleBase">
     <defName>PM_Module_Enhancement</defName>
     <label>module d'amélioration</label>
-    <description>Un module qui affine le carburant vital injecté, produisant des Sweepers aux capacités supérieures. Chaque module augmente les compétences de départ des Sweepers produits. Cumulable jusqu'à 3 sur une même Mother.</description>
+    <description>Un module qui affine le carburant vital injecté, produisant des Sweepers aux capacités supérieures. Chaque module augmente les compétences de départ des Sweepers produits. Cumulable jusqu'à 2 sur une même Chambre de création — sans effet sur une Capsule de conversion, qui ne génère pas de nouveau Sweeper depuis zéro.</description>
     <graphicData>
       <texPath>Things/Building/PM_Module_Enhancement</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -105,16 +116,21 @@
     </graphicData>
     <costList>
       <Steel>250</Steel>
-      <Plasteel>120</Plasteel>
+      <Plasteel>70</Plasteel>
+      <PM_IndigoSteel>45</PM_IndigoSteel>
+      <PM_IndigoPlasteel>30</PM_IndigoPlasteel>
       <ComponentSpacer>4</ComponentSpacer>
       <Gold>60</Gold>
       <PM_RedLiquidResource>80</PM_RedLiquidResource>
     </costList>
     <comps>
       <li Class="CompProperties_Facility">
-        <maxSimultaneous>3</maxSimultaneous>
+        <maxSimultaneous>2</maxSimultaneous>
         <maxDistance>3.9</maxDistance>
         <mustBePlacedAdjacent>false</mustBePlacedAdjacent>
+        <linkableBuildings>
+          <li>PM_CreationChamber</li>
+        </linkableBuildings>
       </li>
     </comps>
   </ThingDef>

@@ -17,6 +17,10 @@
     <description>Ce porteur n'est pas un être biologique au sens traditionnel — son corps est composé de Carburant Vital — un liquide rouge incandescent stocké dans un réservoir dorsal — contenu dans une armure noire structurelle. Il n'a pas besoin de manger, mais doit maintenir son niveau de Carburant Vital en absorbant de la matière organique. Son corps amorphe absorbe bien les chocs, mais est vulnérable aux lames et pointes.</description>
     <iconPath>UI/Icons/Genes/Gene_LiquidBody</iconPath>
     <displayCategory>PM_SweeperGenes</displayCategory>
+    <!-- selectionWeight 0 : jamais tiré au hasard (mutation, xénotype
+         "Random", packs de gènes générés...) — uniquement assigné via le
+         xénotype PM_Sweeper explicite, comme les autres gènes de la série. -->
+    <selectionWeight>0</selectionWeight>
     <displayOrderInCategory>0</displayOrderInCategory>
 
     <!-- Coût génétique élevé — c'est le gène fondamental du Sweeper -->
@@ -57,6 +61,10 @@
     <description>Ce Sweeper est parfaitement adapté à l'obscurité. Ses sens sont calibrés pour les environnements sombres. En plein jour, ses capteurs sont perturbés — vitesse et efficacité réduites. La nuit, il est dans son élément.</description>
     <iconPath>UI/Icons/Genes/Gene_Nightborn</iconPath>
     <displayCategory>PM_SweeperGenes</displayCategory>
+    <!-- selectionWeight 0 : jamais tiré au hasard (mutation, xénotype
+         "Random", packs de gènes générés...) — uniquement assigné via le
+         xénotype PM_Sweeper explicite, comme les autres gènes de la série. -->
+    <selectionWeight>0</selectionWeight>
     <displayOrderInCategory>1</displayOrderInCategory>
 
     <biostatCpx>3</biostatCpx>
@@ -102,6 +110,10 @@
     <description>À chaque coup porté sur une entité organique avec un Hook, ce Sweeper absorbe une partie de la matière vivante et la convertit en Carburant Vital. Plus la cible est grande, plus le gain est important.</description>
     <iconPath>UI/Icons/Genes/Gene_OrganicDrain</iconPath>
     <displayCategory>PM_SweeperGenes</displayCategory>
+    <!-- selectionWeight 0 : jamais tiré au hasard (mutation, xénotype
+         "Random", packs de gènes générés...) — uniquement assigné via le
+         xénotype PM_Sweeper explicite, comme les autres gènes de la série. -->
+    <selectionWeight>0</selectionWeight>
     <displayOrderInCategory>2</displayOrderInCategory>
 
     <biostatCpx>3</biostatCpx>
@@ -128,21 +140,50 @@
     <description>Ce Sweeper n'a pas de corps biologique — sa "peau" est en réalité une membrane de matière noire qui contient le Carburant Vital à l'intérieur. Des veines rouge incandescent apparaissent là où la pression interne est la plus forte : jointures, torse, visage. Ce corps ne peut jamais être "déshabillé" — il est ce que le Sweeper EST.</description>
     <iconPath>UI/Icons/Genes/Gene_SuitBound</iconPath>
     <displayCategory>PM_SweeperGenes</displayCategory>
+    <!-- selectionWeight 0 : jamais tiré au hasard (mutation, xénotype
+         "Random", packs de gènes générés...) — uniquement assigné via le
+         xénotype PM_Sweeper explicite, comme les autres gènes de la série. -->
+    <selectionWeight>0</selectionWeight>
     <displayOrderInCategory>3</displayOrderInCategory>
 
     <biostatCpx>2</biostatCpx>
 
-    <!-- endogeneCategory Melanin : ce gène ENTRE EN COMPÉTITION avec les
-         gènes de couleur de peau vanilla et les REMPLACE chez les Sweepers.
-         C'est la clé pour que l'apparence noire prime sur "Skin color" germline. -->
-    <endogeneCategory>Melanin</endogeneCategory>
+    <!-- endogeneCategory Melanin RETIRÉ : test comparatif confirmé — la
+         fuite de peau vers des pawns non-Sweepers persistait avec Melanin
+         présent, et n'a été réglée qu'en ajoutant exclusionTags ci-dessous.
+         Melanin ne servait donc qu'à masquer ce gène de la liste de
+         sélection de l'éditeur de xénotype (effet de bord du moteur), sans
+         réel rôle protecteur ici. exclusionTags SkinColorOverride reste en
+         place et suffit à empêcher la sélection aléatoire dans le pool de
+         couleur de peau "naturelle" de N'IMPORTE QUEL pawn humanoïde. Même
+         tag que celui du GeneDef vanilla "GeneSkinColorOverride" de
+         Biotech pour ce cas précis (gène qui REMPLACE la peau, pas une
+         variante naturelle parmi d'autres). -->
+    <exclusionTags>
+      <li>SkinColorOverride</li>
+    </exclusionTags>
     <skinColorBase>(0.10, 0.10, 0.13)</skinColorBase>
     <skinColorOverride>(0.06, 0.06, 0.10)</skinColorOverride>
 
     <!-- Cheveux : forcés noirs et masqués -->
     <forcedHair>Shaved</forcedHair>
     <hairColorOverride>(0.05, 0.03, 0.03)</hairColorOverride>
+
+    <!-- Asexualité / aromantisme : les Sweepers ne recherchent ni relation
+         amoureuse, ni "lovin'". Le jeu ne distingue pas asexuel/aromantique
+         comme deux axes séparés — le trait Asexual couvre les deux à la
+         fois côté vanilla. lovinMTBFactor=0 supprime en plus l'activité
+         "lovin'" elle-même (indépendamment des tentatives de relation).
+         missingGeneRomanceChanceFactor=0 (déjà présent) réduisait déjà
+         l'attirance envers les non-Sweepers, mais pas entre Sweepers ni
+         l'aromantisme en général — d'où les deux ajouts ci-dessous. -->
+    <lovinMTBFactor>0</lovinMTBFactor>
     <missingGeneRomanceChanceFactor>0</missingGeneRomanceChanceFactor>
+    <forcedTraits>
+      <li>
+        <def>Asexual</def>
+      </li>
+    </forcedTraits>
 
     <!-- Pas de vêtements "normaux" : le Sweeper ne peut porter
          que des armures compatibles (requiredGenes: PM_LiquidBody) -->

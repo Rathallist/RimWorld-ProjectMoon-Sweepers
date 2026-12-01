@@ -6,4 +6,22 @@
   <PM_Meme_Sweeper.label>sweeper</PM_Meme_Sweeper.label>
   <PM_Meme_Sweeper.description>Sweepers see themselves as the cleaners of the Backstreets. When night comes, everything becomes trash to be swept. They live in the shadows, despise filth, and form metaphorical "families" bound by community rather than blood.</PM_Meme_Sweeper.description>
 
+  <PM_Meme_Sweeper.generalRules.rulesStrings.0>memeAdjective->sweeper</PM_Meme_Sweeper.generalRules.rulesStrings.0>
+  <PM_Meme_Sweeper.generalRules.rulesStrings.1>memeAdjective->nocturnal</PM_Meme_Sweeper.generalRules.rulesStrings.1>
+  <PM_Meme_Sweeper.generalRules.rulesStrings.2>memeConcept->the sweeping</PM_Meme_Sweeper.generalRules.rulesStrings.2>
+  <PM_Meme_Sweeper.generalRules.rulesStrings.3>memeConcept->the Backstreets</PM_Meme_Sweeper.generalRules.rulesStrings.3>
+  <PM_Meme_Sweeper.generalRules.rulesStrings.4>memeLeaderNoun->boss</PM_Meme_Sweeper.generalRules.rulesStrings.4>
+  <PM_Meme_Sweeper.generalRules.rulesStrings.5>memeLeaderAdjective->nocturnal</PM_Meme_Sweeper.generalRules.rulesStrings.5>
+  <PM_Meme_Sweeper.generalRules.rulesStrings.6>memeMoralist->guardian</PM_Meme_Sweeper.generalRules.rulesStrings.6>
+
+  <PM_Meme_Sweeper.descriptionMaker.rules.rulesStrings.0>setup(tag=meme_PM_Meme_Sweeper)->[founderName] grew up in the City's Backstreets, sweeping away the trash the Wings ordered erased. [founder_pronoun] understood that cleaning was a sacred duty, and founded our family.</PM_Meme_Sweeper.descriptionMaker.rules.rulesStrings.0>
+  <PM_Meme_Sweeper.descriptionMaker.rules.rulesStrings.1>story(uses=1,tag=meme_PM_Meme_Sweeper)->[founderName] gathered the forgotten of the Backstreets and taught them to salvage anything left behind, living or not, to bring it back and purify it.</PM_Meme_Sweeper.descriptionMaker.rules.rulesStrings.1>
+  <PM_Meme_Sweeper.descriptionMaker.rules.rulesStrings.2>lessonIntro(tag=meme_PM_Meme_Sweeper)->In the endless alleys of the City, under the Wings' orders, I learned a simple truth:</PM_Meme_Sweeper.descriptionMaker.rules.rulesStrings.2>
+  <PM_Meme_Sweeper.descriptionMaker.rules.rulesStrings.3>lesson(tag=meme_PM_Meme_Sweeper)->filth is an offense, and sweeping is our purpose</PM_Meme_Sweeper.descriptionMaker.rules.rulesStrings.3>
+  <PM_Meme_Sweeper.descriptionMaker.rules.rulesStrings.4>lessonReinforcement(tag=meme_PM_Meme_Sweeper)->When Night falls, everything becomes trash to be swept.</PM_Meme_Sweeper.descriptionMaker.rules.rulesStrings.4>
+  <PM_Meme_Sweeper.descriptionMaker.rules.rulesStrings.5>creation(tag=meme_PM_Meme_Sweeper)->[deity0_name] built the City and its endless districts, and entrusted the Sweepers with keeping it clean.</PM_Meme_Sweeper.descriptionMaker.rules.rulesStrings.5>
+  <PM_Meme_Sweeper.descriptionMaker.rules.rulesStrings.6>intro(tag=meme_PM_Meme_Sweeper)->[deity0_name] ordered the first Sweepers to clean the Backstreets during the Night.</PM_Meme_Sweeper.descriptionMaker.rules.rulesStrings.6>
+  <PM_Meme_Sweeper.descriptionMaker.rules.rulesStrings.7>archistFact(tag=meme_PM_Meme_Sweeper)->The Wings' Singularity is a near-divine technology; the Sweepers serve it by purifying the City.</PM_Meme_Sweeper.descriptionMaker.rules.rulesStrings.7>
+  <PM_Meme_Sweeper.descriptionMaker.rules.rulesStrings.8>animistFact(tag=meme_PM_Meme_Sweeper)->Every alley of the City has its own spirit, soothed when clean, angered when filth accumulates.</PM_Meme_Sweeper.descriptionMaker.rules.rulesStrings.8>
+
 </LanguageData>

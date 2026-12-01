@@ -24,4 +24,67 @@ Status: {3}
 Recharges by striking organic entities with a Hook, or via a vital fuel tap.</PM_Need_TipBody>
   <PM_Need_Dissolved>{0} has dissolved — their Vital Fuel is depleted.</PM_Need_Dissolved>
 
+  <PM_Mother_Starving_Cry>The Mother screams with hunger — {0} is out of Vital Fuel and can no longer sustain itself!</PM_Mother_Starving_Cry>
+  <PM_Mother_Starving_Resolved>{0} has been refueled. The screaming has stopped.</PM_Mother_Starving_Resolved>
+  <PM_Mother_LeveledUp>{0} has grown to level {1}.</PM_Mother_LeveledUp>
+  <PM_Mother_Upgrade>Grow the Mother (level {0})</PM_Mother_Upgrade>
+  <PM_Mother_UpgradeDesc>Consumes {0} Vital Fuel from the network over time to grow the Mother, raising its linked structure capacity to {1}.</PM_Mother_UpgradeDesc>
+  <PM_Mother_CancelUpgrade>Cancel growth</PM_Mother_CancelUpgrade>
+  <PM_Mother_CancelUpgradeDesc>Current progress: {0}%. Cancelling loses the fuel already consumed.</PM_Mother_CancelUpgradeDesc>
+  <PM_Mother_Level>Level: {0}</PM_Mother_Level>
+  <PM_Mother_Capacity>Linked structures: {0} / {1} active ({2} total attached)</PM_Mother_Capacity>
+  <PM_Mother_StarvingStatus>STARVING — passive fuel upkeep not met</PM_Mother_StarvingStatus>
+  <PM_Mother_CooldownStatus>Out of fuel, but resting — a recent sacrifice grants a grace period</PM_Mother_CooldownStatus>
+  <PM_Mother_UpgradingStatus>Growing: {0}%</PM_Mother_UpgradingStatus>
+  <PM_Mother_SacrificeMessage>{0} has sacrificed itself to refuel the Mother.</PM_Mother_SacrificeMessage>
+
+  <PM_ConversionPod_AcceptColonists>Accept colonists</PM_ConversionPod_AcceptColonists>
+  <PM_ConversionPod_AcceptPrisoners>Accept prisoners</PM_ConversionPod_AcceptPrisoners>
+  <PM_ConversionPod_AcceptHostiles>Accept downed hostiles</PM_ConversionPod_AcceptHostiles>
+  <PM_ConversionPod_NotLinked>Not linked to an active Mother</PM_ConversionPod_NotLinked>
+  <PM_ConversionPod_Converting>Converting: {0}%</PM_ConversionPod_Converting>
+  <PM_ConversionPod_Idle>Empty — awaiting a downed pawn</PM_ConversionPod_Idle>
+  <PM_ConversionPod_Complete>{0} has been converted into a Sweeper.</PM_ConversionPod_Complete>
+
+  <PM_ConversionPod_Eject>Eject</PM_ConversionPod_Eject>
+  <PM_ConversionPod_EjectDesc>Removes the pawn from the Pod before completion. The conversion isn't cancelled — it continues on its own, much more slowly, with Manipulation/Moving/Consciousness penalties that grow harsher the less progress had been made.</PM_ConversionPod_EjectDesc>
+  <PM_ConversionPod_DiedDuringConversion>{0} died during conversion. The Pod ejected automatically.</PM_ConversionPod_DiedDuringConversion>
+  <PM_ConversionPod_EjectDeath>{0} did not survive a late ejection from the Conversion Pod.</PM_ConversionPod_EjectDeath>
+  <PM_ConversionPod_EjectBurn>{0} was burned being ejected prematurely from the Pod.</PM_ConversionPod_EjectBurn>
+  <PM_ConversionPod_EjectMaimed>{0} suffered severe injuries being ejected from the Conversion Pod.</PM_ConversionPod_EjectMaimed>
+  <PM_ConversionPod_SteelDelivered>{0} delivered {1} steel to the Conversion Pod.</PM_ConversionPod_SteelDelivered>
+  <PM_ConversionPod_PawnDeposited>{0} has been placed in the Conversion Pod.</PM_ConversionPod_PawnDeposited>
+
+  <PM_Chamber_Produce>Produce a Sweeper</PM_Chamber_Produce>
+  <PM_Chamber_ProduceDesc>Starts autonomous production of a new Sweeper. Consumes {0} Vital Fuel from the network. The Chamber works on its own — no colonist required. Requires being linked (adjacent) to an active Mother.</PM_Chamber_ProduceDesc>
+  <PM_Chamber_Cancel>Cancel production</PM_Chamber_Cancel>
+  <PM_Chamber_CancelDesc>Current progress: {0}%. Cancelling loses the fuel already consumed.</PM_Chamber_CancelDesc>
+  <PM_Chamber_NotLinked>This Chamber is not linked to an active Mother (adjacency required, within capacity).</PM_Chamber_NotLinked>
+  <PM_Chamber_Produced>The Creation Chamber has produced a new Sweeper: {0}.</PM_Chamber_Produced>
+
+  <PM_Network_FuelFed>{0} Vital Fuel added to the network.</PM_Network_FuelFed>
+
+  <PM_Reservoir_OverflowRecovered>Excess Vital Fuel was recovered on deconstruction.</PM_Reservoir_OverflowRecovered>
+  <PM_Reservoir_AcceptManualFeed>Accept manual refueling</PM_Reservoir_AcceptManualFeed>
+  <PM_Reservoir_AcceptManualFeedDesc>When enabled, colonists may haul loose Vital Fuel items here and pour them straight into the network. Off by default, so produced fuel isn't immediately reabsorbed instead of staying available as a physical stock.</PM_Reservoir_AcceptManualFeedDesc>
+
+  <PM_Network_FuelStored>Vital Fuel in network: {0}</PM_Network_FuelStored>
+  <PM_Network_NotConnected>Not connected to the network</PM_Network_NotConnected>
+  <PM_Network_LinkedToMother>Linked to an active Mother</PM_Network_LinkedToMother>
+
+  <PM_Chamber_NotLinkedStatus>NOT linked to an active Mother — production suspended</PM_Chamber_NotLinkedStatus>
+  <PM_Chamber_SpeedIndicator>Speed: {0}% (gestation {1}/2)</PM_Chamber_SpeedIndicator>
+  <PM_Chamber_MultiplicationIndicator>Sweepers per cycle: {0}/3 (multiplication {1}/2)</PM_Chamber_MultiplicationIndicator>
+  <PM_Chamber_EnhancementIndicator>Skill bonus: +{0} (enhancement {1}/2)</PM_Chamber_EnhancementIndicator>
+  <PM_Chamber_Producing>Production in progress: {0}%</PM_Chamber_Producing>
+  <PM_Chamber_Idle>Idle — ready to produce.</PM_Chamber_Idle>
+
+  <PM_ConversionPod_NotLinkedStatus>NOT linked to an active Mother — conversion suspended</PM_ConversionPod_NotLinkedStatus>
+  <PM_ConversionPod_SteelStatus>Steel delivered: {0} / {1}</PM_ConversionPod_SteelStatus>
+
+  <PM_MotherSacrifice_ForcedReason>Mood collapsed while the Mother screams with hunger</PM_MotherSacrifice_ForcedReason>
+
+  <PM_SweeperBond_Voisin>{0} and {1} have become Neighbors.</PM_SweeperBond_Voisin>
+  <PM_SweeperBond_Family>{0} and {1} now consider each other family.</PM_SweeperBond_Family>
+
 </LanguageData>

@@ -55,6 +55,10 @@
     <label>réservoir de carburant vital</label>
     <description>Une cuve qui stocke le Carburant Vital du réseau. Plus vous en construisez, plus la capacité totale du réseau augmente.</description>
     <thingClass>ProjectMoonSweepers.Building_Reservoir</thingClass>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsProduction</li>
+    </thingCategories>
     <category>Building</category>
     <tickerType>Normal</tickerType>
     <graphicData>
@@ -71,6 +75,7 @@
       <MaxHitPoints>200</MaxHitPoints>
       <WorkToBuild>2000</WorkToBuild>
       <Flammability>0.5</Flammability>
+      <Mass>80</Mass>
     </statBases>
     <costList>
       <Steel>80</Steel>

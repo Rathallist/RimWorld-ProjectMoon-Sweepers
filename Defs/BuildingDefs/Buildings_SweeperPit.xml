@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- =====================================================================
+       FOSSE / NID SWEEPER
+       Remplace le manque de confort des Sweepers, qui ne dorment pas et
+       tirent donc rarement profit des lits classiques. Hérite directement
+       de Building_Bed : assignation par pawn ("comme un lit ou un trône"),
+       partage multi-occupants (1 par case occupée, comme un lit double
+       vanilla), gain de confort via le mécanisme "s'allonger" déjà géré
+       nativement par le jeu — aucun job custom nécessaire. Nécessite
+       explicitement CompProperties_AssignableToPawn_Bed en XML : hériter
+       de la classe C# Building_Bed ne suffit pas, ce comp doit être déclaré
+       comme pour n'importe quel lit vanilla (sans lui, Building_Bed plante
+       en interne — get_OwnersForReading()/get_PlayerCanSeeOwners()).
+
+       Trois paliers :
+       - Fosse nue : débloquée directement par PM_Research_VitalFuel
+         (analyse du carburant vital), gratuite, pas de matériau.
+       - Nid Sweeper : recherche PM_Research_SweeperNest, garni de tissu
+         (toile à hyperfibre selon le matériau utilisé).
+       - Nid Sweeper luxueux : recherche PM_Research_SweeperNestLuxe,
+         même principe mais construction nettement plus raffinée (confort/
+         beauté de base supérieurs), toujours en stuff tissu — la qualité
+         du tissu ET du travail de fabrication comptent l'une comme l'autre.
+
+       Chaque palier en deux tailles (2x1 / 4x2) pour un nombre de Sweepers
+       variable.
+
+       Bonus supplémentaires (obscurité, présence de Voisin/Famille
+       choisie, proximité de la Mother) gérés par GameComponent_SweeperPitBonus,
+       en plus de ce que Building_Bed calcule déjà nativement (confort de
+       base, effet de la pièce — intérieur, beauté, température).
+  ===================================================================== -->
+
+  <ThingDef Name="PM_SweeperPitBase" ParentName="BuildingBase" Abstract="True">
+    <category>Building</category>
+    <thingClass>ProjectMoonSweepers.Building_SweeperPit</thingClass>
+    <selectable>true</selectable>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>Standable</passability>
+    <pathCost>30</pathCost>
+    <useHitPoints>true</useHitPoints>
+    <designationCategory>Furniture</designationCategory>
+    <constructEffect>ConstructMetal</constructEffect>
+    <thingCategories>
+      <li>BuildingsFurniture</li>
+    </thingCategories>
+    <building>
+      <bed_showSleeperBody>true</bed_showSleeperBody>
+      <bed_humanlike>true</bed_humanlike>
+    </building>
+    <comps>
+      <li Class="CompProperties_AssignableToPawn">
+        <drawAssignmentOverlay>false</drawAssignmentOverlay>
+        <compClass>CompAssignableToPawn_Bed</compClass>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <!-- ─────────────────────────── Palier 1 : Fosse nue ─────────────────────────── -->
+
+  <ThingDef ParentName="PM_SweeperPitBase">
+    <defName>PM_SweeperPit_Simple_Small</defName>
+    <label>fosse Sweeper (petite)</label>
+    <description>Un simple trou aménagé dans le sol, sans le moindre confort apparent — mais pour un Sweeper, se tasser ici avec ses proches suffit à faire remonter le moral. Ne coûte presque rien.</description>
+    <graphicData>
+      <texPath>Things/Building/PM_SweeperPit_Simple</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2, 1)</drawSize>
+    </graphicData>
+    <size>(2, 1)</size>
+    <costList>
+      <Steel>10</Steel>
+    </costList>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToBuild>400</WorkToBuild>
+      <Flammability>0.3</Flammability>
+      <Beauty>-4</Beauty>
+      <Comfort>0.30</Comfort>
+      <BedRestEffectiveness>0.55</BedRestEffectiveness>
+    </statBases>
+    <researchPrerequisites>
+      <li>PM_Research_VitalFuel</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="PM_SweeperPitBase">
+    <defName>PM_SweeperPit_Simple_Large</defName>
+    <label>fosse Sweeper (grande)</label>
+    <description>Une large fosse nue, sans le moindre confort apparent — mais pour des Sweepers, se tasser ici avec leurs proches suffit à faire remonter le moral. Accueille tout un groupe.</description>
+    <graphicData>
+      <texPath>Things/Building/PM_SweeperPit_Simple</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(4, 2)</drawSize>
+    </graphicData>
+    <size>(4, 2)</size>
+    <costList>
+      <Steel>25</Steel>
+    </costList>
+    <statBases>
+      <MaxHitPoints>150</MaxHitPoints>
+      <WorkToBuild>800</WorkToBuild>
+      <Flammability>0.3</Flammability>
+      <Beauty>-6</Beauty>
+      <Comfort>0.30</Comfort>
+      <BedRestEffectiveness>0.55</BedRestEffectiveness>
+    </statBases>
+    <researchPrerequisites>
+      <li>PM_Research_VitalFuel</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <!-- ─────────────────────────── Palier 2 : Nid Sweeper ─────────────────────────── -->
+
+  <ThingDef ParentName="PM_SweeperPitBase">
+    <defName>PM_SweeperPit_Nest_Small</defName>
+    <label>nid Sweeper (petit)</label>
+    <description>Un nid garni de tissu — de la simple toile à l'hyperfibre selon le matériau utilisé. Bien plus confortable qu'une simple fosse nue, et sa qualité de fabrication compte tout autant que le tissu choisi.</description>
+    <graphicData>
+      <texPath>Things/Building/PM_SweeperPit_Lined</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2, 1)</drawSize>
+    </graphicData>
+    <size>(2, 1)</size>
+    <madeFromStuff>true</madeFromStuff>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <costStuffCount>60</costStuffCount>
+    <costList>
+      <Steel>15</Steel>
+    </costList>
+    <statBases>
+      <MaxHitPoints>150</MaxHitPoints>
+      <WorkToBuild>1200</WorkToBuild>
+      <Flammability>0.5</Flammability>
+      <Beauty>4</Beauty>
+      <Comfort>0.55</Comfort>
+      <BedRestEffectiveness>0.80</BedRestEffectiveness>
+    </statBases>
+    <comps>
+      <li><compClass>CompQuality</compClass></li>
+    </comps>
+    <researchPrerequisites>
+      <li>PM_Research_SweeperNest</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="PM_SweeperPitBase">
+    <defName>PM_SweeperPit_Nest_Large</defName>
+    <label>nid Sweeper (grand)</label>
+    <description>Un large nid garni de tissu — de la simple toile à l'hyperfibre selon le matériau utilisé. Bien plus confortable qu'une simple fosse nue, et sa qualité de fabrication compte tout autant que le tissu choisi. Accueille tout un groupe.</description>
+    <graphicData>
+      <texPath>Things/Building/PM_SweeperPit_Lined</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(4, 2)</drawSize>
+    </graphicData>
+    <size>(4, 2)</size>
+    <madeFromStuff>true</madeFromStuff>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <costStuffCount>150</costStuffCount>
+    <costList>
+      <Steel>35</Steel>
+    </costList>
+    <statBases>
+      <MaxHitPoints>200</MaxHitPoints>
+      <WorkToBuild>2400</WorkToBuild>
+      <Flammability>0.5</Flammability>
+      <Beauty>6</Beauty>
+      <Comfort>0.55</Comfort>
+      <BedRestEffectiveness>0.80</BedRestEffectiveness>
+    </statBases>
+    <comps>
+      <li><compClass>CompQuality</compClass></li>
+    </comps>
+    <researchPrerequisites>
+      <li>PM_Research_SweeperNest</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <!-- ─────────────────────────── Palier 3 : Nid Sweeper luxueux ─────────────────────────── -->
+
+  <ThingDef ParentName="PM_SweeperPitBase">
+    <defName>PM_SweeperPit_NestLuxe_Small</defName>
+    <label>nid Sweeper luxueux (petit)</label>
+    <description>Un nid d'une confection nettement plus raffinée que le modèle standard — la qualité du tissu utilisé ET la finesse du travail de fabrication comptent l'une comme l'autre pour un confort optimal.</description>
+    <graphicData>
+      <texPath>Things/Building/PM_SweeperPit_Lined</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2, 1)</drawSize>
+      <color>(220, 200, 160)</color>
+    </graphicData>
+    <size>(2, 1)</size>
+    <madeFromStuff>true</madeFromStuff>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <costStuffCount>90</costStuffCount>
+    <costList>
+      <Steel>20</Steel>
+    </costList>
+    <statBases>
+      <MaxHitPoints>150</MaxHitPoints>
+      <WorkToBuild>2000</WorkToBuild>
+      <Flammability>0.5</Flammability>
+      <Beauty>9</Beauty>
+      <Comfort>0.75</Comfort>
+      <BedRestEffectiveness>0.95</BedRestEffectiveness>
+    </statBases>
+    <comps>
+      <li><compClass>CompQuality</compClass></li>
+    </comps>
+    <researchPrerequisites>
+      <li>PM_Research_SweeperNestLuxe</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="PM_SweeperPitBase">
+    <defName>PM_SweeperPit_NestLuxe_Large</defName>
+    <label>nid Sweeper luxueux (grand)</label>
+    <description>Un large nid d'une confection nettement plus raffinée que le modèle standard — la qualité du tissu utilisé ET la finesse du travail de fabrication comptent l'une comme l'autre pour un confort optimal. Accueille tout un groupe.</description>
+    <graphicData>
+      <texPath>Things/Building/PM_SweeperPit_Lined</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(4, 2)</drawSize>
+      <color>(220, 200, 160)</color>
+    </graphicData>
+    <size>(4, 2)</size>
+    <madeFromStuff>true</madeFromStuff>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <costStuffCount>220</costStuffCount>
+    <costList>
+      <Steel>45</Steel>
+    </costList>
+    <statBases>
+      <MaxHitPoints>200</MaxHitPoints>
+      <WorkToBuild>4000</WorkToBuild>
+      <Flammability>0.5</Flammability>
+      <Beauty>12</Beauty>
+      <Comfort>0.75</Comfort>
+      <BedRestEffectiveness>0.95</BedRestEffectiveness>
+    </statBases>
+    <comps>
+      <li><compClass>CompQuality</compClass></li>
+    </comps>
+    <researchPrerequisites>
+      <li>PM_Research_SweeperNestLuxe</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+</Defs>

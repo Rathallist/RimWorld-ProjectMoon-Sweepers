@@ -5,13 +5,18 @@ using Verse;
 namespace ProjectMoonSweepers
 {
     /// <summary>
-    /// Building animé pour la Mother. L'animation par frames ne tourne QUE
-    /// pendant la gestation (CompMother.IsProducing == true). Au repos, affiche
-    /// le sprite statique. Technique override Graphic (façon wind turbine).
+    /// Building animé pour la Chambre de création. L'animation par frames ne
+    /// tourne QUE pendant la gestation (CompCreationChamber.IsProducing ==
+    /// true). Au repos, affiche le sprite statique. Technique override
+    /// Graphic (façon wind turbine).
+    ///
+    /// Reprend le sprite/l'animation qu'utilisait l'ancienne Mother
+    /// monolithique — c'est désormais la Chambre qui produit les Sweepers,
+    /// la Mother centrale n'étant plus qu'un hub (voir Building_Mother).
     /// </summary>
-    public class Building_Mother : Building
+    public class Building_CreationChamber : Building
     {
-        private CompMother motherComp;
+        private CompCreationChamber chamberComp;
         private int currentFrame = 0;
         private int tickCounter = 0;
         private Graphic[] frameGraphics;
@@ -27,7 +32,7 @@ namespace ProjectMoonSweepers
         public override void SpawnSetup(Map map, bool respawningAfterLoad)
         {
             base.SpawnSetup(map, respawningAfterLoad);
-            motherComp = GetComp<CompMother>();
+            chamberComp = GetComp<CompCreationChamber>();
         }
 
         private void EnsureLoaded()
@@ -49,7 +54,7 @@ namespace ProjectMoonSweepers
             }
         }
 
-        private bool IsAnimating => motherComp != null && motherComp.IsProducing;
+        private bool IsAnimating => chamberComp != null && chamberComp.IsProducing;
 
         public override Graphic Graphic
         {

@@ -33,4 +33,64 @@
     </requiredCapacities>
   </WorkGiverDef>
 
+  <!-- WorkGiver pour faire les bills à la Forge d'alliage -->
+  <WorkGiverDef>
+    <defName>PM_DoBillsAlloyForge</defName>
+    <label>faire les bills de la forge d'alliage</label>
+    <giverClass>RimWorld.WorkGiver_DoBill</giverClass>
+    <workType>Crafting</workType>
+    <priorityInType>96</priorityInType>
+    <fixedBillGiverDefs>
+      <li>PM_AlloyForge</li>
+    </fixedBillGiverDefs>
+    <verb>travailler</verb>
+    <gerund>travaillant à la forge d'alliage</gerund>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+  </WorkGiverDef>
+
+
+  <WorkGiverDef>
+    <defName>PM_CarryToConversionPod</defName>
+    <label>transporter vers la Capsule de conversion</label>
+    <giverClass>ProjectMoonSweepers.WorkGiver_CarryToConversionPod</giverClass>
+    <workType>Hauling</workType>
+    <priorityInType>90</priorityInType>
+    <verb>transporter</verb>
+    <gerund>transportant un pawn vers la Capsule de conversion</gerund>
+    <requiredCapacities>
+      <li>Manipulation</li>
+      <li>Moving</li>
+    </requiredCapacities>
+  </WorkGiverDef>
+
+  <WorkGiverDef>
+    <defName>PM_HaulSteelToConversionPod</defName>
+    <label>apporter de l'acier à la Capsule de conversion</label>
+    <giverClass>ProjectMoonSweepers.WorkGiver_HaulSteelToConversionPod</giverClass>
+    <workType>Hauling</workType>
+    <priorityInType>92</priorityInType>
+    <verb>apporter</verb>
+    <gerund>apportant de l'acier à la Capsule de conversion</gerund>
+    <requiredCapacities>
+      <li>Manipulation</li>
+      <li>Moving</li>
+    </requiredCapacities>
+  </WorkGiverDef>
+
+  <WorkGiverDef>
+    <defName>PM_FeedFuelToNetwork</defName>
+    <label>déverser le carburant vital dans le réseau</label>
+    <giverClass>ProjectMoonSweepers.WorkGiver_FeedFuelToNetwork</giverClass>
+    <workType>Hauling</workType>
+    <priorityInType>88</priorityInType>
+    <verb>déverser</verb>
+    <gerund>déversant du carburant vital dans le réseau</gerund>
+    <requiredCapacities>
+      <li>Manipulation</li>
+      <li>Moving</li>
+    </requiredCapacities>
+  </WorkGiverDef>
+
 </Defs>

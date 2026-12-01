@@ -1,0 +1,1279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="PM_SweeperArmorBase">
+    <defName>PM_Armor_SweeperHelm_Gold</defName>
+    <label>casque de Sweeper en or indigo</label>
+    <description>Un casque de Sweeper forgé en or indigo — l'éclat du métal précieux prime sur la protection brute.</description>
+    <thingCategories>
+      <li>ArmorHeadgear</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/PM_SweeperHelm/PM_SweeperHelm</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(200, 175, 95)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>260</MaxHitPoints>
+      <Mass>4.0</Mass>
+      <MarketValue>416</MarketValue>
+      <Beauty>6</Beauty>
+      <ArmorRating_Sharp>0.58</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.43</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.26</ArmorRating_Heat>
+      <Insulation_Cold>4</Insulation_Cold>
+      <Insulation_Heat>-4</Insulation_Heat>
+    </statBases>
+    <costList>
+      <PM_IndigoGold>21</PM_IndigoGold>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>FullHead</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/PM_SweeperHelm/PM_SweeperHelm</wornGraphicPath>
+      <layers>
+        <li>Overhead</li>
+        <li>EyeCover</li>
+      </layers>
+      <hatRenderedFrontOfFace>true</hatRenderedFrontOfFace>
+      <shellRenderedBehindHead>false</shellRenderedBehindHead>
+    </apparel>
+    <recipeMaker>
+      <researchPrerequisite>PM_Research_ExoticAlloys</researchPrerequisite>
+      <workAmount>2200</workAmount>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers>
+        <li>PM_AlloyForge</li>
+      </recipeUsers>
+    </recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="PM_SweeperArmorBase">
+    <defName>PM_Armor_SweeperChest_Gold</defName>
+    <label>plastron de Sweeper en or indigo</label>
+    <description>Un plastron de Sweeper forgé en or indigo — l'éclat du métal précieux prime sur la protection brute.</description>
+    <thingCategories>
+      <li>ApparelArmor</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/PM_SweeperChest/PM_SweeperChest</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(200, 175, 95)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>450</MaxHitPoints>
+      <Mass>8.9</Mass>
+      <MarketValue>624</MarketValue>
+      <Beauty>12</Beauty>
+      <ArmorRating_Sharp>0.68</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.51</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.3</ArmorRating_Heat>
+      <Insulation_Cold>7</Insulation_Cold>
+      <Insulation_Heat>-7</Insulation_Heat>
+    </statBases>
+    <costList>
+      <PM_IndigoGold>38</PM_IndigoGold>
+      <ComponentIndustrial>5</ComponentIndustrial>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Shoulders</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/PM_SweeperChest/PM_SweeperChest</wornGraphicPath>
+      <layers>
+        <li>Shell</li>
+      </layers>
+    </apparel>
+    <recipeMaker>
+      <researchPrerequisite>PM_Research_ExoticAlloys</researchPrerequisite>
+      <workAmount>2200</workAmount>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers>
+        <li>PM_AlloyForge</li>
+      </recipeUsers>
+    </recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="PM_SweeperArmorBase">
+    <defName>PM_Armor_SweeperLegs_Gold</defName>
+    <label>jambières de Sweeper en or indigo</label>
+    <description>Un jambières de Sweeper forgé en or indigo — l'éclat du métal précieux prime sur la protection brute.</description>
+    <thingCategories>
+      <li>ApparelArmor</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Item/Apparel/PM_SweeperLegs_icon</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(200, 175, 95)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>320</MaxHitPoints>
+      <Mass>6.8</Mass>
+      <MarketValue>390</MarketValue>
+      <Beauty>8</Beauty>
+      <ArmorRating_Sharp>0.56</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.43</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.25</ArmorRating_Heat>
+      <Insulation_Cold>5</Insulation_Cold>
+      <Insulation_Heat>-5</Insulation_Heat>
+    </statBases>
+    <costList>
+      <PM_IndigoGold>31</PM_IndigoGold>
+      <ComponentIndustrial>4</ComponentIndustrial>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/PM_SweeperLegs/PM_SweeperLegs</wornGraphicPath>
+      <layers>
+        <li>Shell</li>
+      </layers>
+    </apparel>
+    <recipeMaker>
+      <researchPrerequisite>PM_Research_ExoticAlloys</researchPrerequisite>
+      <workAmount>2200</workAmount>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers>
+        <li>PM_AlloyForge</li>
+      </recipeUsers>
+    </recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="PM_SweeperArmorBase">
+    <defName>PM_Armor_SweeperArms_Gold</defName>
+    <label>brassards de Sweeper en or indigo</label>
+    <description>Un brassards de Sweeper forgé en or indigo — l'éclat du métal précieux prime sur la protection brute.</description>
+    <thingCategories>
+      <li>ApparelArmor</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/PM_SweeperArms/PM_SweeperArms</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(200, 175, 95)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>260</MaxHitPoints>
+      <Mass>4.4</Mass>
+      <MarketValue>312</MarketValue>
+      <Beauty>5</Beauty>
+      <ArmorRating_Sharp>0.54</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.41</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.22</ArmorRating_Heat>
+      <Insulation_Cold>4</Insulation_Cold>
+      <Insulation_Heat>-4</Insulation_Heat>
+    </statBases>
+    <costList>
+      <PM_IndigoGold>24</PM_IndigoGold>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Arms</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/PM_SweeperArms/PM_SweeperArms</wornGraphicPath>
+      <layers>
+        <li>Shell</li>
+      </layers>
+    </apparel>
+    <recipeMaker>
+      <researchPrerequisite>PM_Research_ExoticAlloys</researchPrerequisite>
+      <workAmount>2200</workAmount>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers>
+        <li>PM_AlloyForge</li>
+      </recipeUsers>
+    </recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="PM_SweeperArmorBase">
+    <defName>PM_Armor_SweeperHeavyChest_Gold</defName>
+    <label>plastron lourd de Sweeper en or indigo</label>
+    <description>Un plastron lourd de Sweeper forgé en or indigo — l'éclat du métal précieux prime sur la protection brute.</description>
+    <thingCategories>
+      <li>ApparelArmor</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/PM_SweeperHeavyChest/PM_SweeperHeavyChest</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(200, 175, 95)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>620</MaxHitPoints>
+      <Mass>15.2</Mass>
+      <MarketValue>910</MarketValue>
+      <Beauty>16</Beauty>
+      <MoveSpeed>-0.4</MoveSpeed>
+      <ArmorRating_Sharp>0.75</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.61</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.38</ArmorRating_Heat>
+      <Insulation_Cold>10</Insulation_Cold>
+      <Insulation_Heat>-8</Insulation_Heat>
+    </statBases>
+    <costList>
+      <PM_IndigoGold>63</PM_IndigoGold>
+      <ComponentIndustrial>10</ComponentIndustrial>
+      <ComponentSpacer>3</ComponentSpacer>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Shoulders</li>
+        <li>Neck</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/PM_SweeperHeavyChest/PM_SweeperHeavyChest</wornGraphicPath>
+      <layers>
+        <li>Shell</li>
+      </layers>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+    </apparel>
+    <recipeMaker>
+      <researchPrerequisite>PM_Research_ExoticAlloys</researchPrerequisite>
+      <workAmount>4200</workAmount>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers>
+        <li>PM_AlloyForge</li>
+      </recipeUsers>
+    </recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="PM_SweeperArmorBase">
+    <defName>PM_Armor_SweeperHelm_Silver</defName>
+    <label>casque de Sweeper en argent indigo</label>
+    <description>Un casque de Sweeper forgé en argent indigo — plus léger et abordable que l'or indigo, pour un éclat similaire.</description>
+    <thingCategories>
+      <li>ArmorHeadgear</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/PM_SweeperHelm/PM_SweeperHelm</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(185, 185, 205)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>260</MaxHitPoints>
+      <Mass>3.4</Mass>
+      <MarketValue>416</MarketValue>
+      <Beauty>4</Beauty>
+      <ArmorRating_Sharp>0.61</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.45</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.27</ArmorRating_Heat>
+      <Insulation_Cold>5</Insulation_Cold>
+      <Insulation_Heat>-5</Insulation_Heat>
+    </statBases>
+    <costList>
+      <PM_IndigoSilver>24</PM_IndigoSilver>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>FullHead</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/PM_SweeperHelm/PM_SweeperHelm</wornGraphicPath>
+      <layers>
+        <li>Overhead</li>
+        <li>EyeCover</li>
+      </layers>
+      <hatRenderedFrontOfFace>true</hatRenderedFrontOfFace>
+      <shellRenderedBehindHead>false</shellRenderedBehindHead>
+    </apparel>
+    <recipeMaker>
+      <researchPrerequisite>PM_Research_ExoticAlloys</researchPrerequisite>
+      <workAmount>2200</workAmount>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers>
+        <li>PM_AlloyForge</li>
+      </recipeUsers>
+    </recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="PM_SweeperArmorBase">
+    <defName>PM_Armor_SweeperChest_Silver</defName>
+    <label>plastron de Sweeper en argent indigo</label>
+    <description>Un plastron de Sweeper forgé en argent indigo — plus léger et abordable que l'or indigo, pour un éclat similaire.</description>
+    <thingCategories>
+      <li>ApparelArmor</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/PM_SweeperChest/PM_SweeperChest</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(185, 185, 205)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>450</MaxHitPoints>
+      <Mass>7.7</Mass>
+      <MarketValue>624</MarketValue>
+      <Beauty>9</Beauty>
+      <ArmorRating_Sharp>0.7</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.53</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.31</ArmorRating_Heat>
+      <Insulation_Cold>7</Insulation_Cold>
+      <Insulation_Heat>-7</Insulation_Heat>
+    </statBases>
+    <costList>
+      <PM_IndigoSilver>44</PM_IndigoSilver>
+      <ComponentIndustrial>5</ComponentIndustrial>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Shoulders</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/PM_SweeperChest/PM_SweeperChest</wornGraphicPath>
+      <layers>
+        <li>Shell</li>
+      </layers>
+    </apparel>
+    <recipeMaker>
+      <researchPrerequisite>PM_Research_ExoticAlloys</researchPrerequisite>
+      <workAmount>2200</workAmount>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers>
+        <li>PM_AlloyForge</li>
+      </recipeUsers>
+    </recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="PM_SweeperArmorBase">
+    <defName>PM_Armor_SweeperLegs_Silver</defName>
+    <label>jambières de Sweeper en argent indigo</label>
+    <description>Un jambières de Sweeper forgé en argent indigo — plus léger et abordable que l'or indigo, pour un éclat similaire.</description>
+    <thingCategories>
+      <li>ApparelArmor</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Item/Apparel/PM_SweeperLegs_icon</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(185, 185, 205)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>320</MaxHitPoints>
+      <Mass>5.9</Mass>
+      <MarketValue>390</MarketValue>
+      <Beauty>6</Beauty>
+      <ArmorRating_Sharp>0.58</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.45</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.26</ArmorRating_Heat>
+      <Insulation_Cold>5</Insulation_Cold>
+      <Insulation_Heat>-5</Insulation_Heat>
+    </statBases>
+    <costList>
+      <PM_IndigoSilver>36</PM_IndigoSilver>
+      <ComponentIndustrial>4</ComponentIndustrial>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/PM_SweeperLegs/PM_SweeperLegs</wornGraphicPath>
+      <layers>
+        <li>Shell</li>
+      </layers>
+    </apparel>
+    <recipeMaker>
+      <researchPrerequisite>PM_Research_ExoticAlloys</researchPrerequisite>
+      <workAmount>2200</workAmount>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers>
+        <li>PM_AlloyForge</li>
+      </recipeUsers>
+    </recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="PM_SweeperArmorBase">
+    <defName>PM_Armor_SweeperArms_Silver</defName>
+    <label>brassards de Sweeper en argent indigo</label>
+    <description>Un brassards de Sweeper forgé en argent indigo — plus léger et abordable que l'or indigo, pour un éclat similaire.</description>
+    <thingCategories>
+      <li>ApparelArmor</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/PM_SweeperArms/PM_SweeperArms</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(185, 185, 205)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>260</MaxHitPoints>
+      <Mass>3.8</Mass>
+      <MarketValue>312</MarketValue>
+      <Beauty>4</Beauty>
+      <ArmorRating_Sharp>0.56</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.43</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.23</ArmorRating_Heat>
+      <Insulation_Cold>4</Insulation_Cold>
+      <Insulation_Heat>-4</Insulation_Heat>
+    </statBases>
+    <costList>
+      <PM_IndigoSilver>28</PM_IndigoSilver>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Arms</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/PM_SweeperArms/PM_SweeperArms</wornGraphicPath>
+      <layers>
+        <li>Shell</li>
+      </layers>
+    </apparel>
+    <recipeMaker>
+      <researchPrerequisite>PM_Research_ExoticAlloys</researchPrerequisite>
+      <workAmount>2200</workAmount>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers>
+        <li>PM_AlloyForge</li>
+      </recipeUsers>
+    </recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="PM_SweeperArmorBase">
+    <defName>PM_Armor_SweeperHeavyChest_Silver</defName>
+    <label>plastron lourd de Sweeper en argent indigo</label>
+    <description>Un plastron lourd de Sweeper forgé en argent indigo — plus léger et abordable que l'or indigo, pour un éclat similaire.</description>
+    <thingCategories>
+      <li>ApparelArmor</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/PM_SweeperHeavyChest/PM_SweeperHeavyChest</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(185, 185, 205)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>620</MaxHitPoints>
+      <Mass>13.1</Mass>
+      <MarketValue>910</MarketValue>
+      <Beauty>12</Beauty>
+      <MoveSpeed>-0.4</MoveSpeed>
+      <ArmorRating_Sharp>0.78</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.64</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.39</ArmorRating_Heat>
+      <Insulation_Cold>10</Insulation_Cold>
+      <Insulation_Heat>-9</Insulation_Heat>
+    </statBases>
+    <costList>
+      <PM_IndigoSilver>72</PM_IndigoSilver>
+      <ComponentIndustrial>10</ComponentIndustrial>
+      <ComponentSpacer>3</ComponentSpacer>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Shoulders</li>
+        <li>Neck</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/PM_SweeperHeavyChest/PM_SweeperHeavyChest</wornGraphicPath>
+      <layers>
+        <li>Shell</li>
+      </layers>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+    </apparel>
+    <recipeMaker>
+      <researchPrerequisite>PM_Research_ExoticAlloys</researchPrerequisite>
+      <workAmount>4200</workAmount>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers>
+        <li>PM_AlloyForge</li>
+      </recipeUsers>
+    </recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="PM_SweeperArmorBase" MayRequire="Ludeon.RimWorld.Anomaly">
+    <defName>PM_Armor_SweeperHelm_Bioferrite</defName>
+    <label>casque de Sweeper en bioferrite indigo</label>
+    <description>Un casque de Sweeper forgé en bioferrite indigo — ses propriétés psychoréactives, amplifiées par le Carburant Vital, ouvrent l'esprit du porteur aux phénomènes psychiques.</description>
+    <thingCategories>
+      <li>ArmorHeadgear</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/PM_SweeperHelm/PM_SweeperHelm</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(100, 65, 135)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>260</MaxHitPoints>
+      <Mass>3.8</Mass>
+      <MarketValue>304</MarketValue>
+      <ArmorRating_Sharp>0.66</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.49</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.3</ArmorRating_Heat>
+      <Insulation_Cold>5</Insulation_Cold>
+      <Insulation_Heat>-5</Insulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PsychicSensitivity>0.15</PsychicSensitivity>
+    </equippedStatOffsets>
+    <costList>
+      <PM_IndigoBioferrite>24</PM_IndigoBioferrite>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>FullHead</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/PM_SweeperHelm/PM_SweeperHelm</wornGraphicPath>
+      <layers>
+        <li>Overhead</li>
+        <li>EyeCover</li>
+      </layers>
+      <hatRenderedFrontOfFace>true</hatRenderedFrontOfFace>
+      <shellRenderedBehindHead>false</shellRenderedBehindHead>
+    </apparel>
+    <recipeMaker>
+      <researchPrerequisite>PM_Research_ExoticAlloys</researchPrerequisite>
+      <workAmount>2200</workAmount>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers>
+        <li>PM_AlloyForge</li>
+      </recipeUsers>
+    </recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="PM_SweeperArmorBase" MayRequire="Ludeon.RimWorld.Anomaly">
+    <defName>PM_Armor_SweeperChest_Bioferrite</defName>
+    <label>plastron de Sweeper en bioferrite indigo</label>
+    <description>Un plastron de Sweeper forgé en bioferrite indigo — ses propriétés psychoréactives, amplifiées par le Carburant Vital, ouvrent l'esprit du porteur aux phénomènes psychiques.</description>
+    <thingCategories>
+      <li>ApparelArmor</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/PM_SweeperChest/PM_SweeperChest</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(100, 65, 135)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>450</MaxHitPoints>
+      <Mass>8.5</Mass>
+      <MarketValue>456</MarketValue>
+      <ArmorRating_Sharp>0.77</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.58</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.34</ArmorRating_Heat>
+      <Insulation_Cold>8</Insulation_Cold>
+      <Insulation_Heat>-8</Insulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PsychicSensitivity>0.35</PsychicSensitivity>
+    </equippedStatOffsets>
+    <costList>
+      <PM_IndigoBioferrite>44</PM_IndigoBioferrite>
+      <ComponentIndustrial>5</ComponentIndustrial>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Shoulders</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/PM_SweeperChest/PM_SweeperChest</wornGraphicPath>
+      <layers>
+        <li>Shell</li>
+      </layers>
+    </apparel>
+    <recipeMaker>
+      <researchPrerequisite>PM_Research_ExoticAlloys</researchPrerequisite>
+      <workAmount>2200</workAmount>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers>
+        <li>PM_AlloyForge</li>
+      </recipeUsers>
+    </recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="PM_SweeperArmorBase" MayRequire="Ludeon.RimWorld.Anomaly">
+    <defName>PM_Armor_SweeperLegs_Bioferrite</defName>
+    <label>jambières de Sweeper en bioferrite indigo</label>
+    <description>Un jambières de Sweeper forgé en bioferrite indigo — ses propriétés psychoréactives, amplifiées par le Carburant Vital, ouvrent l'esprit du porteur aux phénomènes psychiques.</description>
+    <thingCategories>
+      <li>ApparelArmor</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Item/Apparel/PM_SweeperLegs_icon</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(100, 65, 135)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>320</MaxHitPoints>
+      <Mass>6.5</Mass>
+      <MarketValue>285</MarketValue>
+      <ArmorRating_Sharp>0.64</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.49</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.28</ArmorRating_Heat>
+      <Insulation_Cold>6</Insulation_Cold>
+      <Insulation_Heat>-6</Insulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PsychicSensitivity>0.15</PsychicSensitivity>
+    </equippedStatOffsets>
+    <costList>
+      <PM_IndigoBioferrite>36</PM_IndigoBioferrite>
+      <ComponentIndustrial>4</ComponentIndustrial>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/PM_SweeperLegs/PM_SweeperLegs</wornGraphicPath>
+      <layers>
+        <li>Shell</li>
+      </layers>
+    </apparel>
+    <recipeMaker>
+      <researchPrerequisite>PM_Research_ExoticAlloys</researchPrerequisite>
+      <workAmount>2200</workAmount>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers>
+        <li>PM_AlloyForge</li>
+      </recipeUsers>
+    </recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="PM_SweeperArmorBase" MayRequire="Ludeon.RimWorld.Anomaly">
+    <defName>PM_Armor_SweeperArms_Bioferrite</defName>
+    <label>brassards de Sweeper en bioferrite indigo</label>
+    <description>Un brassards de Sweeper forgé en bioferrite indigo — ses propriétés psychoréactives, amplifiées par le Carburant Vital, ouvrent l'esprit du porteur aux phénomènes psychiques.</description>
+    <thingCategories>
+      <li>ApparelArmor</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/PM_SweeperArms/PM_SweeperArms</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(100, 65, 135)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>260</MaxHitPoints>
+      <Mass>4.2</Mass>
+      <MarketValue>228</MarketValue>
+      <ArmorRating_Sharp>0.61</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.47</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.26</ArmorRating_Heat>
+      <Insulation_Cold>4</Insulation_Cold>
+      <Insulation_Heat>-4</Insulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PsychicSensitivity>0.1</PsychicSensitivity>
+    </equippedStatOffsets>
+    <costList>
+      <PM_IndigoBioferrite>28</PM_IndigoBioferrite>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Arms</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/PM_SweeperArms/PM_SweeperArms</wornGraphicPath>
+      <layers>
+        <li>Shell</li>
+      </layers>
+    </apparel>
+    <recipeMaker>
+      <researchPrerequisite>PM_Research_ExoticAlloys</researchPrerequisite>
+      <workAmount>2200</workAmount>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers>
+        <li>PM_AlloyForge</li>
+      </recipeUsers>
+    </recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="PM_SweeperArmorBase" MayRequire="Ludeon.RimWorld.Anomaly">
+    <defName>PM_Armor_SweeperHeavyChest_Bioferrite</defName>
+    <label>plastron lourd de Sweeper en bioferrite indigo</label>
+    <description>Un plastron lourd de Sweeper forgé en bioferrite indigo — ses propriétés psychoréactives, amplifiées par le Carburant Vital, ouvrent l'esprit du porteur aux phénomènes psychiques.</description>
+    <thingCategories>
+      <li>ApparelArmor</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/PM_SweeperHeavyChest/PM_SweeperHeavyChest</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(100, 65, 135)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>620</MaxHitPoints>
+      <Mass>14.5</Mass>
+      <MarketValue>665</MarketValue>
+      <MoveSpeed>-0.4</MoveSpeed>
+      <ArmorRating_Sharp>0.85</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.7</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.42</ArmorRating_Heat>
+      <Insulation_Cold>11</Insulation_Cold>
+      <Insulation_Heat>-9</Insulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PsychicSensitivity>0.45</PsychicSensitivity>
+    </equippedStatOffsets>
+    <costList>
+      <PM_IndigoBioferrite>72</PM_IndigoBioferrite>
+      <ComponentIndustrial>10</ComponentIndustrial>
+      <ComponentSpacer>3</ComponentSpacer>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Shoulders</li>
+        <li>Neck</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/PM_SweeperHeavyChest/PM_SweeperHeavyChest</wornGraphicPath>
+      <layers>
+        <li>Shell</li>
+      </layers>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+    </apparel>
+    <recipeMaker>
+      <researchPrerequisite>PM_Research_ExoticAlloys</researchPrerequisite>
+      <workAmount>4200</workAmount>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers>
+        <li>PM_AlloyForge</li>
+      </recipeUsers>
+    </recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="PM_SweeperArmorBase">
+    <defName>PM_Armor_SweeperHelm_Uranium</defName>
+    <label>casque de Sweeper en uranium indigo</label>
+    <description>Un casque de Sweeper forgé en uranium indigo — d'une densité extrême qui absorbe les chocs les plus violents, au prix d'un poids conséquent.</description>
+    <thingCategories>
+      <li>ArmorHeadgear</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/PM_SweeperHelm/PM_SweeperHelm</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(55, 85, 65)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>273</MaxHitPoints>
+      <Mass>4.6</Mass>
+      <MarketValue>336</MarketValue>
+      <ArmorRating_Sharp>0.78</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.78</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.35</ArmorRating_Heat>
+      <Insulation_Cold>6</Insulation_Cold>
+      <Insulation_Heat>-6</Insulation_Heat>
+    </statBases>
+    <costList>
+      <PM_IndigoUranium>27</PM_IndigoUranium>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>FullHead</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/PM_SweeperHelm/PM_SweeperHelm</wornGraphicPath>
+      <layers>
+        <li>Overhead</li>
+        <li>EyeCover</li>
+      </layers>
+      <hatRenderedFrontOfFace>true</hatRenderedFrontOfFace>
+      <shellRenderedBehindHead>false</shellRenderedBehindHead>
+    </apparel>
+    <recipeMaker>
+      <researchPrerequisite>PM_Research_ExoticAlloys</researchPrerequisite>
+      <workAmount>2200</workAmount>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers>
+        <li>PM_AlloyForge</li>
+      </recipeUsers>
+    </recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="PM_SweeperArmorBase">
+    <defName>PM_Armor_SweeperChest_Uranium</defName>
+    <label>plastron de Sweeper en uranium indigo</label>
+    <description>Un plastron de Sweeper forgé en uranium indigo — d'une densité extrême qui absorbe les chocs les plus violents, au prix d'un poids conséquent.</description>
+    <thingCategories>
+      <li>ApparelArmor</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/PM_SweeperChest/PM_SweeperChest</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(55, 85, 65)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>472</MaxHitPoints>
+      <Mass>10.2</Mass>
+      <MarketValue>504</MarketValue>
+      <ArmorRating_Sharp>0.9</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.98</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.4</ArmorRating_Heat>
+      <Insulation_Cold>9</Insulation_Cold>
+      <Insulation_Heat>-9</Insulation_Heat>
+    </statBases>
+    <costList>
+      <PM_IndigoUranium>50</PM_IndigoUranium>
+      <ComponentIndustrial>5</ComponentIndustrial>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Shoulders</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/PM_SweeperChest/PM_SweeperChest</wornGraphicPath>
+      <layers>
+        <li>Shell</li>
+      </layers>
+    </apparel>
+    <recipeMaker>
+      <researchPrerequisite>PM_Research_ExoticAlloys</researchPrerequisite>
+      <workAmount>2200</workAmount>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers>
+        <li>PM_AlloyForge</li>
+      </recipeUsers>
+    </recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="PM_SweeperArmorBase">
+    <defName>PM_Armor_SweeperLegs_Uranium</defName>
+    <label>jambières de Sweeper en uranium indigo</label>
+    <description>Un jambières de Sweeper forgé en uranium indigo — d'une densité extrême qui absorbe les chocs les plus violents, au prix d'un poids conséquent.</description>
+    <thingCategories>
+      <li>ApparelArmor</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Item/Apparel/PM_SweeperLegs_icon</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(55, 85, 65)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>336</MaxHitPoints>
+      <Mass>7.8</Mass>
+      <MarketValue>315</MarketValue>
+      <ArmorRating_Sharp>0.75</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.78</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.33</ArmorRating_Heat>
+      <Insulation_Cold>7</Insulation_Cold>
+      <Insulation_Heat>-7</Insulation_Heat>
+    </statBases>
+    <costList>
+      <PM_IndigoUranium>40</PM_IndigoUranium>
+      <ComponentIndustrial>4</ComponentIndustrial>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/PM_SweeperLegs/PM_SweeperLegs</wornGraphicPath>
+      <layers>
+        <li>Shell</li>
+      </layers>
+    </apparel>
+    <recipeMaker>
+      <researchPrerequisite>PM_Research_ExoticAlloys</researchPrerequisite>
+      <workAmount>2200</workAmount>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers>
+        <li>PM_AlloyForge</li>
+      </recipeUsers>
+    </recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="PM_SweeperArmorBase">
+    <defName>PM_Armor_SweeperArms_Uranium</defName>
+    <label>brassards de Sweeper en uranium indigo</label>
+    <description>Un brassards de Sweeper forgé en uranium indigo — d'une densité extrême qui absorbe les chocs les plus violents, au prix d'un poids conséquent.</description>
+    <thingCategories>
+      <li>ApparelArmor</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/PM_SweeperArms/PM_SweeperArms</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(55, 85, 65)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>273</MaxHitPoints>
+      <Mass>5.0</Mass>
+      <MarketValue>252</MarketValue>
+      <ArmorRating_Sharp>0.72</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.72</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.3</ArmorRating_Heat>
+      <Insulation_Cold>5</Insulation_Cold>
+      <Insulation_Heat>-5</Insulation_Heat>
+    </statBases>
+    <costList>
+      <PM_IndigoUranium>32</PM_IndigoUranium>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Arms</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/PM_SweeperArms/PM_SweeperArms</wornGraphicPath>
+      <layers>
+        <li>Shell</li>
+      </layers>
+    </apparel>
+    <recipeMaker>
+      <researchPrerequisite>PM_Research_ExoticAlloys</researchPrerequisite>
+      <workAmount>2200</workAmount>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers>
+        <li>PM_AlloyForge</li>
+      </recipeUsers>
+    </recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="PM_SweeperArmorBase">
+    <defName>PM_Armor_SweeperHeavyChest_Uranium</defName>
+    <label>plastron lourd de Sweeper en uranium indigo</label>
+    <description>Un plastron lourd de Sweeper forgé en uranium indigo — d'une densité extrême qui absorbe les chocs les plus violents, au prix d'un poids conséquent.</description>
+    <thingCategories>
+      <li>ApparelArmor</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/PM_SweeperHeavyChest/PM_SweeperHeavyChest</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(55, 85, 65)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>651</MaxHitPoints>
+      <Mass>17.4</Mass>
+      <MarketValue>735</MarketValue>
+      <MoveSpeed>-0.52</MoveSpeed>
+      <ArmorRating_Sharp>1.0</ArmorRating_Sharp>
+      <ArmorRating_Blunt>1.15</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.5</ArmorRating_Heat>
+      <Insulation_Cold>13</Insulation_Cold>
+      <Insulation_Heat>-11</Insulation_Heat>
+    </statBases>
+    <costList>
+      <PM_IndigoUranium>81</PM_IndigoUranium>
+      <ComponentIndustrial>10</ComponentIndustrial>
+      <ComponentSpacer>3</ComponentSpacer>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Shoulders</li>
+        <li>Neck</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/PM_SweeperHeavyChest/PM_SweeperHeavyChest</wornGraphicPath>
+      <layers>
+        <li>Shell</li>
+      </layers>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+    </apparel>
+    <recipeMaker>
+      <researchPrerequisite>PM_Research_ExoticAlloys</researchPrerequisite>
+      <workAmount>4200</workAmount>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers>
+        <li>PM_AlloyForge</li>
+      </recipeUsers>
+    </recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="PM_SweeperArmorBase">
+    <defName>PM_Armor_SweeperHelm_Jade</defName>
+    <label>casque de Sweeper en jade indigo</label>
+    <description>Un casque de Sweeper forgé en jade indigo — presque aussi résistant aux chocs que l'uranium indigo, pour un poids bien moindre et un certain éclat.</description>
+    <thingCategories>
+      <li>ArmorHeadgear</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/PM_SweeperHelm/PM_SweeperHelm</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(65, 110, 85)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>260</MaxHitPoints>
+      <Mass>3.8</Mass>
+      <MarketValue>352</MarketValue>
+      <Beauty>2</Beauty>
+      <ArmorRating_Sharp>0.72</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.68</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.32</ArmorRating_Heat>
+      <Insulation_Cold>6</Insulation_Cold>
+      <Insulation_Heat>-6</Insulation_Heat>
+    </statBases>
+    <costList>
+      <PM_IndigoJade>26</PM_IndigoJade>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>FullHead</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/PM_SweeperHelm/PM_SweeperHelm</wornGraphicPath>
+      <layers>
+        <li>Overhead</li>
+        <li>EyeCover</li>
+      </layers>
+      <hatRenderedFrontOfFace>true</hatRenderedFrontOfFace>
+      <shellRenderedBehindHead>false</shellRenderedBehindHead>
+    </apparel>
+    <recipeMaker>
+      <researchPrerequisite>PM_Research_ExoticAlloys</researchPrerequisite>
+      <workAmount>2200</workAmount>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers>
+        <li>PM_AlloyForge</li>
+      </recipeUsers>
+    </recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="PM_SweeperArmorBase">
+    <defName>PM_Armor_SweeperChest_Jade</defName>
+    <label>plastron de Sweeper en jade indigo</label>
+    <description>Un plastron de Sweeper forgé en jade indigo — presque aussi résistant aux chocs que l'uranium indigo, pour un poids bien moindre et un certain éclat.</description>
+    <thingCategories>
+      <li>ApparelArmor</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/PM_SweeperChest/PM_SweeperChest</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(65, 110, 85)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>450</MaxHitPoints>
+      <Mass>8.5</Mass>
+      <MarketValue>528</MarketValue>
+      <Beauty>4</Beauty>
+      <ArmorRating_Sharp>0.83</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.86</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.37</ArmorRating_Heat>
+      <Insulation_Cold>8</Insulation_Cold>
+      <Insulation_Heat>-8</Insulation_Heat>
+    </statBases>
+    <costList>
+      <PM_IndigoJade>47</PM_IndigoJade>
+      <ComponentIndustrial>5</ComponentIndustrial>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Shoulders</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/PM_SweeperChest/PM_SweeperChest</wornGraphicPath>
+      <layers>
+        <li>Shell</li>
+      </layers>
+    </apparel>
+    <recipeMaker>
+      <researchPrerequisite>PM_Research_ExoticAlloys</researchPrerequisite>
+      <workAmount>2200</workAmount>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers>
+        <li>PM_AlloyForge</li>
+      </recipeUsers>
+    </recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="PM_SweeperArmorBase">
+    <defName>PM_Armor_SweeperLegs_Jade</defName>
+    <label>jambières de Sweeper en jade indigo</label>
+    <description>Un jambières de Sweeper forgé en jade indigo — presque aussi résistant aux chocs que l'uranium indigo, pour un poids bien moindre et un certain éclat.</description>
+    <thingCategories>
+      <li>ApparelArmor</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Item/Apparel/PM_SweeperLegs_icon</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(65, 110, 85)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>320</MaxHitPoints>
+      <Mass>6.5</Mass>
+      <MarketValue>330</MarketValue>
+      <Beauty>3</Beauty>
+      <ArmorRating_Sharp>0.69</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.68</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.3</ArmorRating_Heat>
+      <Insulation_Cold>6</Insulation_Cold>
+      <Insulation_Heat>-6</Insulation_Heat>
+    </statBases>
+    <costList>
+      <PM_IndigoJade>38</PM_IndigoJade>
+      <ComponentIndustrial>4</ComponentIndustrial>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/PM_SweeperLegs/PM_SweeperLegs</wornGraphicPath>
+      <layers>
+        <li>Shell</li>
+      </layers>
+    </apparel>
+    <recipeMaker>
+      <researchPrerequisite>PM_Research_ExoticAlloys</researchPrerequisite>
+      <workAmount>2200</workAmount>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers>
+        <li>PM_AlloyForge</li>
+      </recipeUsers>
+    </recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="PM_SweeperArmorBase">
+    <defName>PM_Armor_SweeperArms_Jade</defName>
+    <label>brassards de Sweeper en jade indigo</label>
+    <description>Un brassards de Sweeper forgé en jade indigo — presque aussi résistant aux chocs que l'uranium indigo, pour un poids bien moindre et un certain éclat.</description>
+    <thingCategories>
+      <li>ApparelArmor</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/PM_SweeperArms/PM_SweeperArms</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(65, 110, 85)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>260</MaxHitPoints>
+      <Mass>4.2</Mass>
+      <MarketValue>264</MarketValue>
+      <Beauty>2</Beauty>
+      <ArmorRating_Sharp>0.66</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.64</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.28</ArmorRating_Heat>
+      <Insulation_Cold>5</Insulation_Cold>
+      <Insulation_Heat>-5</Insulation_Heat>
+    </statBases>
+    <costList>
+      <PM_IndigoJade>30</PM_IndigoJade>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Arms</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/PM_SweeperArms/PM_SweeperArms</wornGraphicPath>
+      <layers>
+        <li>Shell</li>
+      </layers>
+    </apparel>
+    <recipeMaker>
+      <researchPrerequisite>PM_Research_ExoticAlloys</researchPrerequisite>
+      <workAmount>2200</workAmount>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers>
+        <li>PM_AlloyForge</li>
+      </recipeUsers>
+    </recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="PM_SweeperArmorBase">
+    <defName>PM_Armor_SweeperHeavyChest_Jade</defName>
+    <label>plastron lourd de Sweeper en jade indigo</label>
+    <description>Un plastron lourd de Sweeper forgé en jade indigo — presque aussi résistant aux chocs que l'uranium indigo, pour un poids bien moindre et un certain éclat.</description>
+    <thingCategories>
+      <li>ApparelArmor</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/PM_SweeperHeavyChest/PM_SweeperHeavyChest</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(65, 110, 85)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>620</MaxHitPoints>
+      <Mass>14.5</Mass>
+      <MarketValue>770</MarketValue>
+      <Beauty>5</Beauty>
+      <MoveSpeed>-0.4</MoveSpeed>
+      <ArmorRating_Sharp>0.92</ArmorRating_Sharp>
+      <ArmorRating_Blunt>1.01</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.46</ArmorRating_Heat>
+      <Insulation_Cold>12</Insulation_Cold>
+      <Insulation_Heat>-10</Insulation_Heat>
+    </statBases>
+    <costList>
+      <PM_IndigoJade>76</PM_IndigoJade>
+      <ComponentIndustrial>10</ComponentIndustrial>
+      <ComponentSpacer>3</ComponentSpacer>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Shoulders</li>
+        <li>Neck</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/PM_SweeperHeavyChest/PM_SweeperHeavyChest</wornGraphicPath>
+      <layers>
+        <li>Shell</li>
+      </layers>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+    </apparel>
+    <recipeMaker>
+      <researchPrerequisite>PM_Research_ExoticAlloys</researchPrerequisite>
+      <workAmount>4200</workAmount>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers>
+        <li>PM_AlloyForge</li>
+      </recipeUsers>
+    </recipeMaker>
+  </ThingDef>
+
+</Defs>

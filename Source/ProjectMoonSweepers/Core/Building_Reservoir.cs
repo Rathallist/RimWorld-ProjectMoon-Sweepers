@@ -16,6 +16,12 @@ namespace ProjectMoonSweepers
         private bool loaded = false;
         private int lastLevel = -1;
 
+        // Par défaut désactivé : sans ça, tout le carburant vital (objet)
+        // produit à proximité (ex. par le Liquidifier) serait immédiatement
+        // réabsorbé dans le réseau dès qu'un colon passe par là, sans que
+        // le joueur puisse en garder en stock physique.
+        public bool acceptManualFeed = false;
+
         private const int LevelCount = 5;
         private const string PathBase = "Things/Building/PM_BloodReservoir_levels/PM_BloodReservoir_";
 
@@ -126,8 +132,28 @@ namespace ProjectMoonSweepers
             }
 
             Messages.Message(
-                "Le carburant vital excédentaire a été récupéré lors du démantèlement.",
+                "PM_Reservoir_OverflowRecovered".Translate(),
                 new TargetInfo(Position, Map), MessageTypeDefOf.NeutralEvent);
+        }
+
+        public override System.Collections.Generic.IEnumerable<Gizmo> GetGizmos()
+        {
+            foreach (Gizmo g in base.GetGizmos()) yield return g;
+
+            yield return new Command_Toggle
+            {
+                defaultLabel = "PM_Reservoir_AcceptManualFeed".Translate(),
+                defaultDesc = "PM_Reservoir_AcceptManualFeedDesc".Translate(),
+                icon = ContentFinder<Texture2D>.Get("UI/Commands/PM_ProduceSweeper", false) ?? BaseContent.BadTex,
+                isActive = () => acceptManualFeed,
+                toggleAction = () => acceptManualFeed = !acceptManualFeed,
+            };
+        }
+
+        public override void ExposeData()
+        {
+            base.ExposeData();
+            Scribe_Values.Look(ref acceptManualFeed, "PM_acceptManualFeed", false);
         }
 
     }

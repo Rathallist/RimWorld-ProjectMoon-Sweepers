@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <PM_MotherSacrifice.label>sacrifice for the Mother</PM_MotherSacrifice.label>
+  <PM_MotherSacrifice.beginLetter>{0} sets off to sacrifice themself to refuel the Mother.</PM_MotherSacrifice.beginLetter>
+  <PM_MotherSacrifice.baseInspectLine>Mental state: Sacrifice for the Mother</PM_MotherSacrifice.baseInspectLine>
+
+</LanguageData>

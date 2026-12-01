@@ -101,8 +101,19 @@ namespace ProjectMoonSweepers
 
         private float GetYield(Thing t)
         {
-            if (t is Corpse) return 8f;
-            if (t.def.IsMeat) return 1.5f;
+            if (t is Corpse corpse)
+            {
+                bool humanlike = corpse.InnerPawn?.RaceProps?.Humanlike ?? true;
+                return humanlike ? 8f : 4f;
+            }
+            if (t.def.IsMeat)
+            {
+                // La viande humaine (Meat_Human) est le defName vanilla standard.
+                bool isHumanMeat = t.def.defName == "Meat_Human";
+                return isHumanMeat ? 1.5f : 0.75f;
+            }
+            // Organes/parties du corps : pas d'info d'espèce fiable une fois
+            // détachés — rendement générique inchangé.
             return 5f;
         }
 

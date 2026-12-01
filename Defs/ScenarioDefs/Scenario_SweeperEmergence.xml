@@ -8,7 +8,7 @@
 
     <scenario>
       <name>Émergence</name>
-      <summary>Deux Sweepers, une Mother, deux Hooks, de l'acier, des composants et un peu de nourriture.</summary>
+      <summary>Deux Sweepers, une Mother, un réservoir, un Liquidifier, deux Hooks, de l'acier, des composants et un peu de nourriture.</summary>
       <description>Deux Sweepers se réveillent après un crash. Sans Carburant Vital, ils sont condamnés. La Mother qu\'ils transportent peut en créer d\'autres — mais il faut d\'abord survivre.</description>
 
       <playerFaction>
@@ -75,6 +75,18 @@
         <li Class="ScenPart_StartingThing_Defined">
           <def>StartingThing_Defined</def>
           <thingDef>PM_Mother</thingDef>
+          <count>1</count>
+        </li>
+
+        <li Class="ScenPart_StartingThing_Defined">
+          <def>StartingThing_Defined</def>
+          <thingDef>PM_BloodReservoir</thingDef>
+          <count>1</count>
+        </li>
+
+        <li Class="ScenPart_StartingThing_Defined">
+          <def>StartingThing_Defined</def>
+          <thingDef>PM_Liquidifier</thingDef>
           <count>1</count>
         </li>
 

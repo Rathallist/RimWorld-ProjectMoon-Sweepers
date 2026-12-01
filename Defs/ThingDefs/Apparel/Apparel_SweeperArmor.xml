@@ -37,6 +37,10 @@
     <label>casque de Sweeper</label>
     <description>Un casque anguleux aux plaques de métal bleu-gris, forgé pour protéger la "tête" du Sweeper — en réalité le nœud de conscience supérieur de son corps liquide. Une lentille rouge unique remplace l'œil. Les joints sont scellés avec du Carburant Vital cristallisé.</description>
 
+    <thingCategories>
+      <li>ArmorHeadgear</li>
+    </thingCategories>
+
     <graphicData>
       <texPath>Things/Pawn/Humanlike/Apparel/PM_SweeperHelm/PM_SweeperHelm</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -99,6 +103,10 @@
     <label>plastron de Sweeper</label>
     <description>Un plastron massif composé de plusieurs plaques hexagonales imbriquées, fixées par des vis de métal. Les épaulières intégrées protègent les "épaules" du Sweeper. De légères fissures dans le métal laissent parfois voir la lueur rouge du Carburant Vital en dessous.</description>
 
+    <thingCategories>
+      <li>ApparelArmor</li>
+    </thingCategories>
+
     <graphicData>
       <texPath>Things/Pawn/Humanlike/Apparel/PM_SweeperChest/PM_SweeperChest</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -157,6 +165,10 @@
     <defName>PM_Armor_SweeperLegs</defName>
     <label>jambières de Sweeper</label>
     <description>Des protège-tibias et genouillères en métal segmenté, articulés pour permettre le mouvement rapide du Sweeper. Chaque segment est indépendant, ce qui permet de remplacer les pièces endommagées individuellement. Les attaches inférieures sont renforcées avec du Carburant Vital cristallisé pour absorber les vibrations au sol.</description>
+
+    <thingCategories>
+      <li>ApparelArmor</li>
+    </thingCategories>
 
     <graphicData>
       <texPath>Things/Item/Apparel/PM_SweeperLegs_icon</texPath>
@@ -217,6 +229,10 @@
     <label>brassards de Sweeper</label>
     <description>Des protège-avant-bras segmentés qui protègent les membres du Sweeper tout en laissant une liberté de mouvement maximale pour manier les Hooks. Les articulations au niveau du coude sont renforcées d'un alliage plus souple pour ne pas entraver les rotations de lame.</description>
 
+    <thingCategories>
+      <li>ApparelArmor</li>
+    </thingCategories>
+
     <graphicData>
       <texPath>Things/Pawn/Humanlike/Apparel/PM_SweeperArms/PM_SweeperArms</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -272,6 +288,10 @@
     <defName>PM_Armor_SweeperHeavyChest</defName>
     <label>plastron lourd de Sweeper</label>
     <description>Une version renforcée du plastron standard, avec un réservoir dorsal intégré plus grand et des plaques avant doublées. Le réservoir visible dans le dos peut contenir plus de Carburant Vital, permettant au Sweeper lourd de rester plus longtemps en combat sans se ravitailler. Extrêmement lourd — réservé aux Sweepers à forte constitution.</description>
+
+    <thingCategories>
+      <li>ApparelArmor</li>
+    </thingCategories>
 
     <graphicData>
       <texPath>Things/Pawn/Humanlike/Apparel/PM_SweeperHeavyChest/PM_SweeperHeavyChest</texPath>

@@ -7,7 +7,7 @@
        Entités composées de Carburant Vital contenu dans une combinaison noire.
   ===================================================================== -->
 
-  <XenotypeDef>
+  <XenotypeDef MayRequire="Ludeon.RimWorld.Biotech">
     <defName>PM_Sweeper</defName>
     <label>Sweeper</label>
     <description>Un Sweeper est une entité dont le corps est constitué de Carburant Vital — une matière vivante et consciente — contenu dans une combinaison noire structurelle. Ils ne mangent pas, ne dorment pas, et ne saignent pas au sens traditionnel. À la place, ils doivent maintenir leur niveau de Carburant Vital en absorbant de la matière organique. Parfaitement adaptés à l'obscurité, ils sont vulnérables à la lumière intense et aux armes perçantes, mais résistent exceptionnellement bien aux chocs et coups contondants.</description>
@@ -31,6 +31,8 @@
       <li>Sterile</li>             <!-- Pas de reproduction biologique -->
       <li>ImmunityStrong</li>      <!-- Résistance aux maladies -->
       <li>AgingSlowed</li>         <!-- Pas de vieillissement -->
+
+      <li>Eyes_Red</li>           <!-- Yeux rouges (gène vanilla Biotech) -->
 
       <!-- PM_SuitBound EN DERNIER : sa skinColorOverride noire prime sur tout -->
       <li>PM_SuitBound</li>

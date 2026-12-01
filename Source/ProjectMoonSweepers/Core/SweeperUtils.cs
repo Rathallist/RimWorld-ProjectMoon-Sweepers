@@ -1,4 +1,5 @@
 using RimWorld;
+using UnityEngine;
 using Verse;
 
 namespace ProjectMoonSweepers
@@ -93,6 +94,35 @@ namespace ProjectMoonSweepers
             return need != null
                 && need.RedLiquidLevel > Need_RedLiquid.ThresholdCritical
                 && need.RedLiquidLevel <= Need_RedLiquid.ThresholdLow;
+        }
+
+        // ── Consommation de ressources sur la carte ────────────────────────────
+
+        /// <summary>
+        /// Tente de consommer <paramref name="amount"/> unités de
+        /// <paramref name="resDef"/> parmi les stacks posés (stockés ou non)
+        /// sur la carte, en réduisant/détruisant les stacks jusqu'à
+        /// satisfaire la quantité. Tout ou rien : si la carte ne contient
+        /// pas assez, ne consomme rien et retourne false.
+        /// </summary>
+        public static bool TryConsumeFromMap(Map map, ThingDef resDef, int amount)
+        {
+            if (map == null || resDef == null || amount <= 0) return false;
+
+            System.Collections.Generic.List<Thing> stacks = map.listerThings.ThingsOfDef(resDef);
+            int total = 0;
+            for (int i = 0; i < stacks.Count; i++) total += stacks[i].stackCount;
+            if (total < amount) return false;
+
+            int remaining = amount;
+            for (int i = 0; i < stacks.Count && remaining > 0; i++)
+            {
+                Thing stack = stacks[i];
+                int take = Mathf.Min(remaining, stack.stackCount);
+                stack.SplitOff(take).Destroy();
+                remaining -= take;
+            }
+            return true;
         }
     }
 }

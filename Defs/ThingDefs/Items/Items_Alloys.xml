@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- =====================================================================
+       ALLIAGES : Acier indigo / Plastacier indigo
+       Produits à la Forge d'alliage (PM_AlloyForge) en mélangeant du métal
+       brut (acier/plastacier) avec du Carburant Vital tiré du réseau —
+       même principe que le Cristalliseur (CompCrystallizerFuel +
+       Patch_CrystallizerRecipe pour la consommation de carburant à la
+       complétion du bill). Utilisés comme ingrédient pour les versions
+       renforcées de l'armure Sweeper et pour les modules Mother.
+  ===================================================================== -->
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PM_IndigoSteel</defName>
+    <label>acier indigo</label>
+    <description>De l'acier saturé de Carburant Vital cristallisé, qui lui donne une teinte indigo profonde et une résistance nettement supérieure à l'acier ordinaire. Sert à renforcer l'armure des Sweepers et à construire les modules de la Mother.</description>
+    <graphicData>
+      <texPath>Things/Item/PM_IndigoSteel</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+      <color>(60, 55, 140)</color>
+    </graphicData>
+    <stackLimit>75</stackLimit>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <MarketValue>4.5</MarketValue>
+      <Mass>0.5</Mass>
+      <Flammability>0</Flammability>
+    </statBases>
+    <thingCategories>
+      <li>PM_SweeperResources</li>
+    </thingCategories>
+    <techLevel>Spacer</techLevel>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PM_IndigoPlasteel</defName>
+    <label>plastacier indigo</label>
+    <description>Du plastacier saturé de Carburant Vital cristallisé, qui lui donne une teinte indigo profonde et une résistance encore supérieure à celle de l'acier indigo. Réservé aux équipements et modules les plus avancés.</description>
+    <graphicData>
+      <texPath>Things/Item/PM_IndigoPlasteel</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+      <color>(50, 40, 130)</color>
+    </graphicData>
+    <stackLimit>75</stackLimit>
+    <statBases>
+      <MaxHitPoints>150</MaxHitPoints>
+      <MarketValue>12</MarketValue>
+      <Mass>0.5</Mass>
+      <Flammability>0</Flammability>
+    </statBases>
+    <thingCategories>
+      <li>PM_SweeperResources</li>
+    </thingCategories>
+    <techLevel>Spacer</techLevel>
+  </ThingDef>
+
+  <!-- =====================================================================
+       ALLIAGES EXOTIQUES (recherche PM_Research_ExoticAlloys)
+       Chacun combine un ou deux métaux précieux/rares avec du Carburant
+       Vital pour une propriété distincte de l'acier/plastacier indigo.
+  ===================================================================== -->
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PM_IndigoGold</defName>
+    <label>or indigo</label>
+    <description>De l'or saturé de Carburant Vital cristallisé. Le résultat conserve tout l'éclat de l'or, sublimé par des reflets indigo profonds.</description>
+    <graphicData>
+      <texPath>Things/Item/PM_IndigoGold</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+      <color>(190, 160, 80)</color>
+    </graphicData>
+    <stackLimit>75</stackLimit>
+    <statBases>
+      <MaxHitPoints>80</MaxHitPoints>
+      <MarketValue>22</MarketValue>
+      <Mass>0.4</Mass>
+      <Flammability>0</Flammability>
+      <Beauty>3</Beauty>
+    </statBases>
+    <thingCategories>
+      <li>PM_SweeperResources</li>
+    </thingCategories>
+    <techLevel>Spacer</techLevel>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PM_IndigoSilver</defName>
+    <label>argent indigo</label>
+    <description>De l'argent saturé de Carburant Vital cristallisé. Le résultat conserve tout l'éclat de l'argent, sublimé par des reflets indigo profonds.</description>
+    <graphicData>
+      <texPath>Things/Item/PM_IndigoSilver</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+      <color>(175, 175, 195)</color>
+    </graphicData>
+    <stackLimit>75</stackLimit>
+    <statBases>
+      <MaxHitPoints>70</MaxHitPoints>
+      <MarketValue>14</MarketValue>
+      <Mass>0.4</Mass>
+      <Flammability>0</Flammability>
+      <Beauty>2</Beauty>
+    </statBases>
+    <thingCategories>
+      <li>PM_SweeperResources</li>
+    </thingCategories>
+    <techLevel>Spacer</techLevel>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase" MayRequire="Ludeon.RimWorld.Anomaly">
+    <defName>PM_IndigoBioferrite</defName>
+    <label>bioferrite indigo</label>
+    <description>Bioferrite saturée de Carburant Vital cristallisé. Le résultat conserve les propriétés psychoréactives de la bioferrite, amplifiées par le Carburant Vital — les Sweepers rapportent une conscience étrangement plus "ouverte" à son contact.</description>
+    <graphicData>
+      <texPath>Things/Item/PM_IndigoBioferrite</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+      <color>(90, 60, 120)</color>
+    </graphicData>
+    <stackLimit>75</stackLimit>
+    <statBases>
+      <MaxHitPoints>90</MaxHitPoints>
+      <MarketValue>20</MarketValue>
+      <Mass>0.4</Mass>
+      <Flammability>0</Flammability>
+    </statBases>
+    <thingCategories>
+      <li>PM_SweeperResources</li>
+    </thingCategories>
+    <techLevel>Spacer</techLevel>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PM_IndigoUranium</defName>
+    <label>uranium indigo</label>
+    <description>De l'uranium saturé de Carburant Vital cristallisé. D'une densité extrême, il absorbe les chocs les plus violents mieux que n'importe quel autre alliage Sweeper.</description>
+    <graphicData>
+      <texPath>Things/Item/PM_IndigoUranium</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+      <color>(55, 85, 65)</color>
+    </graphicData>
+    <stackLimit>75</stackLimit>
+    <statBases>
+      <MaxHitPoints>190</MaxHitPoints>
+      <MarketValue>17</MarketValue>
+      <Mass>1.1</Mass>
+      <Flammability>0</Flammability>
+    </statBases>
+    <thingCategories>
+      <li>PM_SweeperResources</li>
+    </thingCategories>
+    <techLevel>Spacer</techLevel>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PM_IndigoJade</defName>
+    <label>jade indigo</label>
+    <description>Du jade saturé de Carburant Vital cristallisé. Sa densité protège des chocs presque aussi bien que l'uranium indigo, tout en conservant l'éclat naturel de la pierre.</description>
+    <graphicData>
+      <texPath>Things/Item/PM_IndigoJade</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+      <color>(65, 110, 85)</color>
+    </graphicData>
+    <stackLimit>75</stackLimit>
+    <statBases>
+      <MaxHitPoints>160</MaxHitPoints>
+      <MarketValue>15</MarketValue>
+      <Mass>0.7</Mass>
+      <Flammability>0</Flammability>
+      <Beauty>2</Beauty>
+    </statBases>
+    <thingCategories>
+      <li>PM_SweeperResources</li>
+    </thingCategories>
+    <techLevel>Spacer</techLevel>
+  </ThingDef>
+
+</Defs>

@@ -23,7 +23,14 @@ namespace ProjectMoonSweepers
         {
             { "PM_Make_Hook_Standard", 40f },
             { "PM_Make_Hook_Heavy", 70f },
-            { "PM_EmergencyCrystallizer", 30f }
+            { "PM_EmergencyCrystallizer", 30f },
+            { "PM_Make_IndigoSteel", 50f },
+            { "PM_Make_IndigoPlasteel", 90f },
+            { "PM_Make_IndigoGold", 45f },
+            { "PM_Make_IndigoSilver", 40f },
+            { "PM_Make_IndigoBioferrite", 70f },
+            { "PM_Make_IndigoUranium", 55f },
+            { "PM_Make_IndigoJade", 45f }
         };
 
         // Prefix : vérifie/déduit le carburant AVANT la production.

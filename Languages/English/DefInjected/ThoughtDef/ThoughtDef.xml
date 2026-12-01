@@ -7,6 +7,20 @@
   <PM_NewSweeperBorn.label>new Sweeper incubated</PM_NewSweeperBorn.label>
   <PM_DaylightDiscomfort.label>daylight</PM_DaylightDiscomfort.label>
 
+  <PM_MotherHungry.label>the Mother is screaming</PM_MotherHungry.label>
+  <PM_MotherHungry.stages.0.label>the Mother screams with hunger</PM_MotherHungry.stages.0.label>
+  <PM_MotherHungry.stages.0.description>The Mother has run out of Vital Fuel. Her screams echo through my mind, no matter where I am.</PM_MotherHungry.stages.0.description>
+
+  <PM_NoMother.label>no Mother</PM_NoMother.label>
+  <PM_NoMother.stages.0.label>orphaned from the Mother</PM_NoMother.stages.0.label>
+  <PM_NoMother.stages.0.description>There is no Mother in the colony. Without her, I feel incomplete, cut off from everything that gives my existence meaning.</PM_NoMother.stages.0.description>
+  <PM_SweeperPit_Dark.stages.0.label>soothing darkness</PM_SweeperPit_Dark.stages.0.label>
+  <PM_SweeperPit_Dark.stages.0.description>Huddling in the Pit during the Night, far from any light, feels immensely good.</PM_SweeperPit_Dark.stages.0.description>
+  <PM_SweeperPit_SharedWithLoved.stages.0.label>shared pit</PM_SweeperPit_SharedWithLoved.stages.0.label>
+  <PM_SweeperPit_SharedWithLoved.stages.0.description>Sharing the Pit with {0} — someone close — is worth every comfort in the world.</PM_SweeperPit_SharedWithLoved.stages.0.description>
+  <PM_SweeperPit_MotherPresent.stages.0.label>closeness to the Mother</PM_SweeperPit_MotherPresent.stages.0.label>
+  <PM_SweeperPit_MotherPresent.stages.0.description>Resting this close to the Mother, in the same room as her, feels deeply soothing.</PM_SweeperPit_MotherPresent.stages.0.description>
+
   <PM_CleanedFilth_Mood.stages.0.label>filth purged</PM_CleanedFilth_Mood.stages.0.label>
   <PM_CleanedFilth_Mood.stages.0.description>I purged a little filth from the world. As it should be.</PM_CleanedFilth_Mood.stages.0.description>
   <PM_Deconstructed_Mood.stages.0.label>refuse swept</PM_Deconstructed_Mood.stages.0.label>

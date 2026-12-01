@@ -24,4 +24,67 @@
 Se recharge en frappant des entités organiques avec un Hook, ou via un réservoir de Carburant Vital.</PM_Need_TipBody>
   <PM_Need_Dissolved>{0} s'est dissous — son Carburant Vital est épuisé.</PM_Need_Dissolved>
 
+  <PM_Mother_Starving_Cry>La Mother hurle de faim — {0} n'a plus de Carburant Vital et ne peut plus se maintenir !</PM_Mother_Starving_Cry>
+  <PM_Mother_Starving_Resolved>{0} a été ravitaillée. Les hurlements ont cessé.</PM_Mother_Starving_Resolved>
+  <PM_Mother_LeveledUp>{0} a grandi jusqu'au niveau {1}.</PM_Mother_LeveledUp>
+  <PM_Mother_Upgrade>Faire grandir la Mother (niveau {0})</PM_Mother_Upgrade>
+  <PM_Mother_UpgradeDesc>Consomme {0} de Carburant Vital du réseau au fil du temps pour faire grandir la Mother, portant sa capacité de structures liées à {1}.</PM_Mother_UpgradeDesc>
+  <PM_Mother_CancelUpgrade>Annuler la croissance</PM_Mother_CancelUpgrade>
+  <PM_Mother_CancelUpgradeDesc>Progression actuelle : {0}%. Annuler perd le carburant déjà consommé.</PM_Mother_CancelUpgradeDesc>
+  <PM_Mother_Level>Niveau : {0}</PM_Mother_Level>
+  <PM_Mother_Capacity>Structures liées : {0} / {1} actives ({2} au total rattachées)</PM_Mother_Capacity>
+  <PM_Mother_StarvingStatus>AFFAMÉE — entretien passif en carburant non satisfait</PM_Mother_StarvingStatus>
+  <PM_Mother_CooldownStatus>À sec, mais en repos — un sacrifice récent lui accorde un répit</PM_Mother_CooldownStatus>
+  <PM_Mother_UpgradingStatus>Croissance : {0}%</PM_Mother_UpgradingStatus>
+  <PM_Mother_SacrificeMessage>{0} s'est sacrifié pour ravitailler la Mother.</PM_Mother_SacrificeMessage>
+
+  <PM_ConversionPod_AcceptColonists>Accepter les colons</PM_ConversionPod_AcceptColonists>
+  <PM_ConversionPod_AcceptPrisoners>Accepter les prisonniers</PM_ConversionPod_AcceptPrisoners>
+  <PM_ConversionPod_AcceptHostiles>Accepter les hostiles à terre</PM_ConversionPod_AcceptHostiles>
+  <PM_ConversionPod_NotLinked>Non liée à une Mother active</PM_ConversionPod_NotLinked>
+  <PM_ConversionPod_Converting>Conversion : {0}%</PM_ConversionPod_Converting>
+  <PM_ConversionPod_Idle>Vide — en attente d'un pawn à terre</PM_ConversionPod_Idle>
+  <PM_ConversionPod_Complete>{0} a été converti en Sweeper.</PM_ConversionPod_Complete>
+
+  <PM_ConversionPod_Eject>Éjecter</PM_ConversionPod_Eject>
+  <PM_ConversionPod_EjectDesc>Retire le pawn de la Capsule avant la fin. La conversion n'est pas annulée — elle continue toute seule, bien plus lentement, avec des malus de Manipulation/Déplacement/Conscience d'autant plus forts que la progression était faible.</PM_ConversionPod_EjectDesc>
+  <PM_ConversionPod_DiedDuringConversion>{0} est mort pendant la conversion. La Capsule s'est éjectée automatiquement.</PM_ConversionPod_DiedDuringConversion>
+  <PM_ConversionPod_EjectDeath>{0} n'a pas survécu à une éjection tardive de la Capsule de conversion.</PM_ConversionPod_EjectDeath>
+  <PM_ConversionPod_EjectBurn>{0} a été brûlé en étant éjecté prématurément de la Capsule.</PM_ConversionPod_EjectBurn>
+  <PM_ConversionPod_EjectMaimed>{0} a subi de lourdes séquelles en étant éjecté de la Capsule de conversion.</PM_ConversionPod_EjectMaimed>
+  <PM_ConversionPod_SteelDelivered>{0} a livré {1} acier à la Capsule de conversion.</PM_ConversionPod_SteelDelivered>
+  <PM_ConversionPod_PawnDeposited>{0} a été déposé dans la Capsule de conversion.</PM_ConversionPod_PawnDeposited>
+
+  <PM_Chamber_Produce>Produire un Sweeper</PM_Chamber_Produce>
+  <PM_Chamber_ProduceDesc>Lance la production autonome d'un nouveau Sweeper. Consomme {0} de carburant vital depuis le réseau. La Chambre travaille seule — aucun colon requis. Nécessite d'être reliée (adjacente) à une Mother active.</PM_Chamber_ProduceDesc>
+  <PM_Chamber_Cancel>Annuler la production</PM_Chamber_Cancel>
+  <PM_Chamber_CancelDesc>Progression actuelle : {0}%. Annuler perd le carburant déjà consommé.</PM_Chamber_CancelDesc>
+  <PM_Chamber_NotLinked>Cette Chambre n'est pas reliée à une Mother active (adjacence requise, dans la limite de capacité).</PM_Chamber_NotLinked>
+  <PM_Chamber_Produced>La Chambre de création a produit un nouveau Sweeper : {0}.</PM_Chamber_Produced>
+
+  <PM_Network_FuelFed>{0} de carburant vital ajoutés au réseau.</PM_Network_FuelFed>
+
+  <PM_Reservoir_OverflowRecovered>Le carburant vital excédentaire a été récupéré lors du démantèlement.</PM_Reservoir_OverflowRecovered>
+  <PM_Reservoir_AcceptManualFeed>Accepter le rechargement manuel</PM_Reservoir_AcceptManualFeed>
+  <PM_Reservoir_AcceptManualFeedDesc>Si activé, les colons peuvent apporter du Carburant Vital (objet) et le déverser directement dans le réseau ici. Désactivé par défaut, pour éviter que tout le carburant produit soit immédiatement réabsorbé au lieu de rester disponible en stock physique.</PM_Reservoir_AcceptManualFeedDesc>
+
+  <PM_Network_FuelStored>Carburant vital réseau : {0}</PM_Network_FuelStored>
+  <PM_Network_NotConnected>Non connectée au réseau</PM_Network_NotConnected>
+  <PM_Network_LinkedToMother>Reliée à une Mother active</PM_Network_LinkedToMother>
+
+  <PM_Chamber_NotLinkedStatus>NON reliée à une Mother active — production suspendue</PM_Chamber_NotLinkedStatus>
+  <PM_Chamber_SpeedIndicator>Vitesse : {0}% (gestation {1}/2)</PM_Chamber_SpeedIndicator>
+  <PM_Chamber_MultiplicationIndicator>Sweepers par cycle : {0}/3 (multiplication {1}/2)</PM_Chamber_MultiplicationIndicator>
+  <PM_Chamber_EnhancementIndicator>Bonus de compétences : +{0} (amélioration {1}/2)</PM_Chamber_EnhancementIndicator>
+  <PM_Chamber_Producing>Production en cours : {0}%</PM_Chamber_Producing>
+  <PM_Chamber_Idle>Inactive — prête à produire.</PM_Chamber_Idle>
+
+  <PM_ConversionPod_NotLinkedStatus>NON reliée à une Mother active — conversion suspendue</PM_ConversionPod_NotLinkedStatus>
+  <PM_ConversionPod_SteelStatus>Acier livré : {0} / {1}</PM_ConversionPod_SteelStatus>
+
+  <PM_MotherSacrifice_ForcedReason>Moral effondré pendant que la Mother hurle de faim</PM_MotherSacrifice_ForcedReason>
+
+  <PM_SweeperBond_Voisin>{0} et {1} sont devenus Voisins.</PM_SweeperBond_Voisin>
+  <PM_SweeperBond_Family>{0} et {1} se considèrent désormais comme de la famille.</PM_SweeperBond_Family>
+
 </LanguageData>

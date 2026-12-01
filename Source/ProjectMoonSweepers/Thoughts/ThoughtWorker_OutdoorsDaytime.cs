@@ -12,10 +12,13 @@ namespace ProjectMoonSweepers
     /// une transgression.
     ///
     /// Référencé par le ThoughtDef PM_OutdoorsDaytime_Mood, branché au précepte
-    /// via PreceptComp_SituationalThought (donc le précepte est déjà vérifié).
+    /// via PreceptComp_SituationalThought .
     /// </summary>
     public class ThoughtWorker_OutdoorsDaytime : ThoughtWorker
     {
+        private static readonly PreceptDef StayInShadowsPrecept =
+            DefDatabase<PreceptDef>.GetNamedSilentFail("PM_Precept_StayInShadows");
+
         // Plage horaire considérée comme "plein jour" (heures RimWorld 0-23).
         private const int DayStartHour = 7;   // 07:00
         private const int DayEndHour   = 18;  // 18:00
@@ -23,6 +26,15 @@ namespace ProjectMoonSweepers
         protected override ThoughtState CurrentStateInternal(Pawn p)
         {
             if (p == null || !p.Spawned || p.Map == null)
+                return ThoughtState.Inactive;
+
+            // Seuls les croyants du précepte "rester à l'intérieur le jour"
+            // sont affectés — même remarque que pour ThoughtWorker_FilthAround :
+            // PreceptComp_SituationalThought seul ne suffit pas à limiter
+            // l'application aux croyants.
+            if (StayInShadowsPrecept == null
+                || p.ideo?.Ideo == null
+                || !p.ideo.Ideo.HasPrecept(StayInShadowsPrecept))
                 return ThoughtState.Inactive;
 
             if (!p.Awake())

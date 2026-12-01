@@ -13,11 +13,19 @@
   <PM_RedLiquidRecharge.description>The Sweeper has just absorbed organic matter. Its internal fluid is replenishing.</PM_RedLiquidRecharge.description>
   <PM_LightSensitivity.label>light overexposure</PM_LightSensitivity.label>
   <PM_LightSensitivity.description>This Sweeper is exposed to overly intense light. Its internal sensors are disrupted, degrading its accuracy and reaction speed.</PM_LightSensitivity.description>
+  <PM_ConversionProcess.label>conversion in progress</PM_ConversionProcess.label>
+  <PM_ConversionProcess.description>Vital Fuel gradually seeps into the body, replacing flesh with liquid and realigning the mind with the Mother's.</PM_ConversionProcess.description>
 
   <PM_CrystallizerImplant.stages.0.label>active</PM_CrystallizerImplant.stages.0.label>
   <PM_CrystallizerImplant_Spent.stages.0.label>shattered</PM_CrystallizerImplant_Spent.stages.0.label>
   <PM_RedLiquidLow.stages.0.label>low</PM_RedLiquidLow.stages.0.label>
   <PM_RedLiquidCritical.stages.0.label>paralyzed</PM_RedLiquidCritical.stages.0.label>
+  <PM_ConversionProcess.stages.0.label>first markers</PM_ConversionProcess.stages.0.label>
+  <PM_ConversionProcess.stages.0.description>The skin begins to darken, the first traces of Vital Fuel surfacing beneath it.</PM_ConversionProcess.stages.0.description>
+  <PM_ConversionProcess.stages.1.label>liquid body</PM_ConversionProcess.stages.1.label>
+  <PM_ConversionProcess.stages.1.description>The flesh is progressively turning liquid beneath the skin — the body is beginning to reorganize itself.</PM_ConversionProcess.stages.1.description>
+  <PM_ConversionProcess.stages.2.label>realignment</PM_ConversionProcess.stages.2.label>
+  <PM_ConversionProcess.stages.2.description>The mind is realigning with the Mother's. The transformation is nearing its end.</PM_ConversionProcess.stages.2.description>
   <PM_RedLiquidRecharge.stages.0.label>recharging</PM_RedLiquidRecharge.stages.0.label>
   <PM_LightSensitivity.stages.0.label>light-disrupted</PM_LightSensitivity.stages.0.label>
 

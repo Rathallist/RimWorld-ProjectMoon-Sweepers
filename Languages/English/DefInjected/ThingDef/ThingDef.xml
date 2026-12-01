@@ -2,7 +2,13 @@
 <LanguageData>
 
   <PM_Mother.label>Mother</PM_Mother.label>
-  <PM_Mother.description>A pulsing incubator that produces new Sweepers from the Vital Fuel in the network. It can be augmented with modules to accelerate gestation, produce multiple Sweepers, or enhance their starting skills.</PM_Mother.description>
+  <PM_Mother.description>The core of the structure — an organo-mechanical node pulsing with a dark red glow. The Mother produces nothing by itself: it feeds and supports the Creation Chambers and Conversion Pods physically attached to it, providing them with capacity and stability.\n\nContinuously consumes Vital Fuel just to sustain itself — without a steady supply, it screams with hunger, and every Sweeper in the colony feels the mood backlash. Can be upgraded to support more linked structures.</PM_Mother.description>
+
+  <PM_CreationChamber.label>creation chamber</PM_CreationChamber.label>
+  <PM_CreationChamber.description>An imposing organo-mechanical incubator that feeds on Vital Fuel to operate. The Chamber pulses with a red glow in the dark, its internal conduits humming with strange activity. Every Sweeper produced emerges fully formed, ready for combat.\n\nMust be physically attached to the Mother to function. Continuously consumes Vital Fuel while producing — without a steady supply, it stops working. Can be dismantled and repositioned freely.</PM_CreationChamber.description>
+
+  <PM_ConversionPod.label>conversion pod</PM_ConversionPod.label>
+  <PM_ConversionPod.description>A glass pod linked to the Mother's Vital Fuel network. A downed pawn placed inside is immersed and gradually transformed — their flesh replaced by the glowing red liquid, their mind realigned to the Mother's ideology. They emerge a Sweeper, memories and skills intact.\n\nMust be physically attached to the Mother to function.</PM_ConversionPod.description>
   <PM_Liquidifier.label>Liquidifier</PM_Liquidifier.label>
   <PM_Liquidifier.description>A machine that processes organic matter into Vital Fuel and injects it into the network. The heart of a Sweeper colony's fuel supply.</PM_Liquidifier.description>
   <PM_Crystallizer.label>Crystallizer</PM_Crystallizer.label>
@@ -40,13 +46,116 @@
   <PM_Armor_SweeperHeavyChest.label>Sweeper heavy breastplate</PM_Armor_SweeperHeavyChest.label>
   <PM_Armor_SweeperHeavyChest.description>A reinforced version of the standard breastplate, with a larger integrated back tank and doubled front plates. The tank visible on the back can hold more Vital Fuel, letting the heavy Sweeper stay in combat longer without resupplying. Extremely heavy — reserved for Sweepers of strong constitution.</PM_Armor_SweeperHeavyChest.description>
   <PM_SweeperFragment.label>Sweeper fragment</PM_SweeperFragment.label>
-  <PM_SweeperFragment.description>A shard of black armor still soaked in crystallized vital fuel. The red veins pulse faintly. Study it at a research bench to unlock vital fuel research.</PM_SweeperFragment.description>
+  <PM_SweeperFragment.description>A shard of indigo armor still soaked in crystallized vital fuel. The red veins pulse faintly. Study it at a research bench to unlock vital fuel research.</PM_SweeperFragment.description>
   <PM_EmergencyCrystallizer.label>emergency crystallizer</PM_EmergencyCrystallizer.label>
   <PM_EmergencyCrystallizer.description>An implant of crystallized vital fuel. Once grafted onto a body part, it activates automatically in case of severe bleeding: it cauterizes the wound then shatters. Single use.</PM_EmergencyCrystallizer.description>
   <PM_Hook_Standard.label>Hook</PM_Hook_Standard.label>
-  <PM_Hook_Standard.description>A sickle-shaped hook forged from crystallized Vital Fuel. The blade vibrates slightly with an internal heat. It is not truly a manufactured weapon — the Sweeper makes it emerge from its own body. Each blow tears organic matter from the target and converts it into Vital Fuel for the wielder.</PM_Hook_Standard.description>
+  <PM_Hook_Standard.description>A sickle-shaped hook forged from crystallized Vital Fuel. The blade seeps a faint corrosive residue. It is not truly a manufactured weapon — the Sweeper makes it emerge from its own body. Each blow tears organic matter from the target, chemically burning it on contact, and converts it into Vital Fuel for the wielder.</PM_Hook_Standard.description>
   <PM_Hook_Heavy.label>heavy Hook</PM_Hook_Heavy.label>
-  <PM_Hook_Heavy.description>A more massive version of the standard Hook, forged by Sweepers who have accumulated enough Vital Fuel to crystallize a denser blade. The double hooks trace wide arcs that can strike multiple targets. The heat it gives off is noticeable from a distance.</PM_Hook_Heavy.description>
+  <PM_Hook_Heavy.description>A more massive version of the standard Hook, forged by Sweepers who have accumulated enough Vital Fuel to crystallize a denser blade. The double hooks trace wide arcs that can strike multiple targets. The corrosive residue it gives off chemically burns at the slightest contact.</PM_Hook_Heavy.description>
+  <PM_SweeperPit_Simple_Small.label>Sweeper pit (small)</PM_SweeperPit_Simple_Small.label>
+  <PM_SweeperPit_Simple_Small.description>A simple pit dug into the ground, with no apparent comfort whatsoever — but for a Sweeper, huddling here with loved ones is enough to lift the spirits. Costs next to nothing.</PM_SweeperPit_Simple_Small.description>
+  <PM_SweeperPit_Simple_Large.label>Sweeper pit (large)</PM_SweeperPit_Simple_Large.label>
+  <PM_SweeperPit_Simple_Large.description>A wide, bare pit, with no apparent comfort whatsoever — but for Sweepers, huddling here with loved ones is enough to lift the spirits. Fits a whole group.</PM_SweeperPit_Simple_Large.description>
+  <PM_SweeperPit_Nest_Small.label>Sweeper nest (small)</PM_SweeperPit_Nest_Small.label>
+  <PM_SweeperPit_Nest_Small.description>A nest lined with fabric — from plain cloth to hyperweave depending on the material used. Far more comfortable than a bare pit, and its crafting quality matters just as much as the fabric chosen.</PM_SweeperPit_Nest_Small.description>
+  <PM_SweeperPit_Nest_Large.label>Sweeper nest (large)</PM_SweeperPit_Nest_Large.label>
+  <PM_SweeperPit_Nest_Large.description>A wide nest lined with fabric — from plain cloth to hyperweave depending on the material used. Far more comfortable than a bare pit, and its crafting quality matters just as much as the fabric chosen. Fits a whole group.</PM_SweeperPit_Nest_Large.description>
+  <PM_SweeperPit_NestLuxe_Small.label>luxurious Sweeper nest (small)</PM_SweeperPit_NestLuxe_Small.label>
+  <PM_SweeperPit_NestLuxe_Small.description>A nest of noticeably finer craftsmanship than the standard model — both the fabric quality and the refinement of the work matter for optimal comfort.</PM_SweeperPit_NestLuxe_Small.description>
+  <PM_SweeperPit_NestLuxe_Large.label>luxurious Sweeper nest (large)</PM_SweeperPit_NestLuxe_Large.label>
+  <PM_SweeperPit_NestLuxe_Large.description>A wide nest of noticeably finer craftsmanship than the standard model — both the fabric quality and the refinement of the work matter for optimal comfort. Fits a whole group.</PM_SweeperPit_NestLuxe_Large.description>
+
+  <PM_IndigoSteel.label>indigo steel</PM_IndigoSteel.label>
+  <PM_IndigoSteel.description>Steel saturated with crystallized Vital Fuel, giving it a deep indigo hue and markedly greater strength than ordinary steel. Used to reinforce Sweeper armor and build the Mother's modules.</PM_IndigoSteel.description>
+  <PM_IndigoPlasteel.label>indigo plasteel</PM_IndigoPlasteel.label>
+  <PM_IndigoPlasteel.description>Plasteel saturated with crystallized Vital Fuel, giving it a deep indigo hue and even greater strength than indigo steel. Reserved for the most advanced equipment and modules.</PM_IndigoPlasteel.description>
+  <PM_IndigoGold.label>indigo gold</PM_IndigoGold.label>
+  <PM_IndigoGold.description>Gold saturated with crystallized Vital Fuel. The result keeps all of gold's shine, enhanced by deep indigo glints.</PM_IndigoGold.description>
+  <PM_IndigoSilver.label>indigo silver</PM_IndigoSilver.label>
+  <PM_IndigoSilver.description>Silver saturated with crystallized Vital Fuel. The result keeps all of silver's shine, enhanced by deep indigo glints.</PM_IndigoSilver.description>
+  <PM_IndigoBioferrite.label>indigo bioferrite</PM_IndigoBioferrite.label>
+  <PM_IndigoBioferrite.description>Bioferrite saturated with crystallized Vital Fuel. The result keeps bioferrite's psychoreactive properties, amplified by the Vital Fuel — Sweepers report a mind strangely more "open" to its touch.</PM_IndigoBioferrite.description>
+  <PM_IndigoUranium.label>indigo uranium</PM_IndigoUranium.label>
+  <PM_IndigoUranium.description>Uranium saturated with crystallized Vital Fuel. Extremely dense, it absorbs even the harshest impacts better than any other Sweeper alloy.</PM_IndigoUranium.description>
+  <PM_IndigoJade.label>indigo jade</PM_IndigoJade.label>
+  <PM_IndigoJade.description>Jade saturated with crystallized Vital Fuel. Its density protects against impacts nearly as well as indigo uranium, while keeping the stone's natural shine.</PM_IndigoJade.description>
+  <PM_Armor_SweeperHelm_Gold.label>indigo gold Sweeper helmet</PM_Armor_SweeperHelm_Gold.label>
+  <PM_Armor_SweeperHelm_Gold.description>A Sweeper helmet forged from indigo gold — the precious metal's shine outweighs raw protection.</PM_Armor_SweeperHelm_Gold.description>
+  <PM_Armor_SweeperChest_Gold.label>indigo gold Sweeper chestplate</PM_Armor_SweeperChest_Gold.label>
+  <PM_Armor_SweeperChest_Gold.description>A Sweeper chestplate forged from indigo gold — the precious metal's shine outweighs raw protection.</PM_Armor_SweeperChest_Gold.description>
+  <PM_Armor_SweeperLegs_Gold.label>indigo gold Sweeper leg armor</PM_Armor_SweeperLegs_Gold.label>
+  <PM_Armor_SweeperLegs_Gold.description>Sweeper leg armor forged from indigo gold — the precious metal's shine outweighs raw protection.</PM_Armor_SweeperLegs_Gold.description>
+  <PM_Armor_SweeperArms_Gold.label>indigo gold Sweeper vambraces</PM_Armor_SweeperArms_Gold.label>
+  <PM_Armor_SweeperArms_Gold.description>Sweeper vambraces forged from indigo gold — the precious metal's shine outweighs raw protection.</PM_Armor_SweeperArms_Gold.description>
+  <PM_Armor_SweeperHeavyChest_Gold.label>indigo gold Sweeper heavy chestplate</PM_Armor_SweeperHeavyChest_Gold.label>
+  <PM_Armor_SweeperHeavyChest_Gold.description>A Sweeper heavy chestplate forged from indigo gold — the precious metal's shine outweighs raw protection.</PM_Armor_SweeperHeavyChest_Gold.description>
+  <PM_Armor_SweeperHelm_Silver.label>indigo silver Sweeper helmet</PM_Armor_SweeperHelm_Silver.label>
+  <PM_Armor_SweeperHelm_Silver.description>A Sweeper helmet forged from indigo silver — lighter and more affordable than indigo gold, for a similar shine.</PM_Armor_SweeperHelm_Silver.description>
+  <PM_Armor_SweeperChest_Silver.label>indigo silver Sweeper chestplate</PM_Armor_SweeperChest_Silver.label>
+  <PM_Armor_SweeperChest_Silver.description>A Sweeper chestplate forged from indigo silver — lighter and more affordable than indigo gold, for a similar shine.</PM_Armor_SweeperChest_Silver.description>
+  <PM_Armor_SweeperLegs_Silver.label>indigo silver Sweeper leg armor</PM_Armor_SweeperLegs_Silver.label>
+  <PM_Armor_SweeperLegs_Silver.description>Sweeper leg armor forged from indigo silver — lighter and more affordable than indigo gold, for a similar shine.</PM_Armor_SweeperLegs_Silver.description>
+  <PM_Armor_SweeperArms_Silver.label>indigo silver Sweeper vambraces</PM_Armor_SweeperArms_Silver.label>
+  <PM_Armor_SweeperArms_Silver.description>Sweeper vambraces forged from indigo silver — lighter and more affordable than indigo gold, for a similar shine.</PM_Armor_SweeperArms_Silver.description>
+  <PM_Armor_SweeperHeavyChest_Silver.label>indigo silver Sweeper heavy chestplate</PM_Armor_SweeperHeavyChest_Silver.label>
+  <PM_Armor_SweeperHeavyChest_Silver.description>A Sweeper heavy chestplate forged from indigo silver — lighter and more affordable than indigo gold, for a similar shine.</PM_Armor_SweeperHeavyChest_Silver.description>
+  <PM_Armor_SweeperHelm_Bioferrite.label>indigo bioferrite Sweeper helmet</PM_Armor_SweeperHelm_Bioferrite.label>
+  <PM_Armor_SweeperHelm_Bioferrite.description>A Sweeper helmet forged from indigo bioferrite — its psychoreactive properties, amplified by Vital Fuel, open the wearer's mind to psychic phenomena.</PM_Armor_SweeperHelm_Bioferrite.description>
+  <PM_Armor_SweeperChest_Bioferrite.label>indigo bioferrite Sweeper chestplate</PM_Armor_SweeperChest_Bioferrite.label>
+  <PM_Armor_SweeperChest_Bioferrite.description>A Sweeper chestplate forged from indigo bioferrite — its psychoreactive properties, amplified by Vital Fuel, open the wearer's mind to psychic phenomena.</PM_Armor_SweeperChest_Bioferrite.description>
+  <PM_Armor_SweeperLegs_Bioferrite.label>indigo bioferrite Sweeper leg armor</PM_Armor_SweeperLegs_Bioferrite.label>
+  <PM_Armor_SweeperLegs_Bioferrite.description>Sweeper leg armor forged from indigo bioferrite — its psychoreactive properties, amplified by Vital Fuel, open the wearer's mind to psychic phenomena.</PM_Armor_SweeperLegs_Bioferrite.description>
+  <PM_Armor_SweeperArms_Bioferrite.label>indigo bioferrite Sweeper vambraces</PM_Armor_SweeperArms_Bioferrite.label>
+  <PM_Armor_SweeperArms_Bioferrite.description>Sweeper vambraces forged from indigo bioferrite — its psychoreactive properties, amplified by Vital Fuel, open the wearer's mind to psychic phenomena.</PM_Armor_SweeperArms_Bioferrite.description>
+  <PM_Armor_SweeperHeavyChest_Bioferrite.label>indigo bioferrite Sweeper heavy chestplate</PM_Armor_SweeperHeavyChest_Bioferrite.label>
+  <PM_Armor_SweeperHeavyChest_Bioferrite.description>A Sweeper heavy chestplate forged from indigo bioferrite — its psychoreactive properties, amplified by Vital Fuel, open the wearer's mind to psychic phenomena.</PM_Armor_SweeperHeavyChest_Bioferrite.description>
+  <PM_Armor_SweeperHelm_Uranium.label>indigo uranium Sweeper helmet</PM_Armor_SweeperHelm_Uranium.label>
+  <PM_Armor_SweeperHelm_Uranium.description>A Sweeper helmet forged from indigo uranium — extremely dense, absorbing even the harshest impacts, at the cost of significant weight.</PM_Armor_SweeperHelm_Uranium.description>
+  <PM_Armor_SweeperChest_Uranium.label>indigo uranium Sweeper chestplate</PM_Armor_SweeperChest_Uranium.label>
+  <PM_Armor_SweeperChest_Uranium.description>A Sweeper chestplate forged from indigo uranium — extremely dense, absorbing even the harshest impacts, at the cost of significant weight.</PM_Armor_SweeperChest_Uranium.description>
+  <PM_Armor_SweeperLegs_Uranium.label>indigo uranium Sweeper leg armor</PM_Armor_SweeperLegs_Uranium.label>
+  <PM_Armor_SweeperLegs_Uranium.description>Sweeper leg armor forged from indigo uranium — extremely dense, absorbing even the harshest impacts, at the cost of significant weight.</PM_Armor_SweeperLegs_Uranium.description>
+  <PM_Armor_SweeperArms_Uranium.label>indigo uranium Sweeper vambraces</PM_Armor_SweeperArms_Uranium.label>
+  <PM_Armor_SweeperArms_Uranium.description>Sweeper vambraces forged from indigo uranium — extremely dense, absorbing even the harshest impacts, at the cost of significant weight.</PM_Armor_SweeperArms_Uranium.description>
+  <PM_Armor_SweeperHeavyChest_Uranium.label>indigo uranium Sweeper heavy chestplate</PM_Armor_SweeperHeavyChest_Uranium.label>
+  <PM_Armor_SweeperHeavyChest_Uranium.description>A Sweeper heavy chestplate forged from indigo uranium — extremely dense, absorbing even the harshest impacts, at the cost of significant weight.</PM_Armor_SweeperHeavyChest_Uranium.description>
+  <PM_Armor_SweeperHelm_Jade.label>indigo jade Sweeper helmet</PM_Armor_SweeperHelm_Jade.label>
+  <PM_Armor_SweeperHelm_Jade.description>A Sweeper helmet forged from indigo jade — nearly as impact-resistant as indigo uranium, for far less weight and a touch of shine.</PM_Armor_SweeperHelm_Jade.description>
+  <PM_Armor_SweeperChest_Jade.label>indigo jade Sweeper chestplate</PM_Armor_SweeperChest_Jade.label>
+  <PM_Armor_SweeperChest_Jade.description>A Sweeper chestplate forged from indigo jade — nearly as impact-resistant as indigo uranium, for far less weight and a touch of shine.</PM_Armor_SweeperChest_Jade.description>
+  <PM_Armor_SweeperLegs_Jade.label>indigo jade Sweeper leg armor</PM_Armor_SweeperLegs_Jade.label>
+  <PM_Armor_SweeperLegs_Jade.description>Sweeper leg armor forged from indigo jade — nearly as impact-resistant as indigo uranium, for far less weight and a touch of shine.</PM_Armor_SweeperLegs_Jade.description>
+  <PM_Armor_SweeperArms_Jade.label>indigo jade Sweeper vambraces</PM_Armor_SweeperArms_Jade.label>
+  <PM_Armor_SweeperArms_Jade.description>Sweeper vambraces forged from indigo jade — nearly as impact-resistant as indigo uranium, for far less weight and a touch of shine.</PM_Armor_SweeperArms_Jade.description>
+  <PM_Armor_SweeperHeavyChest_Jade.label>indigo jade Sweeper heavy chestplate</PM_Armor_SweeperHeavyChest_Jade.label>
+  <PM_Armor_SweeperHeavyChest_Jade.description>A Sweeper heavy chestplate forged from indigo jade — nearly as impact-resistant as indigo uranium, for far less weight and a touch of shine.</PM_Armor_SweeperHeavyChest_Jade.description>
+
+  <PM_AlloyForge.label>alloy forge</PM_AlloyForge.label>
+  <PM_AlloyForge.description>A forge where raw steel and plasteel are saturated with crystallized Vital Fuel, producing a far tougher indigo alloy. Requires a Sweeper to operate.</PM_AlloyForge.description>
+
+  <PM_Armor_SweeperHelm_Indigo.label>indigo Sweeper helmet</PM_Armor_SweeperHelm_Indigo.label>
+  <PM_Armor_SweeperHelm_Indigo.description>A Sweeper helmet forged from indigo steel rather than raw steel — markedly tougher, its blue-violet hue betraying its composition.</PM_Armor_SweeperHelm_Indigo.description>
+  <PM_Armor_SweeperChest_Indigo.label>indigo Sweeper chestplate</PM_Armor_SweeperChest_Indigo.label>
+  <PM_Armor_SweeperChest_Indigo.description>A Sweeper chestplate forged from indigo steel rather than raw steel — markedly tougher, its blue-violet hue betraying its composition.</PM_Armor_SweeperChest_Indigo.description>
+  <PM_Armor_SweeperLegs_Indigo.label>indigo Sweeper leg armor</PM_Armor_SweeperLegs_Indigo.label>
+  <PM_Armor_SweeperLegs_Indigo.description>Sweeper leg armor forged from indigo steel rather than raw steel — markedly tougher, its blue-violet hue betraying its composition.</PM_Armor_SweeperLegs_Indigo.description>
+  <PM_Armor_SweeperArms_Indigo.label>indigo Sweeper vambraces</PM_Armor_SweeperArms_Indigo.label>
+  <PM_Armor_SweeperArms_Indigo.description>Sweeper vambraces forged from indigo steel rather than raw steel — markedly tougher, its blue-violet hue betraying its composition.</PM_Armor_SweeperArms_Indigo.description>
+  <PM_Armor_SweeperHeavyChest_Indigo.label>indigo heavy Sweeper chestplate</PM_Armor_SweeperHeavyChest_Indigo.label>
+  <PM_Armor_SweeperHeavyChest_Indigo.description>A heavy Sweeper chestplate forged from indigo steel rather than raw steel — markedly tougher, its blue-violet hue betraying its composition. Still extremely heavy.</PM_Armor_SweeperHeavyChest_Indigo.description>
+
+  <PM_Armor_SweeperHelm_IndigoPlasteel.label>indigo plasteel Sweeper helmet</PM_Armor_SweeperHelm_IndigoPlasteel.label>
+  <PM_Armor_SweeperHelm_IndigoPlasteel.description>A Sweeper helmet forged from indigo plasteel — markedly lighter than the indigo steel version, for at least equivalent protection.</PM_Armor_SweeperHelm_IndigoPlasteel.description>
+  <PM_Armor_SweeperChest_IndigoPlasteel.label>indigo plasteel Sweeper chestplate</PM_Armor_SweeperChest_IndigoPlasteel.label>
+  <PM_Armor_SweeperChest_IndigoPlasteel.description>A Sweeper chestplate forged from indigo plasteel — markedly lighter than the indigo steel version, for at least equivalent protection.</PM_Armor_SweeperChest_IndigoPlasteel.description>
+  <PM_Armor_SweeperLegs_IndigoPlasteel.label>indigo plasteel Sweeper leg armor</PM_Armor_SweeperLegs_IndigoPlasteel.label>
+  <PM_Armor_SweeperLegs_IndigoPlasteel.description>Sweeper leg armor forged from indigo plasteel — markedly lighter than the indigo steel version, for at least equivalent protection.</PM_Armor_SweeperLegs_IndigoPlasteel.description>
+  <PM_Armor_SweeperArms_IndigoPlasteel.label>indigo plasteel Sweeper vambraces</PM_Armor_SweeperArms_IndigoPlasteel.label>
+  <PM_Armor_SweeperArms_IndigoPlasteel.description>Sweeper vambraces forged from indigo plasteel — markedly lighter than the indigo steel version, for at least equivalent protection.</PM_Armor_SweeperArms_IndigoPlasteel.description>
+  <PM_Armor_SweeperHeavyChest_IndigoPlasteel.label>indigo plasteel heavy Sweeper chestplate</PM_Armor_SweeperHeavyChest_IndigoPlasteel.label>
+  <PM_Armor_SweeperHeavyChest_IndigoPlasteel.description>A heavy Sweeper chestplate forged from indigo plasteel — markedly lighter than the indigo steel version, for at least equivalent protection. The speed penalty is slightly reduced.</PM_Armor_SweeperHeavyChest_IndigoPlasteel.description>
+
   <PM_SweeperCore.label>Sweeper node</PM_SweeperCore.label>
   <PM_SweeperCore.description>A dense sphere of crystallized Vital Fuel, containing the "seed" of a new Sweeper. It must be placed in an active Mother to complete incubation, or activated manually by an existing Sweeper.</PM_SweeperCore.description>
 

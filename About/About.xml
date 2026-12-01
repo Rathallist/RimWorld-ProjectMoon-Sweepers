@@ -1,7 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
   <name>Project Moon - Sweepers</name>
-  <author>Althar</author>
+  <authors>
+    <li>Althar</li>
+    <li>Danaeri the Sweeper</li>
+  </authors>
   <packageId>Althar.ProjectMoonSweepers</packageId>
   <url>https://github.com/Rathallist/RimWorld-ProjectMoon-Sweepers</url>
 
@@ -40,6 +43,13 @@ Fully playable in English and French.
 ═══════════════════════════════
 
 Load after Harmony and Biotech. Place near the end of your load order for best compatibility.
+
+═══════════════════════════════
+  CREDITS
+═══════════════════════════════
+
+• Althar — creator, code and assets
+• Danaeri the Sweeper — helper and co-author
 
 ═══════════════════════════════
 

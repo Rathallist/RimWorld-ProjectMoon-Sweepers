@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Job dédié plutôt que JobDefOf.LayDown (vanilla) : ce dernier est
+       piloté par le besoin de Sommeil et se termine dès que celui-ci est
+       satisfait — ce qui, chez un Sweeper, arrive presque immédiatement
+       (le sommeil n'est pas vraiment leur besoin). Ce job-ci reste actif
+       tant que le Confort n'est pas au maximum ou qu'aucune autre tâche
+       n'interrompt le pawn. Voir JobDriver_SweeperPitRelax. -->
+  <JobDef>
+    <defName>PM_SweeperPitRelax</defName>
+    <driverClass>ProjectMoonSweepers.JobDriver_SweeperPitRelax</driverClass>
+    <reportString>se reposant dans TargetB.</reportString>
+    <casualInterruptible>true</casualInterruptible>
+    <alwaysShowWeapon>false</alwaysShowWeapon>
+  </JobDef>
+
+</Defs>

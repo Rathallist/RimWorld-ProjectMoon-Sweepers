@@ -57,4 +57,4 @@ The mod ships with full French and English localization. The base Defs are writt
 
 **Project Moon** and its universe belong to their respective owners. This is a **non-commercial fan mod**, not affiliated with or endorsed by Project Moon.
 
-Mod code and assets by **Althar**. See [LICENSE](LICENSE) for details.
+Mod code and assets by **Althar**, with the help of **Danaeri the Sweeper** (co-author). See [LICENSE](LICENSE) for details.

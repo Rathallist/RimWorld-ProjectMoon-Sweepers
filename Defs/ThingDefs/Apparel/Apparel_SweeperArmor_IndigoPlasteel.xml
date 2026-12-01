@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- =====================================================================
+       ARMURE SWEEPER — PALIER PLASTACIER INDIGO
+       Le plastacier est nettement plus léger que l'acier à protection égale
+       (voire supérieure) — cette version doit donc être sensiblement moins
+       lourde que le palier acier indigo, tout en offrant une protection au
+       moins équivalente. Même sprites que les autres paliers, teintés en
+       indigo légèrement plus clair pour se distinguer visuellement.
+  ===================================================================== -->
+
+  <ThingDef ParentName="PM_SweeperArmorBase">
+    <defName>PM_Armor_SweeperHelm_IndigoPlasteel</defName>
+    <label>casque de Sweeper en plastacier indigo</label>
+    <description>Un casque de Sweeper forgé en plastacier indigo — nettement plus léger que la version en acier indigo, pour une protection au moins équivalente.</description>
+    <thingCategories>
+      <li>ArmorHeadgear</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/PM_SweeperHelm/PM_SweeperHelm</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(110, 105, 210)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>240</MaxHitPoints>
+      <Mass>2.6</Mass>
+      <MarketValue>420</MarketValue>
+      <ArmorRating_Sharp>0.80</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.60</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.37</ArmorRating_Heat>
+      <Insulation_Cold>6</Insulation_Cold>
+      <Insulation_Heat>-6</Insulation_Heat>
+    </statBases>
+    <costList>
+      <PM_IndigoPlasteel>22</PM_IndigoPlasteel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>FullHead</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/PM_SweeperHelm/PM_SweeperHelm</wornGraphicPath>
+      <layers>
+        <li>Overhead</li>
+        <li>EyeCover</li>
+      </layers>
+      <hatRenderedFrontOfFace>true</hatRenderedFrontOfFace>
+      <shellRenderedBehindHead>false</shellRenderedBehindHead>
+    </apparel>
+    <recipeMaker>
+      <researchPrerequisite>PM_Research_ExoticAlloys</researchPrerequisite>
+      <workAmount>1600</workAmount>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers>
+        <li>PM_AlloyForge</li>
+      </recipeUsers>
+    </recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="PM_SweeperArmorBase">
+    <defName>PM_Armor_SweeperChest_IndigoPlasteel</defName>
+    <label>plastron de Sweeper en plastacier indigo</label>
+    <description>Un plastron de Sweeper forgé en plastacier indigo — nettement plus léger que la version en acier indigo, pour une protection au moins équivalente.</description>
+    <thingCategories>
+      <li>ApparelArmor</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/PM_SweeperChest/PM_SweeperChest</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(110, 105, 210)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>420</MaxHitPoints>
+      <Mass>5.8</Mass>
+      <MarketValue>620</MarketValue>
+      <ArmorRating_Sharp>0.93</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.70</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.42</ArmorRating_Heat>
+      <Insulation_Cold>9</Insulation_Cold>
+      <Insulation_Heat>-9</Insulation_Heat>
+    </statBases>
+    <costList>
+      <PM_IndigoPlasteel>40</PM_IndigoPlasteel>
+      <ComponentIndustrial>5</ComponentIndustrial>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Shoulders</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/PM_SweeperChest/PM_SweeperChest</wornGraphicPath>
+      <layers>
+        <li>Shell</li>
+      </layers>
+    </apparel>
+    <recipeMaker>
+      <researchPrerequisite>PM_Research_ExoticAlloys</researchPrerequisite>
+      <workAmount>2700</workAmount>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers>
+        <li>PM_AlloyForge</li>
+      </recipeUsers>
+    </recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="PM_SweeperArmorBase">
+    <defName>PM_Armor_SweeperLegs_IndigoPlasteel</defName>
+    <label>jambières de Sweeper en plastacier indigo</label>
+    <description>Des jambières de Sweeper forgées en plastacier indigo — nettement plus légères que la version en acier indigo, pour une protection au moins équivalente.</description>
+    <thingCategories>
+      <li>ApparelArmor</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Item/Apparel/PM_SweeperLegs_icon</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(110, 105, 210)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <Mass>4.4</Mass>
+      <MarketValue>400</MarketValue>
+      <ArmorRating_Sharp>0.77</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.60</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.34</ArmorRating_Heat>
+      <Insulation_Cold>7</Insulation_Cold>
+      <Insulation_Heat>-7</Insulation_Heat>
+    </statBases>
+    <costList>
+      <PM_IndigoPlasteel>32</PM_IndigoPlasteel>
+      <ComponentIndustrial>4</ComponentIndustrial>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/PM_SweeperLegs/PM_SweeperLegs</wornGraphicPath>
+      <layers>
+        <li>Shell</li>
+      </layers>
+    </apparel>
+    <recipeMaker>
+      <researchPrerequisite>PM_Research_ExoticAlloys</researchPrerequisite>
+      <workAmount>2400</workAmount>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers>
+        <li>PM_AlloyForge</li>
+      </recipeUsers>
+    </recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="PM_SweeperArmorBase">
+    <defName>PM_Armor_SweeperArms_IndigoPlasteel</defName>
+    <label>brassards de Sweeper en plastacier indigo</label>
+    <description>Des brassards de Sweeper forgés en plastacier indigo — nettement plus légers que la version en acier indigo, pour une protection au moins équivalente.</description>
+    <thingCategories>
+      <li>ApparelArmor</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/PM_SweeperArms/PM_SweeperArms</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(110, 105, 210)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>240</MaxHitPoints>
+      <Mass>2.9</Mass>
+      <MarketValue>320</MarketValue>
+      <ArmorRating_Sharp>0.74</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.57</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.31</ArmorRating_Heat>
+      <Insulation_Cold>5</Insulation_Cold>
+      <Insulation_Heat>-5</Insulation_Heat>
+    </statBases>
+    <costList>
+      <PM_IndigoPlasteel>25</PM_IndigoPlasteel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Arms</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/PM_SweeperArms/PM_SweeperArms</wornGraphicPath>
+      <layers>
+        <li>Shell</li>
+      </layers>
+    </apparel>
+    <recipeMaker>
+      <researchPrerequisite>PM_Research_ExoticAlloys</researchPrerequisite>
+      <workAmount>1900</workAmount>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers>
+        <li>PM_AlloyForge</li>
+      </recipeUsers>
+    </recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="PM_SweeperArmorBase">
+    <defName>PM_Armor_SweeperHeavyChest_IndigoPlasteel</defName>
+    <label>plastron lourd de Sweeper en plastacier indigo</label>
+    <description>Un plastron lourd de Sweeper forgé en plastacier indigo — nettement plus léger que la version en acier indigo, pour une protection au moins équivalente. Le malus de vitesse s'en trouve légèrement atténué.</description>
+    <thingCategories>
+      <li>ApparelArmor</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/PM_SweeperHeavyChest/PM_SweeperHeavyChest</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(110, 105, 210)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>580</MaxHitPoints>
+      <Mass>10.0</Mass>
+      <MarketValue>900</MarketValue>
+      <ArmorRating_Sharp>1.03</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.84</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.52</ArmorRating_Heat>
+      <Insulation_Cold>13</Insulation_Cold>
+      <Insulation_Heat>-11</Insulation_Heat>
+      <MoveSpeed>-0.3</MoveSpeed>
+    </statBases>
+    <costList>
+      <PM_IndigoPlasteel>65</PM_IndigoPlasteel>
+      <ComponentIndustrial>10</ComponentIndustrial>
+      <ComponentSpacer>2</ComponentSpacer>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Shoulders</li>
+        <li>Neck</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/PM_SweeperHeavyChest/PM_SweeperHeavyChest</wornGraphicPath>
+      <layers>
+        <li>Shell</li>
+      </layers>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+    </apparel>
+    <recipeMaker>
+      <researchPrerequisite>PM_Research_ExoticAlloys</researchPrerequisite>
+      <workAmount>4400</workAmount>
+      <skillRequirements>
+        <Crafting>9</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers>
+        <li>PM_AlloyForge</li>
+      </recipeUsers>
+    </recipeMaker>
+  </ThingDef>
+
+</Defs>

@@ -84,4 +84,82 @@
     </stages>
   </ThoughtDef>
 
+  <!-- Malus colonie-entière : au moins une Mother est à sec de carburant.
+       S'applique à tous les Sweepers, peu importe la carte.
+       Voir ThoughtWorker_MotherHungry / GameComponent_MotherNetwork. -->
+  <ThoughtDef>
+    <defName>PM_MotherHungry</defName>
+    <workerClass>ProjectMoonSweepers.ThoughtWorker_MotherHungry</workerClass>
+    <label>la Mother hurle</label>
+    <stages>
+      <li>
+        <label>la Mother hurle de faim</label>
+        <description>La Mother n'a plus de Carburant Vital. Ses hurlements résonnent dans mon esprit, où que je sois.</description>
+        <baseMoodEffect>-20</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- Malus colonie-entière : aucune Mother n'existe dans la colonie.
+       S'applique à tous les Sweepers, peu importe la carte. Distinct de
+       PM_MotherHungry (qui suppose l'existence d'une Mother à sec).
+       Voir ThoughtWorker_NoMother / GameComponent_MotherNetwork. -->
+  <ThoughtDef>
+    <defName>PM_NoMother</defName>
+    <workerClass>ProjectMoonSweepers.ThoughtWorker_NoMother</workerClass>
+    <label>pas de Mother</label>
+    <stages>
+      <li>
+        <label>orphelin de la Mother</label>
+        <description>Il n'y a pas de Mother dans la colonie. Sans elle, je me sens incomplet, coupé de tout ce qui donne sens à mon existence.</description>
+        <baseMoodEffect>-30</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- Bonus de moral : Sweeper reposant dans une Fosse pendant la période
+       nocturne — voir GameComponent_SweeperPitBonus. Mémoire simple (pas
+       sociale), décroît naturellement comme un souvenir normal. -->
+  <ThoughtDef>
+    <defName>PM_SweeperPit_Dark</defName>
+    <durationDays>0.5</durationDays>
+    <stages>
+      <li>
+        <label>obscurité apaisante</label>
+        <description>Se tasser dans la Fosse pendant la Nuit, loin de toute lumière, fait un bien immense.</description>
+        <baseMoodEffect>6</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- Bonus de moral : Sweeper partageant une Fosse avec un Voisin ou un
+       membre de sa Famille choisie — mémoire SOCIALE (liée à l'autre pawn),
+       voir GameComponent_SweeperPitBonus. -->
+  <ThoughtDef>
+    <defName>PM_SweeperPit_SharedWithLoved</defName>
+    <durationDays>0.5</durationDays>
+    <stages>
+      <li>
+        <label>fosse partagée</label>
+        <description>Partager la Fosse avec {0} — quelqu'un de proche — vaut tous les conforts du monde.</description>
+        <baseMoodEffect>8</baseMoodEffect>
+        <baseOpinionOffset>5</baseOpinionOffset>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- Bonus de moral : Sweeper reposant dans une Fosse/un Nid situé dans la
+       même pièce qu'une Mother — voir GameComponent_SweeperPitBonus. -->
+  <ThoughtDef>
+    <defName>PM_SweeperPit_MotherPresent</defName>
+    <durationDays>0.5</durationDays>
+    <stages>
+      <li>
+        <label>proximité de la Mother</label>
+        <description>Se reposer si près de la Mother, dans la même pièce qu'elle, est profondément apaisant.</description>
+        <baseMoodEffect>10</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
 </Defs>

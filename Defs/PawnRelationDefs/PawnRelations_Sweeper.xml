@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- =====================================================================
+       RELATIONS : Voisin & Famille choisie
+       Remplacent en partie les relations amoureuses (désactivées pour les
+       Sweepers, asexuels/aromantiques) — voir GameComponent_SweeperBonds.
+       Calquées directement sur la PawnRelationDef vanilla "Bond" (liaison
+       animal/maître) : ni l'une ni l'autre n'a besoin de workerClass (Bond
+       n'en a pas non plus et fonctionne très bien) ; la symétrie se fait
+       via <reflexive>true</reflexive>, pas <reverseRelation> (qui n'existe
+       pas — erreur de ma part corrigée après vérification sur un exemple
+       vanilla réel).
+  ===================================================================== -->
+
+  <PawnRelationDef>
+    <defName>PM_Voisin</defName>
+    <label>voisin</label>
+    <labelFemale>voisine</labelFemale>
+    <importance>70</importance>
+    <opinionOffset>10</opinionOffset>
+    <implied>false</implied>
+    <reflexive>true</reflexive>
+  </PawnRelationDef>
+
+  <PawnRelationDef>
+    <defName>PM_ChosenFamily</defName>
+    <label>famille choisie</label>
+    <importance>150</importance>
+    <opinionOffset>20</opinionOffset>
+    <implied>false</implied>
+    <reflexive>true</reflexive>
+  </PawnRelationDef>
+
+</Defs>

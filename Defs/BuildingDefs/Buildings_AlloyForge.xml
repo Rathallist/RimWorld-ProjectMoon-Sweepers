@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- =====================================================================
+       FORGE D'ALLIAGE
+       Mélange du métal brut (acier/plastacier) avec du Carburant Vital
+       tiré du réseau pour produire de l'acier/plastacier indigo. Reprend
+       exactement le même mécanisme éprouvé que le Cristalliseur :
+       CompCrystallizerFuel (connexion au réseau) + Patch_CrystallizerRecipe
+       (déduction du carburant à la complétion du bill, coûts renseignés
+       dans son dictionnaire FuelCosts).
+  ===================================================================== -->
+
+  <ThingDef>
+    <defName>PM_AlloyForge</defName>
+    <label>forge d'alliage</label>
+    <description>Une forge où l'acier et le plastacier bruts sont saturés de Carburant Vital cristallisé, produisant un alliage indigo bien plus résistant. Nécessite un Sweeper pour travailler.</description>
+    <thingClass>Building_WorkTable</thingClass>
+    <category>Building</category>
+    <selectable>true</selectable>
+    <neverMultiSelect>false</neverMultiSelect>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsProduction</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Building/PM_AlloyForge</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(3, 2)</drawSize>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>60</pathCost>
+    <fillPercent>0.5</fillPercent>
+    <size>(3, 1)</size>
+    <useHitPoints>true</useHitPoints>
+    <statBases>
+      <MaxHitPoints>280</MaxHitPoints>
+      <WorkToBuild>3600</WorkToBuild>
+      <Mass>35</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+    <costList>
+      <Steel>120</Steel>
+      <ComponentIndustrial>4</ComponentIndustrial>
+    </costList>
+    <comps>
+      <li Class="ProjectMoonSweepers.CompProperties_CrystallizerFuel"/>
+      <li Class="CompProperties_Glower">
+        <glowRadius>3</glowRadius>
+        <glowColor>(90, 70, 220, 0)</glowColor>
+      </li>
+      <li Class="ProjectMoonSweepers.CompProperties_PipeStubs"/>
+    </comps>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0, 0, -1)</interactionCellOffset>
+    <inspectorTabs>
+      <li>ITab_Bills</li>
+    </inspectorTabs>
+    <designationCategory>Production</designationCategory>
+    <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+    <researchPrerequisites>
+      <li>PM_Research_AlloyForge</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+</Defs>

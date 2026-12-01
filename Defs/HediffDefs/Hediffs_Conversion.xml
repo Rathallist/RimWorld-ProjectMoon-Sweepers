@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- =====================================================================
+       HEDIFF : Processus de conversion
+       Appliqué au pawn dès le début de la conversion (acier livré + Mother
+       reliée), retiré à la fin. La sévérité suit la progression (0 à 1) —
+       pilotée directement par CompConversionPod tant que le pawn est dans
+       la Capsule, ou par HediffComp_ConversionProgress (bien plus
+       lentement) s'il en a été éjecté avant la fin. Malus de Manipulation/
+       Déplacement/Conscience d'autant plus forts que la progression est
+       faible — un pawn éjecté tôt souffre plus qu'un pawn presque terminé.
+  ===================================================================== -->
+
+  <HediffDef>
+    <defName>PM_ConversionProcess</defName>
+    <label>conversion en cours</label>
+    <labelNoun>une conversion en cours</labelNoun>
+    <description>Le Carburant Vital s'infiltre progressivement dans le corps, remplaçant la chair par du liquide et réalignant l'esprit sur celui de la Mother.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.85, 0.12, 0.10)</defaultLabelColor>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <isBad>false</isBad>
+    <maxSeverity>1.0</maxSeverity>
+    <comps>
+      <li Class="ProjectMoonSweepers.HediffCompProperties_ConversionProgress">
+        <passiveSeverityPerDay>0.02</passiveSeverityPerDay>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <!-- 0 - 0.33 : premiers marqueurs — malus les plus lourds -->
+        <label>premiers marqueurs</label>
+        <minSeverity>0</minSeverity>
+        <description>La peau commence à noircir, les premiers résidus de Carburant Vital remontent sous la surface.</description>
+        <capMods>
+          <li>
+            <capacity>Manipulation</capacity>
+            <offset>-0.6</offset>
+          </li>
+          <li>
+            <capacity>Moving</capacity>
+            <offset>-0.6</offset>
+          </li>
+          <li>
+            <capacity>Consciousness</capacity>
+            <offset>-0.5</offset>
+          </li>
+        </capMods>
+      </li>
+      <li>
+        <!-- 0.33 - 0.66 : corps liquide — malus modérés -->
+        <label>corps liquide</label>
+        <minSeverity>0.33</minSeverity>
+        <description>La chair devient progressivement liquide sous la peau — le corps commence à se réorganiser.</description>
+        <capMods>
+          <li>
+            <capacity>Manipulation</capacity>
+            <offset>-0.35</offset>
+          </li>
+          <li>
+            <capacity>Moving</capacity>
+            <offset>-0.35</offset>
+          </li>
+          <li>
+            <capacity>Consciousness</capacity>
+            <offset>-0.3</offset>
+          </li>
+        </capMods>
+      </li>
+      <li>
+        <!-- 0.66 - 1.0 : réalignement — malus légers -->
+        <label>réalignement</label>
+        <minSeverity>0.66</minSeverity>
+        <description>L'esprit se réaligne sur la Mother. La transformation touche à sa fin.</description>
+        <capMods>
+          <li>
+            <capacity>Manipulation</capacity>
+            <offset>-0.15</offset>
+          </li>
+          <li>
+            <capacity>Moving</capacity>
+            <offset>-0.15</offset>
+          </li>
+          <li>
+            <capacity>Consciousness</capacity>
+            <offset>-0.1</offset>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+</Defs>

@@ -40,7 +40,7 @@
   <ThingDef ParentName="PM_SweeperWeaponBase">
     <defName>PM_Hook_Standard</defName>
     <label>Hook</label>
-    <description>Un crochet en forme de faucille forgé à partir de Carburant Vital cristallisé. La lame vibre légèrement d'une chaleur interne. Ce n'est pas vraiment une arme fabriquée — le Sweeper la fait émerger de son propre corps. Chaque coup arrache de la matière organique à la cible et la convertit en Carburant Vital pour le porteur.</description>
+    <description>Un crochet en forme de faucille forgé à partir de Carburant Vital cristallisé. La lame suinte légèrement d'un résidu corrosif. Ce n'est pas vraiment une arme fabriquée — le Sweeper la fait émerger de son propre corps. Chaque coup arrache de la matière organique à la cible, la brûle chimiquement au contact, et la convertit en Carburant Vital pour le porteur.</description>
 
     <graphicData>
       <texPath>Things/Item/Equipment/PM_Hook/PM_Hook_Standard</texPath>
@@ -110,7 +110,7 @@
   <ThingDef ParentName="PM_SweeperWeaponBase">
     <defName>PM_Hook_Heavy</defName>
     <label>Hook lourd</label>
-    <description>Une version plus massive du Hook standard, forgée par les Sweepers qui ont accumulé suffisamment de Carburant Vital pour cristalliser une lame plus dense. Les doubles crochets décrivent des arcs larges qui peuvent toucher plusieurs cibles. La chaleur qui s'en dégage est perceptible à distance.</description>
+    <description>Une version plus massive du Hook standard, forgée par les Sweepers qui ont accumulé suffisamment de Carburant Vital pour cristalliser une lame plus dense. Les doubles crochets décrivent des arcs larges qui peuvent toucher plusieurs cibles. Le résidu corrosif qui s'en dégage brûle chimiquement au moindre contact.</description>
 
     <graphicData>
       <texPath>Things/Item/Equipment/PM_Hook/PM_Hook_Heavy</texPath>

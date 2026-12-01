@@ -6,36 +6,52 @@ using UnityEngine;
 
 namespace ProjectMoonSweepers
 {
-    public class CompProperties_Mother : CompProperties_PipeConnector
+    public class CompProperties_CreationChamber : CompProperties_PipeConnector
     {
         public float fuelToProduce = 150f;      // carburant vital total pour 1 Sweeper
         public int ticksToProduce = 120000;     // ~2 jours de jeu
         public float fuelDrawPerTick = 0.00125f; // carburant tiré du réseau par tick
 
-        public CompProperties_Mother()
+        public CompProperties_CreationChamber()
         {
-            this.compClass = typeof(CompMother);
+            this.compClass = typeof(CompCreationChamber);
         }
     }
 
     /// <summary>
-    /// La Mother : machine autonome. Quand activée, elle puise le Carburant Vital
-    /// du réseau et produit un Sweeper toute seule, sans intervention de pawn.
-    /// La production avance tant qu'il y a du carburant dans le réseau.
+    /// La Chambre de création : machine autonome. Quand activée, elle puise
+    /// le Carburant Vital du réseau et produit un Sweeper toute seule, sans
+    /// intervention de pawn. La production avance tant qu'il y a du carburant
+    /// dans le réseau ET que la Chambre est physiquement liée (adjacente,
+    /// dans la limite de capacité) à une Mother active — voir CompMotherLink.
+    ///
+    /// Anciennement CompMother : la logique de production n'a pas changé,
+    /// seule la condition de liaison à la Mother a été ajoutée.
     /// </summary>
-    public class CompMother : CompPipeConnector
+    public class CompCreationChamber : CompPipeConnector
     {
         private bool producing = false;
         private float progress = 0f;       // 0..1
         private float fuelAccumulated = 0f;
 
-        public CompProperties_Mother Props => (CompProperties_Mother)props;
+        public CompProperties_CreationChamber Props => (CompProperties_CreationChamber)props;
         public bool IsProducing => producing;
         public float Progress => progress;
 
+        private CompMotherLink link;
+
+        /// <summary>True si cette Chambre est reliée (adjacence, dans la capacité) à une Mother active.</summary>
+        public bool IsLinked => link != null && link.IsActive;
+
+        public override void PostSpawnSetup(bool respawningAfterLoad)
+        {
+            base.PostSpawnSetup(respawningAfterLoad);
+            link = parent.GetComp<CompMotherLink>();
+        }
+
         // === MODULES (facilities adjacentes) ===
 
-        /// <summary>Compte les modules d'un type donné liés à la Mother (max 3).</summary>
+        /// <summary>Compte les modules d'un type donné liés à la Chambre (max 2).</summary>
         private int CountModules(string moduleDefName)
         {
             CompAffectedByFacilities affected = parent.GetComp<CompAffectedByFacilities>();
@@ -47,7 +63,7 @@ namespace ProjectMoonSweepers
                 if (facility?.def?.defName == moduleDefName)
                     count++;
             }
-            return Mathf.Min(count, 3);
+            return Mathf.Min(count, 2);
         }
 
         private int GestationModules   => CountModules("PM_Module_Gestation");
@@ -74,6 +90,7 @@ namespace ProjectMoonSweepers
         {
             base.CompTick();
             if (!producing) return;
+            if (!IsLinked) return; // Pas de progression tant que non liée à une Mother active
 
             // Tire du carburant du réseau
             float drawn = pipeNet?.DrawLiquid(Props.fuelDrawPerTick) ?? 0f;
@@ -141,7 +158,13 @@ namespace ProjectMoonSweepers
 
             Pawn newSweeper = PawnGenerator.GeneratePawn(request);
 
-            // Backstories fixes des Sweepers issus de la Mother (enfance + adulte).
+            // Garde-fou : canGeneratePawnRelations=false ci-dessus devrait
+            // déjà l'empêcher, mais on nettoie explicitement par sécurité —
+            // un Sweeper produit ne doit jamais avoir de relation parent/
+            // enfant/partenaire/etc.
+            ProjectMoonSweepers.GameComponent_SweeperBonds.StripAllRelations(newSweeper);
+
+            // Backstories fixes des Sweepers issus de la Chambre (enfance + adulte).
             // Le nom du champ/propriété varie (Childhood/childhood) selon la
             // version ; on tente les deux via Traverse pour être robuste.
             try
@@ -194,7 +217,7 @@ namespace ProjectMoonSweepers
             GenSpawn.Spawn(newSweeper, spawnCell, building.Map);
 
             Messages.Message(
-                $"La Mother a produit un nouveau Sweeper : {newSweeper.LabelShort}.",
+                "PM_Chamber_Produced".Translate(newSweeper.LabelShort),
                 newSweeper, MessageTypeDefOf.PositiveEvent);
         }
 
@@ -206,19 +229,29 @@ namespace ProjectMoonSweepers
             {
                 yield return new Command_Action
                 {
-                    defaultLabel = "Produire un Sweeper",
-                    defaultDesc = $"Lance la production autonome d'un nouveau Sweeper. Consomme {Props.fuelToProduce} de carburant vital depuis le réseau. La Mother travaille seule — aucun colon requis.",
+                    defaultLabel = "PM_Chamber_Produce".Translate(),
+                    defaultDesc = "PM_Chamber_ProduceDesc".Translate(Props.fuelToProduce),
                     icon = ContentFinder<Texture2D>.Get("UI/Commands/PM_ProduceSweeper", false)
                            ?? BaseContent.BadTex,
-                    action = () => { producing = true; }
+                    action = () =>
+                    {
+                        if (!IsLinked)
+                        {
+                            Messages.Message(
+                                "PM_Chamber_NotLinked".Translate(),
+                                parent, MessageTypeDefOf.RejectInput, historical: false);
+                            return;
+                        }
+                        producing = true;
+                    }
                 };
             }
             else
             {
                 yield return new Command_Action
                 {
-                    defaultLabel = "Annuler la production",
-                    defaultDesc = $"Progression actuelle : {Mathf.RoundToInt(progress * 100f)}%. Annuler perd le carburant déjà consommé.",
+                    defaultLabel = "PM_Chamber_Cancel".Translate(),
+                    defaultDesc = "PM_Chamber_CancelDesc".Translate(Mathf.RoundToInt(progress * 100f)),
                     icon = ContentFinder<Texture2D>.Get("UI/Commands/PM_CancelProduction", false)
                            ?? BaseContent.BadTex,
                     action = () =>
@@ -234,27 +267,27 @@ namespace ProjectMoonSweepers
         public override string CompInspectStringExtra()
         {
             string netInfo = pipeNet != null
-                ? $"Carburant vital réseau : {Mathf.FloorToInt(pipeNet.TotalStored)}"
-                : "Non connectée au réseau";
+                ? "PM_Network_FuelStored".Translate(Mathf.FloorToInt(pipeNet.TotalStored))
+                : "PM_Network_NotConnected".Translate();
+
+            string linkInfo = IsLinked ? "PM_Network_LinkedToMother".Translate() : "PM_Chamber_NotLinkedStatus".Translate();
 
             // Indicateurs chiffrés des effets cumulés des modules.
             int g = GestationModules, m = MultiplicationModules, e = EnhancementModules;
 
-            // Vitesse : 100% de base, +% par module de gestation (via réduction de coût).
-            // -20% de carburant ≈ +25% de vitesse effective ; on affiche le gain de coût.
             int speedPct = Mathf.RoundToInt(100f * (Props.fuelToProduce / EffectiveFuelToProduce));
-            // Bonus de stats : +2 par module d'amélioration.
             int statBonus = 2 * e;
 
             string indicators =
-                $"\nVitesse : {speedPct}% (gestation {g}/3)"
-              + $"\nSweepers par cycle : {SweepersPerCycle}/4 (multiplication {m}/3)"
-              + $"\nBonus de compétences : +{statBonus} (amélioration {e}/3)";
+                $"\n{"PM_Chamber_SpeedIndicator".Translate(speedPct, g)}"
+              + $"\n{"PM_Chamber_MultiplicationIndicator".Translate(SweepersPerCycle, m)}"
+              + $"\n{"PM_Chamber_EnhancementIndicator".Translate(statBonus, e)}";
 
-            if (producing)
-                return $"Production en cours : {Mathf.RoundToInt(progress * 100f)}%"
-                     + $"{indicators}\n{netInfo}";
-            return $"Inactive — prête à produire.{indicators}\n{netInfo}";
+            string status = producing
+                ? "PM_Chamber_Producing".Translate(Mathf.RoundToInt(progress * 100f))
+                : "PM_Chamber_Idle".Translate();
+
+            return $"{status}\n{linkInfo}{indicators}\n{netInfo}";
         }
 
         public override void PostExposeData()

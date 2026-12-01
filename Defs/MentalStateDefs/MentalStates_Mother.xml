@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- =====================================================================
+       CRISE : Sacrifice pour la Mother
+       Un Sweeper au moral effondré (à cause de la Mother affamée) part
+       spontanément se sacrifier pour la ravitailler. Voir
+       MentalState_MotherSacrifice / JobDriver_MotherSacrifice /
+       MentalBreakWorker_MotherSacrifice.
+
+       Champs calqués sur les MentalBreakDef/MentalStateDef vanilla
+       (Berserk, FireStartingSpree...) fournis par l'utilisateur.
+  ===================================================================== -->
+
+  <MentalBreakDef>
+    <defName>PM_MotherSacrifice_Break</defName>
+    <label>sacrifice pour la Mother</label>
+    <mentalState>PM_MotherSacrifice</mentalState>
+    <baseCommonality>1</baseCommonality>
+    <intensity>Extreme</intensity>
+    <workerClass>ProjectMoonSweepers.MentalBreakWorker_MotherSacrifice</workerClass>
+  </MentalBreakDef>
+
+  <MentalStateDef ParentName="BaseMentalState">
+    <defName>PM_MotherSacrifice</defName>
+    <stateClass>ProjectMoonSweepers.MentalState_MotherSacrifice</stateClass>
+    <label>sacrifice pour la Mother</label>
+    <category>Misc</category>
+    <blockNormalThoughts>true</blockNormalThoughts>
+    <nameColor>(0.85, 0.15, 0.1)</nameColor>
+    <beginLetter>{0} part se sacrifier pour ravitailler la Mother.</beginLetter>
+    <beginLetterDef>NegativeEvent</beginLetterDef>
+    <baseInspectLine>État mental : Sacrifice pour la Mother</baseInspectLine>
+    <inCaravanCanDo>false</inCaravanCanDo>
+  </MentalStateDef>
+
+</Defs>

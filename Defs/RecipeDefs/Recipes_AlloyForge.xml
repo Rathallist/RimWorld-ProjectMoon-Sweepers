@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Recettes EXPLICITES (comme les Hooks), SANS unfinishedThingDef.
+       Steel/Plasteel comme ingrédients haulés ; le carburant vital est
+       consommé du réseau par CompCrystallizerFuel via Patch_CrystallizerRecipe
+       (coûts renseignés dans son dictionnaire FuelCosts). -->
+
+  <RecipeDef>
+    <defName>PM_Make_IndigoSteel</defName>
+    <label>fondre de l'acier indigo (50 carburant vital)</label>
+    <description>Sature de l'acier brut de Carburant Vital cristallisé. Consomme 25 acier et 50 carburant vital prélevé du réseau, produit 15 acier indigo.</description>
+    <jobString>Fonte d'acier indigo.</jobString>
+    <workAmount>1000</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smith</effectWorking>
+    <soundWorking>Recipe_Smith</soundWorking>
+    <unfinishedThingDef>UnfinishedComponent</unfinishedThingDef>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>25</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <PM_IndigoSteel>15</PM_IndigoSteel>
+    </products>
+    <skillRequirements>
+      <Crafting>5</Crafting>
+    </skillRequirements>
+    <recipeUsers>
+      <li>PM_AlloyForge</li>
+    </recipeUsers>
+    <researchPrerequisite>PM_Research_AlloyForge</researchPrerequisite>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PM_Make_IndigoPlasteel</defName>
+    <label>fondre du plastacier indigo (90 carburant vital)</label>
+    <description>Sature du plastacier brut de Carburant Vital cristallisé. Consomme 20 plastacier et 90 carburant vital prélevé du réseau, produit 12 plastacier indigo.</description>
+    <jobString>Fonte de plastacier indigo.</jobString>
+    <workAmount>1800</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smith</effectWorking>
+    <soundWorking>Recipe_Smith</soundWorking>
+    <unfinishedThingDef>UnfinishedComponent</unfinishedThingDef>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Plasteel</li>
+          </thingDefs>
+        </filter>
+        <count>20</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Plasteel</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <PM_IndigoPlasteel>12</PM_IndigoPlasteel>
+    </products>
+    <skillRequirements>
+      <Crafting>7</Crafting>
+    </skillRequirements>
+    <recipeUsers>
+      <li>PM_AlloyForge</li>
+    </recipeUsers>
+    <researchPrerequisite>PM_Research_ExoticAlloys</researchPrerequisite>
+  </RecipeDef>
+
+  <!-- ===================================================================
+       ALLIAGES EXOTIQUES (recherche PM_Research_ExoticAlloys)
+  =================================================================== -->
+
+  <RecipeDef>
+    <defName>PM_Make_IndigoGold</defName>
+    <label>fondre de l'or indigo (45 carburant vital)</label>
+    <description>Sature de l'or de Carburant Vital cristallisé. Consomme 12 or et 45 carburant vital prélevé du réseau, produit 8 or indigo.</description>
+    <jobString>Fonte d'or indigo.</jobString>
+    <workAmount>1200</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smith</effectWorking>
+    <soundWorking>Recipe_Smith</soundWorking>
+    <unfinishedThingDef>UnfinishedComponent</unfinishedThingDef>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Gold</li>
+          </thingDefs>
+        </filter>
+        <count>12</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Gold</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <PM_IndigoGold>8</PM_IndigoGold>
+    </products>
+    <skillRequirements>
+      <Crafting>6</Crafting>
+    </skillRequirements>
+    <recipeUsers>
+      <li>PM_AlloyForge</li>
+    </recipeUsers>
+    <researchPrerequisite>PM_Research_ExoticAlloys</researchPrerequisite>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PM_Make_IndigoSilver</defName>
+    <label>fondre de l'argent indigo (40 carburant vital)</label>
+    <description>Sature de l'argent de Carburant Vital cristallisé. Consomme 15 argent et 40 carburant vital prélevé du réseau, produit 10 argent indigo.</description>
+    <jobString>Fonte d'argent indigo.</jobString>
+    <workAmount>1100</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smith</effectWorking>
+    <soundWorking>Recipe_Smith</soundWorking>
+    <unfinishedThingDef>UnfinishedComponent</unfinishedThingDef>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Silver</li>
+          </thingDefs>
+        </filter>
+        <count>15</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Silver</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <PM_IndigoSilver>10</PM_IndigoSilver>
+    </products>
+    <skillRequirements>
+      <Crafting>6</Crafting>
+    </skillRequirements>
+    <recipeUsers>
+      <li>PM_AlloyForge</li>
+    </recipeUsers>
+    <researchPrerequisite>PM_Research_ExoticAlloys</researchPrerequisite>
+  </RecipeDef>
+
+  <RecipeDef MayRequire="Ludeon.RimWorld.Anomaly">
+    <defName>PM_Make_IndigoBioferrite</defName>
+    <label>fondre de la bioferrite indigo (70 carburant vital)</label>
+    <description>Sature de la bioferrite de Carburant Vital cristallisé. Consomme 15 bioferrite et 70 carburant vital prélevé du réseau, produit 10 bioferrite indigo.</description>
+    <jobString>Fonte de bioferrite indigo.</jobString>
+    <workAmount>1600</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smith</effectWorking>
+    <soundWorking>Recipe_Smith</soundWorking>
+    <unfinishedThingDef>UnfinishedComponent</unfinishedThingDef>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Bioferrite</li>
+          </thingDefs>
+        </filter>
+        <count>15</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Bioferrite</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <PM_IndigoBioferrite>10</PM_IndigoBioferrite>
+    </products>
+    <skillRequirements>
+      <Crafting>7</Crafting>
+    </skillRequirements>
+    <recipeUsers>
+      <li>PM_AlloyForge</li>
+    </recipeUsers>
+    <researchPrerequisite>PM_Research_ExoticAlloys</researchPrerequisite>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PM_Make_IndigoUranium</defName>
+    <label>fondre de l'uranium indigo (55 carburant vital)</label>
+    <description>Sature de l'uranium de Carburant Vital cristallisé. Consomme 15 uranium et 55 carburant vital prélevé du réseau, produit 10 uranium indigo.</description>
+    <jobString>Fonte d'uranium indigo.</jobString>
+    <workAmount>1500</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smith</effectWorking>
+    <soundWorking>Recipe_Smith</soundWorking>
+    <unfinishedThingDef>UnfinishedComponent</unfinishedThingDef>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Uranium</li>
+          </thingDefs>
+        </filter>
+        <count>15</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Uranium</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <PM_IndigoUranium>10</PM_IndigoUranium>
+    </products>
+    <skillRequirements>
+      <Crafting>7</Crafting>
+    </skillRequirements>
+    <recipeUsers>
+      <li>PM_AlloyForge</li>
+    </recipeUsers>
+    <researchPrerequisite>PM_Research_ExoticAlloys</researchPrerequisite>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>PM_Make_IndigoJade</defName>
+    <label>fondre du jade indigo (45 carburant vital)</label>
+    <description>Sature du jade de Carburant Vital cristallisé. Consomme 15 jade et 45 carburant vital prélevé du réseau, produit 10 jade indigo.</description>
+    <jobString>Fonte de jade indigo.</jobString>
+    <workAmount>1300</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smith</effectWorking>
+    <soundWorking>Recipe_Smith</soundWorking>
+    <unfinishedThingDef>UnfinishedComponent</unfinishedThingDef>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Jade</li>
+          </thingDefs>
+        </filter>
+        <count>15</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Jade</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <PM_IndigoJade>10</PM_IndigoJade>
+    </products>
+    <skillRequirements>
+      <Crafting>6</Crafting>
+    </skillRequirements>
+    <recipeUsers>
+      <li>PM_AlloyForge</li>
+    </recipeUsers>
+    <researchPrerequisite>PM_Research_ExoticAlloys</researchPrerequisite>
+  </RecipeDef>
+
+</Defs>

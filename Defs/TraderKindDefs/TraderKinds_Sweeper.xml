@@ -4,8 +4,14 @@
   <!-- =====================================================================
        MARCHANDS SWEEPER
        Ce que vendent les caravanes/visiteurs/bases Sweeper : carburant vital,
-       cristalliseurs d'urgence, armes (Hooks) et armures Sweeper, plus un fond
-       de marchandises génériques.
+       cristalliseurs d'urgence, armes (Hooks), armures Sweeper, prothèses
+       high-tech (bionique/prosthétique) et Techprints d'autres factions —
+       rien de lié à Anomaly ou Royalty. Pas de nourriture en vente (surtout
+       pas ce qui peut être liquéfié), puisqu'ils cherchent plutôt à EN
+       ACHETER : viande, animaux, nourriture pour animaux — comme n'importe
+       quel marchand, ils achètent déjà ce genre de biens couramment
+       échangeables sans configuration spéciale ; aucun stock generator
+       "achat" dédié n'est donc nécessaire ici.
   ===================================================================== -->
 
   <!-- Caravane marchande Sweeper -->
@@ -51,12 +57,24 @@
         <thingDef>PM_BackTank_Medium</thingDef>
         <countRange>0~2</countRange>
       </li>
-      <!-- Marchandises communes -->
+      <!-- Prothèses high-tech (bionique/prosthétique) — ni Anomaly, ni Royalty -->
       <li Class="StockGenerator_Category">
-        <categoryDef>FoodRaw</categoryDef>
-        <thingDefCountRange>2~4</thingDefCountRange>
-        <totalPriceRange>200~600</totalPriceRange>
+        <categoryDef>BodyPartsBionic</categoryDef>
+        <thingDefCountRange>1~2</thingDefCountRange>
+        <totalPriceRange>800~2500</totalPriceRange>
       </li>
+      <li Class="StockGenerator_Category">
+        <categoryDef>BodyPartsProsthetic</categoryDef>
+        <thingDefCountRange>1~2</thingDefCountRange>
+        <totalPriceRange>300~900</totalPriceRange>
+      </li>
+      <!-- Techprints -->
+      <li Class="StockGenerator_Category">
+        <categoryDef>Techprints</categoryDef>
+        <thingDefCountRange>0~1</thingDefCountRange>
+        <totalPriceRange>500~1500</totalPriceRange>
+      </li>
+      <!-- Marchandises communes (PAS de nourriture) -->
       <li Class="StockGenerator_Category">
         <categoryDef>Medicine</categoryDef>
         <thingDefCountRange>1~2</thingDefCountRange>
@@ -69,6 +87,7 @@
       </li>
     </stockGenerators>
   </TraderKindDef>
+
   <TraderKindDef>
     <defName>PM_Visitor_Sweeper</defName>
     <label>marchand sweeper</label>
@@ -90,9 +109,14 @@
         <countRange>0~2</countRange>
       </li>
       <li Class="StockGenerator_Category">
-        <categoryDef>FoodRaw</categoryDef>
-        <thingDefCountRange>1~3</thingDefCountRange>
-        <totalPriceRange>100~300</totalPriceRange>
+        <categoryDef>BodyPartsBionic</categoryDef>
+        <thingDefCountRange>0~1</thingDefCountRange>
+        <totalPriceRange>500~1500</totalPriceRange>
+      </li>
+      <li Class="StockGenerator_Category">
+        <categoryDef>BodyPartsProsthetic</categoryDef>
+        <thingDefCountRange>0~1</thingDefCountRange>
+        <totalPriceRange>200~600</totalPriceRange>
       </li>
       <li Class="StockGenerator_Category">
         <categoryDef>Medicine</categoryDef>
@@ -151,12 +175,24 @@
         <thingDef>PM_BackTank_Large</thingDef>
         <countRange>0~2</countRange>
       </li>
-      <!-- Marchandises communes -->
+      <!-- Prothèses high-tech (bionique/prosthétique) — ni Anomaly, ni Royalty -->
       <li Class="StockGenerator_Category">
-        <categoryDef>FoodRaw</categoryDef>
-        <thingDefCountRange>3~5</thingDefCountRange>
-        <totalPriceRange>300~800</totalPriceRange>
+        <categoryDef>BodyPartsBionic</categoryDef>
+        <thingDefCountRange>2~3</thingDefCountRange>
+        <totalPriceRange>1500~4000</totalPriceRange>
       </li>
+      <li Class="StockGenerator_Category">
+        <categoryDef>BodyPartsProsthetic</categoryDef>
+        <thingDefCountRange>1~3</thingDefCountRange>
+        <totalPriceRange>400~1200</totalPriceRange>
+      </li>
+      <!-- Techprints -->
+      <li Class="StockGenerator_Category">
+        <categoryDef>Techprints</categoryDef>
+        <thingDefCountRange>1~2</thingDefCountRange>
+        <totalPriceRange>800~2500</totalPriceRange>
+      </li>
+      <!-- Marchandises communes (PAS de nourriture) -->
       <li Class="StockGenerator_Category">
         <categoryDef>Medicine</categoryDef>
         <thingDefCountRange>1~2</thingDefCountRange>

@@ -24,4 +24,36 @@
     <casualInterruptible>false</casualInterruptible>
   </JobDef>
 
+
+  <JobDef>
+    <defName>PM_MotherSacrifice_Job</defName>
+    <driverClass>ProjectMoonSweepers.JobDriver_MotherSacrifice</driverClass>
+    <reportString>se rend vers la Mother pour se sacrifier.</reportString>
+    <casualInterruptible>false</casualInterruptible>
+  </JobDef>
+
+  <JobDef>
+    <defName>PM_CarryToConversionPod</defName>
+    <driverClass>ProjectMoonSweepers.JobDriver_CarryToConversionPod</driverClass>
+    <reportString>transporte TargetA vers la Capsule de conversion.</reportString>
+    <casualInterruptible>false</casualInterruptible>
+    <carryThingAfterJob>true</carryThingAfterJob>
+  </JobDef>
+
+  <JobDef>
+    <defName>PM_HaulSteelToConversionPod</defName>
+    <driverClass>ProjectMoonSweepers.JobDriver_HaulSteelToConversionPod</driverClass>
+    <reportString>apporte de l'acier à la Capsule de conversion.</reportString>
+    <casualInterruptible>false</casualInterruptible>
+    <carryThingAfterJob>true</carryThingAfterJob>
+  </JobDef>
+
+  <JobDef>
+    <defName>PM_FeedFuelToNetwork</defName>
+    <driverClass>ProjectMoonSweepers.JobDriver_FeedFuelToNetwork</driverClass>
+    <reportString>déverse du carburant vital dans TargetB.</reportString>
+    <casualInterruptible>false</casualInterruptible>
+    <carryThingAfterJob>true</carryThingAfterJob>
+  </JobDef>
+
 </Defs>

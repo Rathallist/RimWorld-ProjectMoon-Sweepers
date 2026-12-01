@@ -34,26 +34,102 @@
   </ThingDef>
 
   <!-- ===================================================================
-       BUILDING : Mother
-       Produit des nouveaux Sweepers à partir de Carburant Vital.
-       - Taille : 3x3
-       - Nécessite de l'électricité
-       - Interface : bill de fabrication (comme une table de travail)
-       - Input  : PM_RedLiquidResource (quantité importante)
-       - Output : nouveau pawn Sweeper
+       BUILDING : Mother (hub central)
+       Ne produit plus rien elle-même. Fournit le niveau et la capacité de
+       structures liées (Chambres de création + Capsules de conversion),
+       qui doivent lui être physiquement adjacentes (ou chaînées à une
+       structure elle-même adjacente). Consomme passivement du Carburant
+       Vital en continu, quantité croissante avec le niveau — sans quoi
+       elle "hurle de faim" et applique un malus de moral à tous les
+       Sweepers de la colonie (voir CompMotherCore / ThoughtWorker_MotherHungry).
+       - Taille : 2x2
+       - Améliorable (gizmo) pour augmenter sa capacité de structures liées.
   =================================================================== -->
 
   <ThingDef ParentName="PM_SweeperBuildingBase">
     <defName>PM_Mother</defName>
     <madeFromStuff>false</madeFromStuff>
     <stuffCategories Inherit="False" />
+    <costStuffCount>0</costStuffCount>
     <label>Mother</label>
-    <description>Un imposant incubateur organo-mécanique qui se nourrit de Carburant Vital pour fonctionner. La Mother pulse d'une lueur rouge dans l'obscurité, ses canalisations internes bruissant d'une activité étrange. Chaque Sweeper produit émerge pleinement formé, prêt au combat.\n\nConsomme du Carburant Vital en continu — sans apport régulier, elle cesse de fonctionner. Un seul Sweeper peut y travailler à la fois. Peut être démontée et repositionnée à volonté.</description>
+    <description>Le cœur de la structure — un noyau organo-mécanique pulsant d'une lueur rouge sombre. La Mother ne produit rien par elle-même : elle irrigue et soutient les Chambres de création et Capsules de conversion qui lui sont physiquement rattachées, en leur fournissant capacité et stabilité.\n\nConsomme du Carburant Vital en continu, ne serait-ce que pour se maintenir — sans apport régulier, elle hurle de faim, et tous les Sweepers de la colonie en ressentent le contrecoup au moral. Peut être améliorée pour accueillir davantage de structures liées.</description>
 
-    <!-- === MINIFIABLE : la Mother peut être emportée et reposée ===
-         Crée automatiquement un item "Mother (non installée)"
-         stockable, transportable, et plaçable n'importe où.
-         Utilisé dans le scénario pour spawner la Mother dans l'inventaire. -->
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsProduction</li>
+    </thingCategories>
+
+    <graphicData>
+      <texPath>Things/Building/PM_Mother</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2, 2)</drawSize>
+      <color>(30, 20, 20)</color>
+      <shadowData>
+        <volume>(1.8, 1.0, 1.8)</volume>
+        <offset>(0, 0, -0.3)</offset>
+      </shadowData>
+    </graphicData>
+
+    <size>(2, 2)</size>
+    <tickerType>Normal</tickerType>
+
+    <statBases>
+      <MaxHitPoints>500</MaxHitPoints>
+      <WorkToBuild>8000</WorkToBuild>
+      <Flammability>0.0</Flammability>
+      <Beauty>-15</Beauty>
+    </statBases>
+
+    <costList>
+      <Steel>200</Steel>
+      <ComponentIndustrial>4</ComponentIndustrial>
+      <PM_RedLiquidResource>30</PM_RedLiquidResource>
+    </costList>
+
+    <comps>
+      <li Class="ProjectMoonSweepers.CompProperties_MotherCore">
+        <passiveFuelPerDayBase>2</passiveFuelPerDayBase>
+        <capacityBase>1</capacityBase>
+        <upgradeFuelCostBase>300</upgradeFuelCostBase>
+        <upgradeTicksBase>60000</upgradeTicksBase>
+      </li>
+      <li Class="ProjectMoonSweepers.CompProperties_MotherLink">
+        <kind>Core</kind>
+      </li>
+      <li Class="CompProperties_Glower">
+        <glowRadius>5</glowRadius>
+        <glowColor>(220, 30, 20, 0)</glowColor>
+      </li>
+      <li Class="ProjectMoonSweepers.CompProperties_PipeStubs"/>
+    </comps>
+
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0, 0, -2)</interactionCellOffset>
+
+    <researchPrerequisites>
+      <li>PM_Research_SweeperTech</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <!-- ===================================================================
+       BUILDING : Chambre de création
+       Reprend exactement le fonctionnement de l'ancienne Mother monolithique
+       (production autonome de Sweeper à partir de Carburant Vital, même
+       sprite/animation). Doit être physiquement adjacente à la Mother (ou
+       à une structure elle-même chaînée à la Mother) et dans la limite de
+       capacité de son niveau pour pouvoir produire.
+       - Taille : 3x3
+       - Un seul Sweeper peut y travailler à la fois (interaction cell)
+  =================================================================== -->
+
+  <ThingDef ParentName="PM_SweeperBuildingBase">
+    <defName>PM_CreationChamber</defName>
+    <madeFromStuff>false</madeFromStuff>
+    <stuffCategories Inherit="False" />
+    <costStuffCount>0</costStuffCount>
+    <label>chambre de création</label>
+    <description>Un imposant incubateur organo-mécanique qui se nourrit de Carburant Vital pour fonctionner. La Chambre pulse d'une lueur rouge dans l'obscurité, ses canalisations internes bruissant d'une activité étrange. Chaque Sweeper produit émerge pleinement formé, prêt au combat.\n\nDoit être physiquement rattachée à la Mother pour fonctionner. Consomme du Carburant Vital en continu pendant la production — sans apport régulier, elle cesse de fonctionner. Peut être démontée et repositionnée à volonté.</description>
+
     <minifiedDef>MinifiedThing</minifiedDef>
     <thingCategories>
       <li>BuildingsProduction</li>
@@ -63,7 +139,7 @@
       <texPath>Things/Building/PM_Mother</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <drawSize>(3, 3)</drawSize>
-      <color>(30, 20, 20)</color>        <!-- Noir avec teinte rouge sous-jacente -->
+      <color>(30, 20, 20)</color>
       <shadowData>
         <volume>(2.8, 1.0, 2.8)</volume>
         <offset>(0, 0, -0.3)</offset>
@@ -83,17 +159,31 @@
     <costList>
       <Steel>200</Steel>
       <ComponentIndustrial>4</ComponentIndustrial>
-      <PM_RedLiquidResource>30</PM_RedLiquidResource>  <!-- Amorçage initial -->
+      <PM_RedLiquidResource>30</PM_RedLiquidResource>
     </costList>
 
     <comps>
-      <!-- Production autonome de Sweeper via le réseau de carburant vital -->
-      <li Class="ProjectMoonSweepers.CompProperties_Mother">
+      <li Class="ProjectMoonSweepers.CompProperties_CreationChamber">
         <fuelToProduce>150</fuelToProduce>
         <ticksToProduce>30000</ticksToProduce>
         <fuelDrawPerTick>0.005</fuelDrawPerTick>
       </li>
-      <!-- Effet de brillance rouge -->
+      <li Class="ProjectMoonSweepers.CompProperties_MotherLink">
+        <kind>Chamber</kind>
+      </li>
+      <!-- Requis par CompCreationChamber.CountModules (lit
+           CompAffectedByFacilities) — absent jusqu'ici, les modules ne
+           comptaient donc jamais. linkableFacilities confirmé nécessaire
+           (pas juste cosmétique) : sans lui, le code vanilla de suggestion
+           de construction peut planter (linkableBuildings/linkableFacilities
+           sont [Unsaved], donc null sans déclaration XML explicite). -->
+      <li Class="CompProperties_AffectedByFacilities">
+        <linkableFacilities>
+          <li>PM_Module_Gestation</li>
+          <li>PM_Module_Multiplication</li>
+          <li>PM_Module_Enhancement</li>
+        </linkableFacilities>
+      </li>
       <li Class="CompProperties_Glower">
         <glowRadius>5</glowRadius>
         <glowColor>(220, 30, 20, 0)</glowColor>
@@ -109,18 +199,98 @@
       </li>
     </comps>
 
-    <!-- Fonctionne comme une table de fabrication -->
-    <thingClass>ProjectMoonSweepers.Building_Mother</thingClass>
+    <thingClass>ProjectMoonSweepers.Building_CreationChamber</thingClass>
     <hasInteractionCell>true</hasInteractionCell>
     <interactionCellOffset>(0, 0, -2)</interactionCellOffset>
 
     <researchPrerequisites>
       <li>PM_Research_SweeperTech</li>
     </researchPrerequisites>
+  </ThingDef>
 
-    <!-- Seuls les Sweepers peuvent opérer la Mother -->
-    <building>
-    </building>
+  <!-- ===================================================================
+       BUILDING : Capsule de conversion
+       Reçoit un pawn à terre (déposé par un colon/Sweeper) et le convertit
+       en Sweeper au fil du temps, en consommant du Carburant Vital. Garde
+       intacts compétences/traits/relations/nom ; change uniquement le
+       xénotype et l'idéologie. Le filtre d'acceptation (colons/prisonniers/
+       hostiles) est configurable par le joueur.
+       - Taille : 2x2
+       - Doit être physiquement rattachée à la Mother pour fonctionner
+  =================================================================== -->
+
+  <ThingDef ParentName="PM_SweeperBuildingBase">
+    <defName>PM_ConversionPod</defName>
+    <madeFromStuff>false</madeFromStuff>
+    <stuffCategories Inherit="False" />
+    <costStuffCount>0</costStuffCount>
+    <label>capsule de conversion</label>
+    <description>Une capsule vitrée reliée au réseau de Carburant Vital de la Mother. Un pawn à terre déposé à l'intérieur y est immergé et progressivement transformé — sa chair remplacée par le liquide rouge incandescent, sa conscience réalignée sur l'idéologie de la Mother. Il en ressort Sweeper, ses souvenirs et ses compétences intacts.\n\nDoit être physiquement rattachée à la Mother pour fonctionner.</description>
+
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsProduction</li>
+    </thingCategories>
+
+    <thingClass>ProjectMoonSweepers.Building_ConversionPod</thingClass>
+
+    <graphicData>
+      <texPath>Things/Building/PM_Mother</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2, 2)</drawSize>
+      <color>(20, 30, 40)</color>
+      <shadowData>
+        <volume>(1.8, 1.0, 1.8)</volume>
+        <offset>(0, 0, -0.3)</offset>
+      </shadowData>
+    </graphicData>
+
+    <size>(2, 2)</size>
+    <tickerType>Normal</tickerType>
+
+    <statBases>
+      <MaxHitPoints>350</MaxHitPoints>
+      <WorkToBuild>6000</WorkToBuild>
+      <Flammability>0.0</Flammability>
+      <Beauty>-10</Beauty>
+    </statBases>
+
+    <costList>
+      <Steel>180</Steel>
+      <ComponentIndustrial>5</ComponentIndustrial>
+      <PM_RedLiquidResource>40</PM_RedLiquidResource>
+    </costList>
+
+    <comps>
+      <li Class="ProjectMoonSweepers.CompProperties_ConversionPod">
+        <fuelToConvert>400</fuelToConvert>
+        <fuelDrawPerTick>0.0022</fuelDrawPerTick>
+        <steelCost>120</steelCost>
+      </li>
+      <li Class="ProjectMoonSweepers.CompProperties_MotherLink">
+        <kind>Pod</kind>
+      </li>
+      <!-- Seul le module de vitesse (Gestation) peut se lier à la Capsule.
+           linkableFacilities explicite (voir note sur la Chambre ci-dessus
+           pour pourquoi c'est nécessaire, pas juste cosmétique). -->
+      <li Class="CompProperties_AffectedByFacilities">
+        <linkableFacilities>
+          <li>PM_Module_Gestation</li>
+        </linkableFacilities>
+      </li>
+      <li Class="CompProperties_Glower">
+        <glowRadius>3</glowRadius>
+        <glowColor>(30, 120, 220, 0)</glowColor>
+      </li>
+      <li Class="ProjectMoonSweepers.CompProperties_PipeStubs"/>
+    </comps>
+
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0, 0, -2)</interactionCellOffset>
+
+    <researchPrerequisites>
+      <li>PM_Research_SweeperTech</li>
+    </researchPrerequisites>
   </ThingDef>
 
   <!-- ===================================================================

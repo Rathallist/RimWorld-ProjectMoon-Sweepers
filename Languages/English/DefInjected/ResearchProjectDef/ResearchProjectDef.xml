@@ -15,5 +15,13 @@
   <PM_Research_Translation.description>Sweepers speak a language of their own, incomprehensible to others — and vice versa. By compiling a lexicon from patient observation, you finally establish a linguistic bridge. Unlocks trade and eases recruitment between Sweepers and non-Sweepers.</PM_Research_Translation.description>
   <PM_Research_MotherModules.label>advanced incubation modules</PM_Research_MotherModules.label>
   <PM_Research_MotherModules.description>By dissecting the Mother's internal mechanisms, you learn to graft modules that alter its cycles: gestation acceleration, multiple production, and fuel refinement for more capable Sweepers. Unlocks the three Mother upgrade modules.</PM_Research_MotherModules.description>
+  <PM_Research_SweeperNest.label>Sweeper nest</PM_Research_SweeperNest.label>
+  <PM_Research_SweeperNest.description>Line the pit with fabric for much greater comfort — from plain cloth to hyperweave, depending on what the colony can provide.</PM_Research_SweeperNest.description>
+  <PM_Research_SweeperNestLuxe.label>luxurious Sweeper nest</PM_Research_SweeperNestLuxe.label>
+  <PM_Research_SweeperNestLuxe.description>Refine the nest's construction for even greater comfort and elegance — both fabric quality and craftsmanship matter.</PM_Research_SweeperNestLuxe.description>
+  <PM_Research_AlloyForge.label>alloy forge</PM_Research_AlloyForge.label>
+  <PM_Research_AlloyForge.description>Learn to saturate raw metal with crystallized Vital Fuel to produce a far tougher indigo alloy — used to reinforce Sweeper armor and build the Mother's modules.</PM_Research_AlloyForge.description>
+  <PM_Research_ExoticAlloys.label>exotic alloys</PM_Research_ExoticAlloys.label>
+  <PM_Research_ExoticAlloys.description>Beyond steel and plasteel, other metals react differently to crystallized Vital Fuel — each giving the resulting alloy a distinct property.</PM_Research_ExoticAlloys.description>
 
 </LanguageData>

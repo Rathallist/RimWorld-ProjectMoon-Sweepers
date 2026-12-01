@@ -37,8 +37,8 @@ namespace ProjectMoonSweepers
                 yield return g;
 
             Pawn pawn = parent as Pawn;
-            if (pawn == null || !pawn.IsColonistPlayerControlled)
-                yield break;
+            if (pawn == null || !pawn.IsColonistPlayerControlled) yield break;
+            if (!SweeperUtils.IsSweeper(pawn)) yield break;
 
             yield return new Gizmo_RefuelThreshold(this);
         }

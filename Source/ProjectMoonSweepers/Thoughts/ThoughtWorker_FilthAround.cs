@@ -7,14 +7,12 @@ namespace ProjectMoonSweepers
     /// Pensée situationnelle : malus de mood quand un croyant du précepte
     /// "saleté abhorrente" se trouve dans une pièce contenant de la saleté.
     /// L'intensité dépend de la quantité de saleté (3 paliers).
-    ///
-    /// Ce worker est référencé par le ThoughtDef PM_FilthAround_Mood, lui-même
-    /// branché sur le précepte via PreceptComp_SituationalThought.
-    /// RimWorld n'active la pensée que si le précepte est présent dans l'idéo
-    /// du pawn (géré par le comp), donc on n'a pas à revérifier le précepte ici.
     /// </summary>
     public class ThoughtWorker_FilthAround : ThoughtWorker
     {
+        private static readonly PreceptDef FilthAbhorrentPrecept =
+            DefDatabase<PreceptDef>.GetNamedSilentFail("PM_Precept_FilthAbhorrent");
+
         // Seuils de quantité de saleté (nombre de filth dans la pièce).
         // 5 paliers progressifs.
         private const int Stage0Max = 3;   // 1-3   → très léger
@@ -27,6 +25,15 @@ namespace ProjectMoonSweepers
         {
             // Pawn doit être éveillé, sur une map, capable de percevoir.
             if (p == null || !p.Spawned || p.Map == null)
+                return ThoughtState.Inactive;
+
+            // Seuls les croyants du précepte "saleté abhorrente" sont
+            // affectés — sans ce garde-fou, PreceptComp_SituationalThought
+            // ne suffit pas : le workerClass du ThoughtDef est de toute
+            // façon scanné pour tous les pawns par le jeu.
+            if (FilthAbhorrentPrecept == null
+                || p.ideo?.Ideo == null
+                || !p.ideo.Ideo.HasPrecept(FilthAbhorrentPrecept))
                 return ThoughtState.Inactive;
 
             // Les pawns qui dorment ne réagissent pas à la saleté.

@@ -110,15 +110,91 @@
   <ResearchProjectDef>
     <defName>PM_Research_MotherModules</defName>
     <label>modules d'incubation avancés</label>
-    <description>En disséquant les mécanismes internes de la Mother, vous apprenez à greffer des modules qui altèrent ses cycles : accélération de la gestation, production multiple, et raffinage du carburant pour des Sweepers plus performants. Débloque les trois modules d'amélioration de la Mother.</description>
+    <description>En disséquant les mécanismes internes de la Mother, vous apprenez à greffer des modules qui altèrent ses cycles : accélération de la gestation, production multiple, et raffinage du carburant pour des Sweepers plus performants. Débloque les trois modules d'amélioration de la Mother — chacun nécessitant de l'acier/plastacier indigo.</description>
     <tab>PM_SweeperTab</tab>
     <baseCost>4000</baseCost>
     <techLevel>Spacer</techLevel>
     <prerequisites>
       <li>PM_Research_SweeperTech</li>
+      <li>PM_Research_AlloyForge</li>
+      <li>PM_Research_ExoticAlloys</li>
     </prerequisites>
     <researchViewX>3</researchViewX>
     <researchViewY>2</researchViewY>
+  </ResearchProjectDef>
+
+  <!-- ============ RECHERCHE 8 : NID SWEEPER ============
+       Débloque le nid Sweeper garni de tissu — matériau libre (toile à
+       hyperfibre), confort/qualité nettement supérieurs à la fosse nue
+       (elle-même débloquée directement par PM_Research_SweeperTech, pas de
+       recherche dédiée). -->
+  <ResearchProjectDef>
+    <defName>PM_Research_SweeperNest</defName>
+    <label>nid Sweeper</label>
+    <description>Garnissez la fosse de tissu pour un confort nettement supérieur — de la simple toile à l'hyperfibre, selon ce que la colonie peut fournir.</description>
+    <tab>PM_SweeperTab</tab>
+    <baseCost>1000</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>PM_Research_VitalFuel</li>
+    </prerequisites>
+    <researchViewX>1</researchViewX>
+    <researchViewY>2</researchViewY>
+  </ResearchProjectDef>
+
+  <!-- ============ RECHERCHE 9 : NID SWEEPER LUXUEUX ============
+       Débloque une version au travail de fabrication nettement plus
+       raffiné du nid Sweeper — confort/beauté de base supérieurs, toujours
+       en tissu libre. -->
+  <ResearchProjectDef>
+    <defName>PM_Research_SweeperNestLuxe</defName>
+    <label>nid Sweeper luxueux</label>
+    <description>Perfectionnez la confection du nid pour un confort et une élégance encore supérieurs — la qualité du tissu et la finesse du travail comptent l'une comme l'autre.</description>
+    <tab>PM_SweeperTab</tab>
+    <baseCost>1800</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>PM_Research_SweeperNest</li>
+    </prerequisites>
+    <researchViewX>2</researchViewX>
+    <researchViewY>2</researchViewY>
+  </ResearchProjectDef>
+
+  <!-- ============ RECHERCHE 10 : FORGE D'ALLIAGE ============
+       Débloque la Forge d'alliage — mélange métal brut + Carburant Vital
+       pour produire de l'acier/plastacier indigo, utilisé pour l'armure
+       Sweeper renforcée et les modules Mother. -->
+  <ResearchProjectDef>
+    <defName>PM_Research_AlloyForge</defName>
+    <label>forge d'alliage</label>
+    <description>Apprenez à saturer le métal brut de Carburant Vital cristallisé pour produire un alliage indigo bien plus résistant — utilisé pour renforcer l'armure des Sweepers et construire les modules de la Mother.</description>
+    <tab>PM_SweeperTab</tab>
+    <baseCost>1600</baseCost>
+    <techLevel>Spacer</techLevel>
+    <prerequisites>
+      <li>PM_Research_SweeperArmor</li>
+      <li>PM_Research_VitalFuel</li>
+    </prerequisites>
+    <researchViewX>2</researchViewX>
+    <researchViewY>1</researchViewY>
+  </ResearchProjectDef>
+
+  <!-- ============ RECHERCHE 11 : ALLIAGES EXOTIQUES ============
+       Débloque trois alliages spéciaux à bonus dédié, en plus de l'acier/
+       plastacier indigo de base : alliage précieux (beauté), alliage de
+       bioferrite (psycasts), alliage lourd (résistance aux chocs). -->
+  <ResearchProjectDef>
+    <defName>PM_Research_ExoticAlloys</defName>
+    <label>alliages exotiques</label>
+    <description>Au-delà de l'acier et du plastacier, d'autres métaux réagissent différemment au Carburant Vital cristallisé — chacun donnant à l'alliage résultant une propriété distincte.</description>
+    <tab>PM_SweeperTab</tab>
+    <baseCost>2200</baseCost>
+    <techLevel>Spacer</techLevel>
+    <prerequisites>
+      <li>PM_Research_AlloyForge</li>
+    </prerequisites>
+    <researchViewX>3</researchViewX>
+    <researchViewY>1</researchViewY>
   </ResearchProjectDef>
 
 </Defs>

@@ -7,6 +7,9 @@
     <category>Item</category>
     <tradeability>All</tradeability>      <!-- Achetable auprès des caravanes Sweeper (seules à les lister) -->
     <techLevel>Industrial</techLevel>
+    <thingCategories>
+      <li>ApparelUtility</li>
+    </thingCategories>
     <graphicData>
       <graphicClass>Graphic_Single</graphicClass>
     </graphicData>

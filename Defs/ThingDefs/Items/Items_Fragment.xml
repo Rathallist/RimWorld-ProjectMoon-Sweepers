@@ -7,7 +7,7 @@
   <ThingDef ParentName="ResourceBase">
     <defName>PM_SweeperFragment</defName>
     <label>fragment de Sweeper</label>
-    <description>Un éclat d'armure noire encore imprégné de carburant vital cristallisé. Les veines rouges pulsent faiblement. Étudiez-le à un banc de recherche pour déverrouiller la recherche sur le carburant vital.</description>
+    <description>Un éclat d'armure indigo encore imprégné de carburant vital cristallisé. Les veines rouges pulsent faiblement. Étudiez-le à un banc de recherche pour déverrouiller la recherche sur le carburant vital.</description>
     <descriptionHyperlinks>
       <ResearchProjectDef>PM_Research_VitalFuel</ResearchProjectDef>
     </descriptionHyperlinks>
