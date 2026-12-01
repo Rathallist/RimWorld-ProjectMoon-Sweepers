@@ -5,6 +5,8 @@ A [RimWorld](https://rimworldgame.com/) mod that adds the **Sweepers** from the 
 **Repository:** https://github.com/Rathallist/RimWorld-ProjectMoon-Sweepers
 
 > Fully playable in **English** and **French**.
+>
+> ⚠️ Some textures and assets are still **placeholders** and will be replaced in future updates.
 
 ---
 
