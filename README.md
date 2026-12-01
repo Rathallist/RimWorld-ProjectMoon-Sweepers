@@ -31,7 +31,7 @@ A [RimWorld](https://rimworldgame.com/) mod that adds the **Sweepers** from the 
 | Ideology DLC | *Optional* (unlocks the Sweeper ideology content) |
 
 **Load order:** after Harmony and Biotech. Place near the end of your load order for best compatibility.
-
+ 
 ---
 
 ## Installation
